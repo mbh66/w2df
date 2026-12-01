@@ -53,7 +53,7 @@ In 2025 it announced plans to become a permitted satellite rehabilitation centre
 - **Community group.** A public Facebook group where residents can report animals in need and follow rescues [MS]
 
 ## How to get involved
-Report an animal in need or follow rescues through the [Facebook group](https://www.facebook.com/groups/gracevalleywildliferescue/), or donate through the [fundraising campaign](https://www.backabuddy.co.za/campaign/build-grace-valley-wildlife-rescues-rehab-centre). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Report an animal in need or follow rescues through the [Facebook group](https://www.facebook.com/groups/gracevalleywildliferescue/), or donate through the [fundraising campaign](https://www.backabuddy.co.za/campaign/build-grace-valley-wildlife-rescues-rehab-centre). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greyton-farm-animal-sanctuary|Greyton Farm Animal Sanctuary]]

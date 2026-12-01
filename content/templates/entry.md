@@ -32,6 +32,6 @@ None stated yet.
 None stated yet.
 
 ## How to get involved
-Contact the moderators via [[how-to-submit|How to Submit]].
+Contact the moderators via [[submit|How to Submit]].
 
 ## Related

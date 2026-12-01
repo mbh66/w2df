@@ -133,7 +133,7 @@ The list will grow as the DevForum adds to it. It starts with those named on the
 - [[concepts/what-must-happen-first|What Must Happen First]]
 - [[concepts/the-yearly-valley-survey|The Yearly Valley Survey]]
 - [[priorities/index|DevForum Priorities]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[research/index|Research Register]]
 - BioConomy wiki. [Political Economy Analysis](https://wiki.bioconomy.earth/frameworks/political-economy-analysis). The method this run uses.
 

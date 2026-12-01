@@ -76,7 +76,7 @@ The City provides water and other municipal services to Cape Town [IC]. Its dam-
 
 ## Have your say
 
-If you know more about the City of Cape Town's work in the valley's mountains or rivers, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the City of Cape Town's work in the valley's mountains or rivers, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

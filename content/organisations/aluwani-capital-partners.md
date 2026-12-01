@@ -77,7 +77,7 @@ Aluwani's 2026 Stewardship Report calls the investment "a deliberate effort to a
 
 ## Have your say
 
-If you know more about Aluwani Capital Partners's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Aluwani Capital Partners's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

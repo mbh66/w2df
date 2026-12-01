@@ -72,7 +72,7 @@ The Tourism Growth Fund gives co-funded grants for tourism infrastructure, new o
 
 ## Have your say
 
-If you know more about Western Cape Department of Economic Development and Tourism's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Western Cape Department of Economic Development and Tourism's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -39,7 +39,7 @@ None stated yet.
 - Crime prevention and safety advice for residents and visitors [TBV]
 
 ## How to get involved
-For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greyton-volunteer-firefighters|Greyton Volunteer Firefighters]]

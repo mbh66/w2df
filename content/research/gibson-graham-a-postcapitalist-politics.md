@@ -15,7 +15,7 @@ links:
   - https://ripess2.socioeco.org/bdf_fiche-publication-860_en.html
   - https://bit.ly/GibGraBooks
 cited_on:
-  - "[[guiding-ethos|Our Guiding Ethos]]"
+  - "[[ethos|Our Guiding Ethos]]"
 updated: 2026-11-17
 ---
 
@@ -30,7 +30,7 @@ The register lists this work but has not yet read it in full.
 
 ## Pages that cite it
 
-- [[guiding-ethos|Our Guiding Ethos]]
+- [[ethos|Our Guiding Ethos]]
 
 ## Related
 

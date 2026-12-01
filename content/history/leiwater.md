@@ -83,7 +83,7 @@ The leiwater is one of the things that began in this valley and still works [MS]
 
 ## Have your say
 
-If you hold old title deeds, schedules, photographs, or memories of the leiwater, or help run it today, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold old title deeds, schedules, photographs, or memories of the leiwater, or help run it today, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -89,7 +89,7 @@ The DevForum would decide what it proposes in each row, who is asked, and who sp
 
 ## How it fits the DevForum's goal
 
-The DevForum agreed at its [[civic/governance/minutes/2026-09-16-inaugural-meeting|first meeting]] that affected communities should be involved from the start [MS]. This idea would put the DevForum's reading in front of them before any project is planned on it. It serves [[long-term-goal|Our Long-Term Goal]] and all five [[priorities/index|DevForum Priorities]], since each priority meets the conditions set out in the table.
+The DevForum agreed at its [[civic/governance/minutes/2026-09-16-inaugural-meeting|first meeting]] that affected communities should be involved from the start [MS]. This idea would put the DevForum's reading in front of them before any project is planned on it. It serves [[goal|Our Long-Term Goal]] and all five [[priorities/index|DevForum Priorities]], since each priority meets the conditions set out in the table.
 
 ## What is still open
 
@@ -111,7 +111,7 @@ The DevForum agreed at its [[civic/governance/minutes/2026-09-16-inaugural-meeti
 
 ## Have your say
 
-To respond to the DevForum's proposal for your organisation or community, or to name a party that is missing, see [[how-to-submit|How to Submit]] or raise it at the next DevForum meeting.
+To respond to the DevForum's proposal for your organisation or community, or to name a party that is missing, see [[submit|How to Submit]] or raise it at the next DevForum meeting.
 
 ## Related
 

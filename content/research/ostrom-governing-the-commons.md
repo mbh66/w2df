@@ -1,12 +1,12 @@
 ---
-title: "Governing the Commons"
-description: "A book by E. Ostrom (1990) on fisheries, forests and irrigation systems that the people using them have governed for generations. Cited on 1 page of the register."
+title: Governing the Commons
+description: A book by E. Ostrom (1990) on fisheries, forests and irrigation systems that the people using them have governed for generations. Cited on 1 page of the register.
 type: source
 source_kind: Book
-author: "E. Ostrom"
+author: E. Ostrom
 year: 1990
 field: Society and governance
-read: "no"
+read: no
 tags:
   - lang/en
 date: 2026-11-17
@@ -14,7 +14,7 @@ draft: false
 links:
   - https://www.cambridge.org/core/books/governing-the-commons/A8BB63BC4A1433A50A3FB92EDBBB97D5
 cited_on:
-  - "[[guiding-ethos|Our Guiding Ethos]]"
+  - "[[ethos|Our Guiding Ethos]]"
 updated: 2026-11-17
 ---
 
@@ -28,7 +28,7 @@ The register lists this work but has not yet read it in full.
 
 ## Pages that cite it
 
-- [[guiding-ethos|Our Guiding Ethos]]
+- [[ethos|Our Guiding Ethos]]
 
 ## Related
 

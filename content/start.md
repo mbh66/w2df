@@ -24,7 +24,7 @@ The site is a public register. You can look things up, add something you know ab
 
 **If you live in the valley.** Browse by area or search for what you need. See who runs the food garden two streets away, when the next skills course opens, or where to take a service complaint. Where the people running an initiative have agreed to be contacted, their details are on the entry. For everything else, the [[contact|moderators]] can put you in touch.
 
-**If you run something in the valley.** [[how-to-submit|Add your project.]] A business, a farm, a congregation, a sports club, a service, or a one-person practice all belong here. Other residents will find you. So will the municipality, funders, and partner organisations who want to know who is doing what.
+**If you run something in the valley.** [[submit|Add your project.]] A business, a farm, a congregation, a sports club, a service, or a one-person practice all belong here. Other residents will find you. So will the municipality, funders, and partner organisations who want to know who is doing what.
 
 **If you are looking in from outside.** Ward 2 covers six settlements and the farms around them, with two racial histories and a common future. Whether you are with the municipality, a provincial department, a funder, or a partner organisation, this site shows the ward as a whole.
 
@@ -58,7 +58,7 @@ In 2038, Genadendal will mark 300 years since the first Moravian mission in Sout
 
 ## Get involved
 
-- **Add an entry.** See [[how-to-submit|How to Submit]].
+- **Add an entry.** See [[submit|How to Submit]].
 - **Ask a question.** [[contact|Contact the moderators]].
 - **Join the DevForum.** The Ward 2 Development Forum meets every two months. Dates and minutes are on the [[civic/governance/minutes/index|DevForum Minutes]] page.
 

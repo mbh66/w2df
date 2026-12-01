@@ -114,8 +114,8 @@ The DevForum decides its own planning reading, after the Komitee's written respo
 
 ## How it fits the DevForum's goal
 
-- [[long-term-goal|Our Long-Term Goal]]: plans built on stated assumptions are easier to keep on course.
-- [[guiding-ethos|Our Guiding Ethos]]: the page reports each party only through its own records.
+- [[goal|Our Long-Term Goal]]: plans built on stated assumptions are easier to keep on course.
+- [[ethos|Our Guiding Ethos]]: the page reports each party only through its own records.
 - [[priorities/agriculture-food-sovereignty|Agriculture and Food Sovereignty]]: the co-operative and the dams would use Farm 39 land.
 - [[priorities/education-skills|Education and Skills]]: the Learning Campus site depends on land status.
 - [[priorities/tourism-development|Tourism Development]]: the Heritage Trail would link Greyton and the mission settlements on Farm 39.
@@ -151,7 +151,7 @@ The DevForum decides its own planning reading, after the Komitee's written respo
 
 ## Have your say
 
-If you know more about how TRANCRAA has worked in any of the 23 areas, contact the moderators via [[how-to-submit|How to Submit]], or raise it at the DevForum meeting where this idea is tabled.
+If you know more about how TRANCRAA has worked in any of the 23 areas, contact the moderators via [[submit|How to Submit]], or raise it at the DevForum meeting where this idea is tabled.
 
 ## Related
 

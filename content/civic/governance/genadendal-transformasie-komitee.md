@@ -169,7 +169,7 @@ None stated yet.
 
 ## How to get involved
 
-To contact the Komitee through the DevForum, or to add or correct anything on this page, contact the moderators via [[how-to-submit|How to Submit]].
+To contact the Komitee through the DevForum, or to add or correct anything on this page, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

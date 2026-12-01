@@ -44,7 +44,7 @@ None stated yet.
 - Sport and cultural activities [MS]
 
 ## How to get involved
-Contact the school directly. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Contact the school directly. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[lr-schmidt-primary|L.R. Schmidt Primary]]

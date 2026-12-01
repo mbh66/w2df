@@ -83,7 +83,7 @@ Related pages: [[villages/heuwelkroon|Heuwelkroon]], [[concepts/why-alien-cleari
 
 ## Have your say
 
-If you know more about any of these parcels, contact the moderators via [[how-to-submit|How to Submit]]. Please do not send the location of burial sites or rock art on any of them. Share that with the moderators privately.
+If you know more about any of these parcels, contact the moderators via [[submit|How to Submit]]. Please do not send the location of burial sites or rock art on any of them. Share that with the moderators privately.
 
 ## Related
 

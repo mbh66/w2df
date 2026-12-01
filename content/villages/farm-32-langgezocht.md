@@ -75,7 +75,7 @@ Langgezocht is Farm 32 in the Caledon registration division: the mountain land b
 
 ## Have your say
 
-If you hold records of Langgezocht, or remember how it was used, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records of Langgezocht, or remember how it was used, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

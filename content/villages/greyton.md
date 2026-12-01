@@ -12,7 +12,7 @@ The list below includes entries in Heuwelkroon, which is part of Greyton. Heuwel
 
 ## Initiatives in Greyton
 
-This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Greyton. If you know of an initiative here that is missing, see [[how-to-submit|How to Submit]].
+This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Greyton. If you know of an initiative here that is missing, see [[submit|How to Submit]].
 
 ![[greyton.base]]
 

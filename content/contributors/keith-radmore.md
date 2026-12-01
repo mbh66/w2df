@@ -52,7 +52,7 @@ Keith Radmore descends from Herbert Vigne through Herbert's son, Herbert Vigne J
 
 Herbert Vigne's writing desk came with him from England on the ship *Athenian* [MS]. Keith Radmore gives the year as 1844. The wiki's page on [[history/people/herbert-vigne|Herbert Vigne]] gives 1842, and the date is still to be settled [TBV]. The desk held documents, photographs, letters, and the family Bible [MS]. Keith Radmore has sorted and filed these papers, and is digitising them together with his own collection on Greyton and the Overberg [MS].
 
-[[contributors/samuel-baatjies|Samuel Baatjies]] of the Genadendal Mission Museum has helped him piece together Greyton's history [MS].
+[[contributors/samuel-baatjes|Samuel Baatjes]] of the Genadendal Mission Museum has helped him piece together Greyton's history [MS].
 
 ### Greyton Transition Town
 
@@ -76,7 +76,7 @@ Keith Radmore has worked with Michael Haupt, who convenes the DevForum, on the v
 
 ## How to reach them
 
-Contact Keith Radmore through the moderators via [[how-to-submit|How to Submit]].
+Contact Keith Radmore through the moderators via [[submit|How to Submit]].
 
 ## Related
 
@@ -86,7 +86,7 @@ Contact Keith Radmore through the moderators via [[how-to-submit|How to Submit]]
 - [[history/history-of-greyton|History of Greyton]]
 - [[civic/community-care/rotary-club-of-greyton|Rotary Club of Greyton]]
 - [[economic/farmers-land-water/valley-food-gardens|Valley Food Gardens]]
-- [[contributors/samuel-baatjies|Samuel Baatjies]]
+- [[contributors/samuel-baatjes|Samuel Baatjes]]
 
 ## References
 

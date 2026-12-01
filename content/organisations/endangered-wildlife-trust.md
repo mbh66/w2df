@@ -62,7 +62,7 @@ The Agulhas Green Corridor lies south of the valley. [[concepts/ridge-to-river-t
 
 ## Have your say
 
-If you know more about Endangered Wildlife Trust's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Endangered Wildlife Trust's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -61,7 +61,7 @@ As colonists spread across the Cape in the 1700s, the San, including the Soaqua,
 
 ## Have your say
 
-If you hold knowledge of the Soaqua, or of rock art sites in the mountains, contact the moderators via [[how-to-submit|How to Submit]]. Rock art sites are fragile. Please share their locations with the moderators privately, and not in public.
+If you hold knowledge of the Soaqua, or of rock art sites in the mountains, contact the moderators via [[submit|How to Submit]]. Rock art sites are fragile. Please share their locations with the moderators privately, and not in public.
 
 ## Related
 

@@ -36,7 +36,7 @@ None stated yet.
 - Christian movie nights [MS]
 
 ## How to get involved
-For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[moravian-church-genadendal|Moravian Church Genadendal]]

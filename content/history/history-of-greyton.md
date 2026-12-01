@@ -203,7 +203,7 @@ Families whose stories could be added, with their consent: the Osman family, tra
 
 ## Help write this history
 
-If your family was moved from Greyton, or you hold photographs, deeds, or stories from Greyton or Heuwelkroon, the moderators would like to hear from you through [[how-to-submit|How to Submit]]. Accounts are added in the words of the people who give them.
+If your family was moved from Greyton, or you hold photographs, deeds, or stories from Greyton or Heuwelkroon, the moderators would like to hear from you through [[submit|How to Submit]]. Accounts are added in the words of the people who give them.
 
 ## Related
 

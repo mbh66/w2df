@@ -73,7 +73,7 @@ The DevForum's convenor notes that Meritus International's mentorship function, 
 
 ## Have your say
 
-If you know more about Meritus International's work, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Meritus International's work, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

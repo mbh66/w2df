@@ -92,7 +92,7 @@ The valley's music is one of the clearest examples of what began here and lasted
 
 ## Have your say
 
-If you play in a band or sing in a choir in the valley, or hold music, photographs, or stories, contact the moderators via [[how-to-submit|How to Submit]].
+If you play in a band or sing in a choir in the valley, or hold music, photographs, or stories, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

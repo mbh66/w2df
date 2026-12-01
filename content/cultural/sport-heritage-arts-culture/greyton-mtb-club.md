@@ -45,7 +45,7 @@ In 2026 the Absa Cape Epic raced a stage on Greyton's trails, including Luislang
 - **A trailhead** where riders can buy permits and start their rides [MS]
 
 ## How to get involved
-Buy a permit or download route maps from the [Greyton MTB website](https://www.greytonmtb.co.za/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Buy a permit or download route maps from the [Greyton MTB website](https://www.greytonmtb.co.za/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greyton-mtb-juniors|Greyton MTB Juniors]]

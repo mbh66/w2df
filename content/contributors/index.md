@@ -41,7 +41,7 @@ No contributor pages have been published yet.
 
 ## Offer your knowledge
 
-If you have studied the valley's history, land, water, or people, or you hold documents, photographs, or family stories, contact the moderators via [[how-to-submit|How to Submit]]. Say which pages you could help with.
+If you have studied the valley's history, land, water, or people, or you hold documents, photographs, or family stories, contact the moderators via [[submit|How to Submit]]. Say which pages you could help with.
 
 If you know where rock art or burial sites are, please share their locations with the moderators privately. They are never published on this site.
 
@@ -49,5 +49,5 @@ If you know where rock art or burial sites are, please share their locations wit
 
 - [[research/index|Research Register]]
 - [[history/index|Valley History]]
-- [[how-to-submit|How to Submit]]
+- [[submit|How to Submit]]
 - [[data-policy|Data Policy]]

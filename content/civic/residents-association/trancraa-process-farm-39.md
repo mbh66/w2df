@@ -274,7 +274,7 @@ None stated yet.
 
 ## How to get involved
 
-If you are a Farm 39 resident, or represent a body named here, and want to add or correct an account, contact the moderators via [[how-to-submit|How to Submit]].
+If you are a Farm 39 resident, or represent a body named here, and want to add or correct an account, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

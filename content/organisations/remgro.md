@@ -88,7 +88,7 @@ Remgro owns large shares in other companies and helps run them [MS]. Anton Ruper
 
 ## Have your say
 
-If you know more about Remgro's work in the valley's mountains or rivers, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Remgro's work in the valley's mountains or rivers, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

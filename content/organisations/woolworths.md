@@ -63,7 +63,7 @@ Whether the programme works along the Riviersonderend or near the valley is not 
 
 ## Have your say
 
-If you know more about Woolworths's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Woolworths's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

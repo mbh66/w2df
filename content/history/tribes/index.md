@@ -44,7 +44,7 @@ In the DevForum's reading, Tribes was the most dominant form in the valley from 
 
 ## Have your say
 
-If you are a descendant of the Khoekhoe or San, or hold family stories or documents that tell part of this history, contact the moderators via [[how-to-submit|How to Submit]]. Your account can correct these pages or add to them.
+If you are a descendant of the Khoekhoe or San, or hold family stories or documents that tell part of this history, contact the moderators via [[submit|How to Submit]]. Your account can correct these pages or add to them.
 
 ## Related
 

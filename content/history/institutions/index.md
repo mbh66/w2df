@@ -33,7 +33,7 @@ In the DevForum's reading, Institutions was the most dominant form in the valley
 
 ## Have your say
 
-If you hold records, photographs, or family stories about any of these institutions in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records, photographs, or family stories about any of these institutions in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

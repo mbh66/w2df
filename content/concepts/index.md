@@ -14,7 +14,7 @@ None of these ideas have been agreed upon, but they distill much of the thinking
 
 ## How ideas are handled
 
-- **Proposals are welcome.** The DevForum is inviting proposals. Anyone in Ward 2 can bring an idea to a DevForum meeting. See [[how-to-submit|How to Submit]].
+- **Proposals are welcome.** The DevForum is inviting proposals. Anyone in Ward 2 can bring an idea to a DevForum meeting. See [[submit|How to Submit]].
 - **Tabled first.** Every idea on this page goes to a DevForum meeting before anything is done about it.
 - **Everyone affected is asked.** The DevForum agreed at its [[2026-09-16-inaugural-meeting|first meeting]] that affected communities should be involved from the start. Any organisation or person named in an idea gets the chance to respond, and their response is added to the page.
 - **Land and tenure go to the Komitee.** Ideas that touch Farm 39, TRANCRAA, land tenure, or the mission settlement are sent to the Transformasie Komitee in writing when they are submitted, and its response is added to the page. An idea can be tabled once the Komitee responds or 21 days after it was sent, whichever comes first. The DevForum will be asked to confirm this at its November 2026 meeting.
@@ -73,6 +73,9 @@ A trust deed, drawn up with Cormac Cullinan, under which land can never be sold 
 ### [[concepts/can-the-valley-rely-on-trancraa|Can the Valley Rely on TRANCRAA?]]
 An idea in which the DevForum would decide, from the record of all 23 TRANCRAA areas, what its own plans for Farm 39 land should assume about a transfer, and would check that assumption every year. To be sent to the Transformasie Komitee in writing first, and tabled once it responds or 21 days after it was sent.
 
+### [[sos-nature-based-learning|A School of Specialisation in Nature-based Learning]]
+A school in the valley whose field of excellence is restoring land and water, built on the routes Western Cape schools already use to teach skills for work. To be tabled once its curricula have been worked through with the Minister of Education's office.
+
 ### [[concepts/the-palmiet-principle|The Palmiet Principle]]
 A way to notice and reward any act that helps the valley's rivers move from Category A to Category B, modelled on the palmiet stretch the Zonderend Water Users Association has restored upstream. To be sent to the Transformasie Komitee in writing first, and tabled once it responds or 21 days after it was sent.
 
@@ -84,7 +87,7 @@ How the DevForum could protect the valley's young initiatives while they grow, r
 
 ## How these fit together
 
-All sixteen ideas serve the DevForum's [[long-term-goal|long-term goal]] for 2038 and its five [[priorities/index|priorities]].
+All the ideas on this page serve the DevForum's [[goal|long-term goal]] for 2038 and its five [[priorities/index|priorities]].
 
 ## Have your say
 

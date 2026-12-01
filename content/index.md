@@ -11,7 +11,7 @@ This site belongs to the people of Ward 2, a valley below the Riviersonderend mo
 The DevForum (or Ward 2 Development Forum, W2DF) is where the people of these villages meet to plan together. This site is the DevForum's public record. It shows what's happening in the valley and what each project offers and needs.
 
 > [!tip] Read this site in your language
-> Use the language button to read any page in Afrikaans, isiXhosa, Sesotho or isiZulu. See [[reading-in-your-language|Reading this wiki in your language]].
+> Use the language button to read any page in Afrikaans, isiXhosa, Sesotho or isiZulu. See [[languages|Reading this wiki in your language]].
 
 ## Why the DevForum exists
 
@@ -21,7 +21,7 @@ The DevForum first met on 16 September 2026 to change that. Residents, farmers, 
 
 This site lets the whole valley see what's happening in one place. When the valley can see itself, it can plan for itself.
 
-In 2038, Genadendal will mark 300 years since the first Moravian mission in Southern Africa began there. The DevForum is working towards that date. See [[long-term-goal|Our Long-Term Goal]].
+In 2038, Genadendal will mark 300 years since the first Moravian mission in Southern Africa began there. The DevForum is working towards that date. See [[goal|Our Long-Term Goal]].
 
 ## What brings you here?
 
@@ -30,18 +30,18 @@ Choose the question closest to your own. Each one opens to show a few good place
 > [!question]- I live in the valley. What's happening near me?
 > - [[villages/index|Villages]]: choose your village to see the projects there, and those that serve the whole valley.
 > - [[register|The Register]]: every project on the site in one table.
-> - [[about-ward-2|About Ward 2]]: the seven settlements, and how the ward's land and government work.
+> - [[ward2|About Ward 2]]: the seven settlements, and how the ward's land and government work.
 
 > [!question]- I want to help, or I'm looking for help.
 > - [[register|The Register]]: use the tab for projects looking for help. Each project's page says what it needs and how to get involved.
 > - [[contact|Contact the moderators]] if you are not sure where to start. They can put you in touch.
 
 > [!question]- I run something in the valley and want people to find it.
-> - [[how-to-submit|How to Submit]]: a business, a farm, a congregation, a club, a service or a one-person practice all belong here.
+> - [[submit|How to Submit]]: a business, a farm, a congregation, a club, a service or a one-person practice all belong here.
 > - You can write in English or Afrikaans, or send a voice note on WhatsApp. See [[contact|Contact]].
 
 > [!question]- How did the valley come to be the way it is?
-> - [[about-ward-2|About Ward 2]]: a short introduction to the ward and its villages.
+> - [[ward2|About Ward 2]]: a short introduction to the ward and its villages.
 > - [[history/history-of-the-valley|History of the Valley]]: the full story, with a timeline.
 > - [[history/index|Valley History]]: pages on the peoples, institutions and historical figures who shaped the valley.
 > - [[challenges|Challenges: The Record and the Present State]]: the challenges Ward 2 has faced, and where each stands now. A research record that the DevForum hasn't yet adopted.
@@ -53,9 +53,9 @@ Choose the question closest to your own. Each one opens to show a few good place
 > - The DevForum leaves the land process to the bodies already dealing with it. [[about|About the DevForum]] explains how.
 
 > [!question]- Where is the valley heading?
-> - [[long-term-goal|Our Long-Term Goal]]: what the DevForum is working towards by 2038.
+> - [[goal|Our Long-Term Goal]]: what the DevForum is working towards by 2038.
 > - [[concepts/index|Ideas for the Valley]]: big ideas the valley could take up together. None is agreed yet, and each is tabled at a DevForum meeting first.
-> - [[future-of-the-valley|Future of the Valley]]: why 2038 matters, and what the next 300 years could hold.
+> - [[future|Future of the Valley]]: why 2038 matters, and what the next 300 years could hold.
 
 > [!question]- I would like to come to a DevForum meeting.
 > - [[about|About the DevForum]]: who takes part and what the DevForum does.
@@ -96,6 +96,6 @@ A moderator reads every page before it goes live. If a page describes a person o
 
 ## Take part
 
-- **Add a project.** See [[how-to-submit|How to Submit]].
+- **Add a project.** See [[submit|How to Submit]].
 - **Ask a question.** [[contact|Contact the moderators]] by email or WhatsApp.
-- **New to the site?** [[getting-started|Getting Started]] walks you through it.
+- **New to the site?** [[start|Getting Started]] walks you through it.

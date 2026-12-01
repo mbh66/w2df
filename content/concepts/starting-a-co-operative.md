@@ -212,7 +212,7 @@ Each co-operative's members would own it, with one vote each. They would elect a
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] names co-operatives as one of the tools for building a BioConomy in the valley [MS]. This route sits in the economic sphere, where the guiding value is cooperation.
+The DevForum's [[goal|long-term goal]] names co-operatives as one of the tools for building a BioConomy in the valley [MS]. This route sits in the economic sphere, where the guiding value is cooperation.
 
 It serves three of the DevForum's [[priorities/index|priorities]]: [[priorities/agriculture-food-sovereignty|Agriculture and Food Sovereignty]], [[priorities/business-procurement|Business Development and Local Procurement]], and [[priorities/education-skills|Education and Skills]].
 
@@ -242,13 +242,13 @@ For each group:
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November 2026 meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November 2026 meeting.
 
 ## Related
 
 - [[concepts/index|Ideas for the Valley]]
 - [[concepts/valley-of-grace-agri-heritage-co-operative|Valley of Grace Agri-Heritage Co-operative]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[ward-2-development-forum|Ward 2 Development Forum (W2DF)]]
 - [[economic/index|Economic]]
 

@@ -10,4 +10,4 @@ What you will find here: tour guides, accommodation, restaurants, wedding and ev
 
 A business that mainly serves residents belongs under [[economic/business/index|Business]].
 
-Part of the [[economic/index|Economic]] sphere. Entries filed here appear below. To add one, see [[how-to-submit|How to Submit]].
+Part of the [[economic/index|Economic]] sphere. Entries filed here appear below. To add one, see [[submit|How to Submit]].

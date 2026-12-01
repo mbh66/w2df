@@ -38,7 +38,7 @@ These works are covered in depth on their own pages, which say what each holds a
 
 ## Add research
 
-If you know of research on the valley that is not listed here, or hold a copy of a work marked "no", contact the moderators via [[how-to-submit|How to Submit]]. Give the author, title, year, and where the work can be found.
+If you know of research on the valley that is not listed here, or hold a copy of a work marked "no", contact the moderators via [[submit|How to Submit]]. Give the author, title, year, and where the work can be found.
 
 The people whose research helps write the site are named on [[contributors/index|Research Contributors]], with their agreement.
 
@@ -46,4 +46,4 @@ The people whose research helps write the site are named on [[contributors/index
 
 - [[contributors/index|Research Contributors]]
 - [[history/index|Valley History]]
-- [[how-to-submit|How to Submit]]
+- [[submit|How to Submit]]

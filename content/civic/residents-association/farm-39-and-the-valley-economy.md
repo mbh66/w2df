@@ -205,7 +205,7 @@ None stated yet.
 
 ## How to get involved
 
-If you hold records about investment in the valley, such as a building plan decision, a budget line, a rezoning, a water licence or a lease, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records about investment in the valley, such as a building plan decision, a budget line, a rezoning, a water licence or a lease, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

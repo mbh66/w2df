@@ -67,7 +67,7 @@ The department manages schools through eight education districts [MS]. It names 
 
 ## Have your say
 
-If you know more about Western Cape Education Department's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Western Cape Education Department's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -75,7 +75,7 @@ Schmidt was born 39 years after Comenius died, so the two never met [IC]. The li
 ## His legacy in the valley
 
 - The school he began is now [[lr-schmidt-primary|L.R. Schmidt Primary School]] in George Schmidt Avenue, Genadendal [IC].
-- 23 April 2038 marks 300 years since he settled at Baviaanskloof. See [[future-of-the-valley|Future of the Valley]].
+- 23 April 2038 marks 300 years since he settled at Baviaanskloof. See [[future|Future of the Valley]].
 - The [[genadendal-mission-museum|Genadendal Mission Museum]] keeps the history of the mission he started [MS].
 
 ## What is still open
@@ -94,7 +94,7 @@ Schmidt was born 39 years after Comenius died, so the two never met [IC]. The li
 - [[history/people/missionaries-of-1792|The Missionaries of 1792]]
 - [[history/index|Valley History]]
 - [[history/history-of-the-valley|History of the Valley]]
-- [[future-of-the-valley|Future of the Valley]]
+- [[future|Future of the Valley]]
 - [[villages/genadendal|Genadendal]]
 - [[lr-schmidt-primary|L.R. Schmidt Primary School]]
 - [[moravian-church-genadendal|Moravian Church Genadendal]]

@@ -41,7 +41,7 @@ None stated yet.
 - An email newsletter for residents [MS]
 
 ## How to get involved
-Follow GRRO on [Facebook](https://www.facebook.com/greytonratepayers/), where there is a link to sign up for its newsletter. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Follow GRRO on [Facebook](https://www.facebook.com/greytonratepayers/), where there is a link to sign up for its newsletter. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greybos-neighbourhood-watch|Greybos Neighbourhood Watch]]

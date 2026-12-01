@@ -21,7 +21,7 @@ This list fills itself. Any initiative on the site that is tagged with this prio
 
 ![[business-procurement.base]]
 
-To add an initiative, see [[how-to-submit|How to Submit]].
+To add an initiative, see [[submit|How to Submit]].
 
 ## Related
 

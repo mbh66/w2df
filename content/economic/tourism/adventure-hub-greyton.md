@@ -52,7 +52,7 @@ The Adventure Hub is a café, outdoor store, and information centre at 29 Main R
 - **Local knowledge.** Information and tips for visitors on what to do in and around Greyton [MS]
 
 ## How to get involved
-Visit the store on Main Road, book an experience, or apply to become a Hub Partner through the [Adventure Hub website](https://theadventurehub.co.za/become-a-hub-member/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Visit the store on Main Road, book an experience, or apply to become a Hub Partner through the [Adventure Hub website](https://theadventurehub.co.za/become-a-hub-member/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[genadendal-mission-museum|Genadendal Mission Museum]]

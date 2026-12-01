@@ -127,7 +127,7 @@ A trust representing the whole ward would own or hold the land and buildings and
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] groups the valley's life into three spheres, each with its own rule. The campus would follow all three:
+The DevForum's [[goal|long-term goal]] groups the valley's life into three spheres, each with its own rule. The campus would follow all three:
 
 - **Freedom (cultural).** Each school keeps its own language and character. The community decides what the campus is for.
 - **Equality (civic).** The trust holds the campus for the whole ward. Every valley learner has the same access to the training centre and the learning centre. Bursary places go to learners from every village. No path is second class.
@@ -173,11 +173,11 @@ The first parts could start small. Training courses for adults could begin in 20
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting. The full working detail is on the [High School Decision Tool](https://hs.valleyofgrace.co.za/options/long-term/learning-campus).
+Contact the moderators via [[submit|How to Submit]], or come to the November meeting. The full working detail is on the [High School Decision Tool](https://hs.valleyofgrace.co.za/options/long-term/learning-campus).
 
 ## Related
 
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[cultural/education/emil-weder-secondary|Emil Weder Secondary School]]
 - [[concepts/vorming|Vorming]]
 - [[concepts/the-palmiet-principle|The Palmiet Principle]]

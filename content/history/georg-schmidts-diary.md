@@ -20,7 +20,7 @@ updated: 2026-11-04
 [[history/people/georg-schmidt|Georg Schmidt]] kept a diary and wrote letters to his church during his years at the Cape, from 1737 to 1744 [MS]. They are the earliest written record of the mission at Baviaanskloof, now Genadendal, and most of what is known about his first students, among them [[history/people/magdalena|Magdalena]], [[history/people/africo|Africo]], and [[history/people/kupido-and-willem|Kupido and Willem]], comes from them [MS]. In 1981 the diary and letters were published in print, in the languages they were written in, with an Afrikaans translation [IC]. This page describes that edition, what it could settle for this wiki, and how it relates to [[history/the-genadendal-diaries|The Genadendal Diaries]] kept by the missionaries who came after him.
 
 > [!warning] We have not been able to trace a copy
-> The moderators have not yet found a copy of the 1981 edition to consult, and no digital version could be found online. The facts on this page come from library catalogue records and from the histories that cite the diary. If you own or can lend a copy, or know of one in a library in the Western Cape, please contact the moderators via [[how-to-submit|How to Submit]].
+> The moderators have not yet found a copy of the 1981 edition to consult, and no digital version could be found online. The facts on this page come from library catalogue records and from the histories that cite the diary. If you own or can lend a copy, or know of one in a library in the Western Cape, please contact the moderators via [[submit|How to Submit]].
 
 > [!info] What the letters in square brackets mean
 > Facts on this page are followed by a tag that shows where they come from.
@@ -80,7 +80,7 @@ Until 28 September 2026, the pages on [[history/people/georg-schmidt|Georg Schmi
 
 ## Have your say
 
-If you have a copy of this book, can read the old German or French hand, or can help translate from the Afrikaans, contact the moderators via [[how-to-submit|How to Submit]].
+If you have a copy of this book, can read the old German or French hand, or can help translate from the Afrikaans, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

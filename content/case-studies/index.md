@@ -26,4 +26,4 @@ How a volunteer non-profit in the Waterberg District of Limpopo started, how it 
 
 ## Have your say
 
-If you know of a case the DevForum could learn from, or more about a case listed here, contact the moderators via [[how-to-submit|How to Submit]].
+If you know of a case the DevForum could learn from, or more about a case listed here, contact the moderators via [[submit|How to Submit]].

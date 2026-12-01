@@ -143,7 +143,7 @@ The DevForum reads the system as part of what a place-based economy for the vall
 
 ## Have your say
 
-To correct or add to this page, see [[how-to-submit|How to Submit]].
+To correct or add to this page, see [[submit|How to Submit]].
 
 ## Related
 

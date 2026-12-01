@@ -123,7 +123,7 @@ The mission land at Genadendal took neither path. Mission stations were given la
 
 ## Have your say
 
-To correct a fact, add a record, or read these changes differently, contact the moderators via [[how-to-submit|How to Submit]].
+To correct a fact, add a record, or read these changes differently, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

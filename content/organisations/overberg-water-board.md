@@ -63,7 +63,7 @@ A water board supplies water in bulk to municipalities and other users in its ar
 
 ## Have your say
 
-If you know more about Overberg Water Board's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Overberg Water Board's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

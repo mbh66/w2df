@@ -52,7 +52,7 @@ Stallholders live in the Overberg and sell only what they grow, bake, brew, or m
 - **Conservation society membership.** Supporter membership (R100) can be bought at the society's stand at the market [MS]
 
 ## How to get involved
-To apply for a stall, contact the Greyton Conservation Society through its [market page](https://greytonconservationsociety.com/market/) or ask in the market's Facebook group. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+To apply for a stall, contact the Greyton Conservation Society through its [market page](https://greytonconservationsociety.com/market/) or ask in the market's Facebook group. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greyton-conservation-society|Greyton Conservation Society]]

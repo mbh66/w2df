@@ -11,4 +11,4 @@ What you will find here: shops and markets, crafts, photography and other creati
 
 A business that mainly serves visitors, such as a guesthouse, a guided tour, or a wedding venue, belongs under [[economic/tourism/index|Tourism]].
 
-Part of the [[economic/index|Economic]] sphere. Entries filed here appear below. To add one, see [[how-to-submit|How to Submit]].
+Part of the [[economic/index|Economic]] sphere. Entries filed here appear below. To add one, see [[submit|How to Submit]].

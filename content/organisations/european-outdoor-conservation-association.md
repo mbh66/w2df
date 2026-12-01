@@ -66,7 +66,7 @@ Wild Restoration's project "Be wild and rewild the mountains in the Cape Floral 
 
 ## Have your say
 
-If you know more about the European Outdoor Conservation Association's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the European Outdoor Conservation Association's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

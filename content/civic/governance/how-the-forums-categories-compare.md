@@ -78,5 +78,5 @@ Nothing in a residents' association's portfolios conflicts with the register. An
 - [[villages/next-door-different-rules|Next Door, Different Rules]]
 - [[civic/governance/ward-2-development-forum|Ward 2 Development Forum]]
 - [[priorities/index|DevForum Priorities]]
-- [[getting-started|Getting Started]]
+- [[start|Getting Started]]
 - [[about|About the DevForum]]

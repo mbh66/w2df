@@ -51,7 +51,7 @@ None stated yet.
 - **Jobs.** A team of 14 workers, employed through the Expanded Public Works Programme (EPWP), runs the nursery [MS]
 
 ## How to get involved
-Get in touch through the [ZWUA website](https://zonderend.co.za/contact/) before visiting the nursery. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Get in touch through the [ZWUA website](https://zonderend.co.za/contact/) before visiting the nursery. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[wild-restoration|Wild Restoration]]

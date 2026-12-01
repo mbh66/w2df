@@ -49,7 +49,7 @@ The Greyton Tourism Bureau runs a visitor information office at 29 Main Road, Gr
 - **Village history and map.** A history of Greyton from the Hassequa Khoikhoi to the founding of the village in 1854, and a downloadable village map [MS]
 
 ## How to get involved
-List your business or event through the [Greyton Tourism website](https://greytontourism.com/membership-account/membership-levels/), or visit the office on Main Road. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+List your business or event through the [Greyton Tourism website](https://greytontourism.com/membership-account/membership-levels/), or visit the office on Main Road. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[adventure-hub-greyton|Adventure Hub Greyton]]

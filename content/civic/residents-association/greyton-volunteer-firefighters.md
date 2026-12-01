@@ -45,7 +45,7 @@ GVF started with a borrowed trailer and water tank, and later used an old fire t
 - Fire safety talks for learners [TBV]
 
 ## How to get involved
-Donate or volunteer through the [GVF website](https://greytonfire.org/). In an emergency, use the fire number on that website. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Donate or volunteer through the [GVF website](https://greytonfire.org/). In an emergency, use the fire number on that website. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greybos-neighbourhood-watch|Greybos Neighbourhood Watch]]

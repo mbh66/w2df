@@ -16,7 +16,7 @@ links:
   - https://zenodo.org/records/18095167
   - https://archive.org/details/genadendaldiarie0000mars
   - https://github.com/mbh66/genadendal-diaries
-contributors: ["Samuel Baatjies"]
+contributors: ["Samuel Baatjes"]
 updated: 2026-11-04
 ---
 
@@ -93,7 +93,7 @@ The makers call these files "working and reading versions" [MS]. The transcripti
 
 ## Have your say
 
-If you can read the old German or Dutch hand, know the diaries, or can help translate them, contact the moderators via [[how-to-submit|How to Submit]].
+If you can read the old German or Dutch hand, know the diaries, or can help translate them, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 
@@ -109,7 +109,7 @@ If you can read the old German or Dutch hand, know the diaries, or can help tran
 
 ## Contributors
 
-- Digital transcriptions pointed out by Samuel Baatjies, museum educator at the Genadendal Mission Museum, 2026.
+- Digital transcriptions pointed out by Samuel Baatjes, museum educator at the Genadendal Mission Museum, 2026.
 
 ## References
 

@@ -77,7 +77,7 @@ The Premier of the Western Cape is the head of the province's government [IC]. T
 
 ## Have your say
 
-If you know more about the Premier's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the Premier's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -37,7 +37,7 @@ None stated yet.
 - Mass at 15:30 on the second and fourth Saturday of each month [MS]
 
 ## How to get involved
-See the [Archdiocese of Cape Town's page for Greyton](https://adct.org.za/greyton/) for current times. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+See the [Archdiocese of Cape Town's page for Greyton](https://adct.org.za/greyton/) for current times. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[moravian-church-genadendal|Moravian Church Genadendal]]

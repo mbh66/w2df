@@ -144,7 +144,7 @@ Each person forms themselves; no one can do it for them. The DevForum would deci
 
 ## How it fits the DevForum's goal
 
-The idea serves the [[priorities/education-skills|Education and Skills]] priority, because it treats the valley's land as a place of lifelong learning. It serves the [[priorities/conservation-environment|Conservation and Environment]] priority, because restoration is its main practice. It fits [[long-term-goal|Our Long-Term Goal]] for 2038, and it gives a reason for the order in which things are done: people first, then the money.
+The idea serves the [[priorities/education-skills|Education and Skills]] priority, because it treats the valley's land as a place of lifelong learning. It serves the [[priorities/conservation-environment|Conservation and Environment]] priority, because restoration is its main practice. It fits [[goal|Our Long-Term Goal]] for 2038, and it gives a reason for the order in which things are done: people first, then the money.
 
 ## What is still open
 
@@ -165,7 +165,7 @@ The idea serves the [[priorities/education-skills|Education and Skills]] priorit
 
 ## Have your say
 
-To comment on this idea, see [[how-to-submit|How to Submit]] or raise it at the next DevForum meeting.
+To comment on this idea, see [[submit|How to Submit]] or raise it at the next DevForum meeting.
 
 ## Related
 

@@ -85,7 +85,7 @@ Each of the three biggest lenders has said why, in its own words:
 
 ## Have your say
 
-If you have questions about the bond, or know more about clearing in the valley's mountains, contact the moderators via [[how-to-submit|How to Submit]].
+If you have questions about the bond, or know more about clearing in the valley's mountains, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

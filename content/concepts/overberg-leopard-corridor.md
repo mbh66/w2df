@@ -139,7 +139,7 @@ Nothing has been costed, including a camera survey of the valley's mountains [MS
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] plans a BioConomy that keeps more of what the valley has in the valley. This idea would turn the valley's mountains and their leopards into work for local people, and use part of what visitors spend to look after both.
+The DevForum's [[goal|long-term goal]] plans a BioConomy that keeps more of what the valley has in the valley. This idea would turn the valley's mountains and their leopards into work for local people, and use part of what visitors spend to look after both.
 
 It follows the three values of the long-term goal:
 
@@ -172,7 +172,7 @@ It serves four of the DevForum's [[priorities/index|priorities]]: [[priorities/t
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the next DevForum meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the next DevForum meeting.
 
 ## Related
 
@@ -186,7 +186,7 @@ Contact the moderators via [[how-to-submit|How to Submit]], or come to the next 
 - [[cultural/sport-heritage-arts-culture/genadendal-mission-museum|Genadendal Mission Museum]]
 - [[priorities/conservation-environment|Conservation and Environment]]
 - [[priorities/tourism-development|Tourism Development]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[concepts/index|Ideas for the Valley]]
 
 ## References

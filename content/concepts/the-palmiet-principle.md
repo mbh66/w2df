@@ -197,7 +197,7 @@ Nothing has been costed. The river log and the river walk would cost very little
 
 ## How it fits the DevForum's goal
 
-The idea serves the [[priorities/conservation-environment|Conservation and Environment]] priority, because it would restore rivers and their banks. It serves the [[priorities/tourism-development|Tourism Development]] priority, because Adopt a River would give Greyton's tourism businesses a stake in the rivers their visitors see, and a new experience to offer them. It serves the [[priorities/education-skills|Education and Skills]] priority, because schools could adopt stretches and learn from them. It also fits [[long-term-goal|Our Long-Term Goal]], which plans for the valley to keep more of what it has, including water in the ground.
+The idea serves the [[priorities/conservation-environment|Conservation and Environment]] priority, because it would restore rivers and their banks. It serves the [[priorities/tourism-development|Tourism Development]] priority, because Adopt a River would give Greyton's tourism businesses a stake in the rivers their visitors see, and a new experience to offer them. It serves the [[priorities/education-skills|Education and Skills]] priority, because schools could adopt stretches and learn from them. It also fits [[goal|Our Long-Term Goal]], which plans for the valley to keep more of what it has, including water in the ground.
 
 ## What is still open
 
@@ -223,7 +223,7 @@ The idea serves the [[priorities/conservation-environment|Conservation and Envir
 
 ## Have your say
 
-To comment on this idea, see [[how-to-submit|How to Submit]] or raise it at the next DevForum meeting.
+To comment on this idea, see [[submit|How to Submit]] or raise it at the next DevForum meeting.
 
 ## Related
 

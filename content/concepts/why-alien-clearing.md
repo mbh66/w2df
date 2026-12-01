@@ -133,7 +133,7 @@ Each landholder would decide whether work happens on their land. Anything on Far
 
 ## How it fits the DevForum's goal
 
-This idea follows the three values of the [[long-term-goal|long-term goal]]:
+This idea follows the three values of the [[goal|long-term goal]]:
 
 - **Cooperation (economic).** The valley would build a service that others pay for, with its own proof.
 - **Equality (civic).** Landholders would hold the records of what their land gives, on the same footing as the bodies that buy water.
@@ -162,7 +162,7 @@ It serves the DevForum's [[priorities/conservation-environment|Conservation and 
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November meeting.
 
 ## Related
 
@@ -177,7 +177,7 @@ Contact the moderators via [[how-to-submit|How to Submit]], or come to the Novem
 - [[rules/national-water-act|National Water Act]]
 - [[villages/farm-39|Farm 39]]
 - [[organisations/capenature|CapeNature]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[concepts/index|Ideas for the Valley]]
 - BioConomy Wiki. [Water Retention Landscapes](https://wiki.bioconomy.earth/concepts/water-retention-landscapes). The general idea, its history and the full evidence.
 

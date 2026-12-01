@@ -112,7 +112,7 @@ flowchart TD
 - [[history/people/georg-schmidt|Georg Schmidt]]
 - [[history/index|Valley History]]
 - [[history/history-of-the-valley|History of the Valley]]
-- [[future-of-the-valley|Future of the Valley]]
+- [[future|Future of the Valley]]
 - [[lr-schmidt-primary|L.R. Schmidt Primary School]]
 - [[genadendal-mission-museum|Genadendal Mission Museum]]
 

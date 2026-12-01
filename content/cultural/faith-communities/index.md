@@ -8,4 +8,4 @@ date: 2026-09-22
 
 What you will find here: the Moravian Church and its congregations, other congregations across the valley, and initiatives shared between faiths.
 
-Part of the [[cultural/index|Cultural]] sphere. Entries filed here appear below. To add one, see [[how-to-submit|How to Submit]].
+Part of the [[cultural/index|Cultural]] sphere. Entries filed here appear below. To add one, see [[submit|How to Submit]].

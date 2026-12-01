@@ -80,7 +80,7 @@ CapeNature describes itself as the province's chief custodian of the natural env
 
 ## Have your say
 
-If you know more about CapeNature's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about CapeNature's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

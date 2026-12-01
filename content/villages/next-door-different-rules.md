@@ -126,7 +126,7 @@ In the DevForum's reading, each way of deciding works best among people who alre
 - **In Boschmanskloof and Madiba Park,** anything that touches the land goes to the Transformasie Komitee first. That includes building, fencing, food gardens on open ground, water, toilets, and clearing a site. This register sends every entry of this kind to the Komitee for review before it is published.
 - **In Madiba Park,** speak with residents before planning anything for them. This register keeps one rule for every page: no proposal about a group of people without that group present.
 - **Bring people in before anything is written.** The DevForum has agreed that the communities a proposal affects should help shape it from the start. A plan that arrives finished is harder to shape together, even when it is a good plan.
-- **Bring your idea to the DevForum.** The [[civic/governance/ward-2-development-forum|Ward 2 Development Forum]] works across the whole valley, and can bring the right people into one room. See [[how-to-submit|How to Submit]].
+- **Bring your idea to the DevForum.** The [[civic/governance/ward-2-development-forum|Ward 2 Development Forum]] works across the whole valley, and can bring the right people into one room. See [[submit|How to Submit]].
 
 ## What is still open
 
@@ -139,7 +139,7 @@ In the DevForum's reading, each way of deciding works best among people who alre
 
 ## Have your say
 
-If you live in Heuwelkroon, Boschmanskloof, or Madiba Park, or represent a body named here, the moderators would like to hear how you see it. Contact them through [[how-to-submit|How to Submit]]. Accounts are added in the words of the people who give them.
+If you live in Heuwelkroon, Boschmanskloof, or Madiba Park, or represent a body named here, the moderators would like to hear how you see it. Contact them through [[submit|How to Submit]]. Accounts are added in the words of the people who give them.
 
 ## Related
 

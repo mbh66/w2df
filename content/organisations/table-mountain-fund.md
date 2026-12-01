@@ -74,7 +74,7 @@ The valley lies inside the Cape Floristic Region, the area the Fund covers [IC].
 
 ## Have your say
 
-If you know more about the Table Mountain Fund's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the Table Mountain Fund's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

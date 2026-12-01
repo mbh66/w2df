@@ -97,7 +97,7 @@ The DevForum's convenor reads Formation First as close to Bildung, the European 
 
 ## Have your say
 
-If you know more about The Shift's work, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about The Shift's work, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

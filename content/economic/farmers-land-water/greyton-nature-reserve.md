@@ -85,7 +85,7 @@ The Greyton Conservation Society says CapeNature's stewardship panel has approve
 ## How to get involved
 Visitors enter on foot from the gate at the northern end of Park Street in Greyton [IC]. Dogs and mountain bikes are not allowed in the reserve [IC]. Trail maps are available from Adventure Hub Greyton and Pure Café, and permits for the Boesmanskloof trail from Greyton Tourism [MS]. Streams can rise quickly in winter, there is little water or shade on the higher slopes in summer, and baboons should be ignored and never fed [MS].
 
-To join a hack or donate, see the [Greyton Conservation Society's website](https://greytonconservationsociety.com/nature-programme/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+To join a hack or donate, see the [Greyton Conservation Society's website](https://greytonconservationsociety.com/nature-programme/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[economic/farmers-land-water/greyton-conservation-society|Greyton Conservation Society]]

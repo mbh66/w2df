@@ -8,4 +8,4 @@ date: 2026-09-22
 
 What you will find here: the Genadendal Mission Museum, heritage guide training, sport clubs (football, running, cycling, hiking), the Moravian brass band and other music, craft groups, after-school sport and arts, and events for the 2038 tercentenary.
 
-Part of the [[cultural/index|Cultural]] sphere. Entries filed here appear below. To add one, see [[how-to-submit|How to Submit]].
+Part of the [[cultural/index|Cultural]] sphere. Entries filed here appear below. To add one, see [[submit|How to Submit]].

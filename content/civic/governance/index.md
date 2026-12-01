@@ -8,4 +8,4 @@ date: 2026-09-22
 
 What you will find here: the DevForum itself (its constitution, minutes, and members), the rules for this site, the Transformasie Komitee's mandate, the relationship with Theewaterskloof Municipality, and agreements between organisations.
 
-Part of the [[civic/index|Civic]] sphere. Entries filed here appear below. To add one, see [[how-to-submit|How to Submit]].
+Part of the [[civic/index|Civic]] sphere. Entries filed here appear below. To add one, see [[submit|How to Submit]].

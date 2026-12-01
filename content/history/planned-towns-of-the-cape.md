@@ -110,7 +110,7 @@ In the terms of the [[history/the-time-model|TIME model]] used on [[history/the-
 
 ## Have your say
 
-If you know where the saying comes from, hold early deeds or plans of Greyton, or know the history of another planned village in the Overberg, contact the moderators via [[how-to-submit|How to Submit]].
+If you know where the saying comes from, hold early deeds or plans of Greyton, or know the history of another planned village in the Overberg, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

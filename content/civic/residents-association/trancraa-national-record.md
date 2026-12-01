@@ -304,7 +304,7 @@ None stated yet.
 
 ## How to get involved
 
-If you hold records from any of the 23 TRANCRAA areas, such as a Gazette notice, a title deed handover, a CPA report or a court ruling, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records from any of the 23 TRANCRAA areas, such as a Gazette notice, a title deed handover, a CPA report or a court ruling, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

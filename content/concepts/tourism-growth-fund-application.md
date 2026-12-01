@@ -82,12 +82,12 @@ The application was being prepared for submission by the end of September 2026 [
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November meeting.
 
 ## Related
 
 - [[priorities/tourism-development|Tourism Development]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]
 - [[concepts/index|Ideas for the Valley]]
 - [[rules/tourism-act|Tourism Act]]

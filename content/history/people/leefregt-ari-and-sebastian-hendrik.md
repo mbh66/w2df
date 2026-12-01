@@ -61,7 +61,7 @@ The English artist George French Angas visited Genadendal in 1846 and painted Le
 
 ## Have your say
 
-If you know of these men, their families, or any words of the old language remembered in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know of these men, their families, or any words of the old language remembered in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

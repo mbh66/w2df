@@ -71,7 +71,7 @@ Elsenburg offers a B.Agric degree, a Diploma in Agriculture, and Equine Studies,
 
 ## Have your say
 
-If you know more about Western Cape Department of Agriculture's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Western Cape Department of Agriculture's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

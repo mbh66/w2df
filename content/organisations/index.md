@@ -29,7 +29,7 @@ Use the tabs above the table to see one group at a time.
 ## Organisations outside the valley
 
 > [!warning] Pages written before anyone was asked
-> None of the organisations outside the valley have been asked about their page yet. Each page describes the organisation only through what it has said or done in public, with a tag after each fact showing where it comes from. Each page opens with questions for the organisation, and will be corrected when it replies. To correct or add to a page, see [[how-to-submit|How to Submit]].
+> None of the organisations outside the valley have been asked about their page yet. Each page describes the organisation only through what it has said or done in public, with a tag after each fact showing where it comes from. Each page opens with questions for the organisation, and will be corrected when it replies. To correct or add to a page, see [[submit|How to Submit]].
 
 None of these organisations is a DevForum initiative, so they do not appear on [[register|The Register]].
 

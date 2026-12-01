@@ -66,7 +66,7 @@ Its South African team works on care for street dogs, ending cosmetics testing o
 
 ## Have your say
 
-If you know more about Humane World for Animals's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Humane World for Animals's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

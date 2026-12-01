@@ -69,7 +69,7 @@ Wild Restoration names Natural State among its partners, for "bioacoustic monito
 
 ## Have your say
 
-If you know more about Natural State's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Natural State's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

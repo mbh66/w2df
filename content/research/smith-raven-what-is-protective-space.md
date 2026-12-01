@@ -1,12 +1,12 @@
 ---
-title: "What Is Protective Space?"
-description: "A journal article by A. Smith and R. Raven (2012) on how new practices are protected while they grow, in Research Policy. Cited on 2 pages of the register."
+title: What Is Protective Space?
+description: A journal article by A. Smith and R. Raven (2012) on how new practices are protected while they grow, in Research Policy. Cited on 2 pages of the register.
 type: source
 source_kind: Journal article
-author: "A. Smith and R. Raven"
+author: A. Smith and R. Raven
 year: 2012
 field: Society and governance
-read: "no"
+read: no
 tags:
   - lang/en
 date: 2026-11-17
@@ -14,7 +14,7 @@ draft: false
 links:
   - https://doi.org/10.1016/j.respol.2011.12.012
 cited_on:
-  - "[[guiding-ethos|Our Guiding Ethos]]"
+  - "[[ethos|Our Guiding Ethos]]"
   - "[[concepts/protecting-young-initiatives|Protecting Young Initiatives in the Open]]"
 updated: 2026-11-17
 ---
@@ -29,7 +29,7 @@ The register lists this work but has not yet read it in full.
 
 ## Pages that cite it
 
-- [[guiding-ethos|Our Guiding Ethos]]
+- [[ethos|Our Guiding Ethos]]
 - [[concepts/protecting-young-initiatives|Protecting Young Initiatives in the Open]]
 
 ## Related

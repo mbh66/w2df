@@ -109,7 +109,7 @@ None stated yet.
 
 ## How to get involved
 
-If you live in Madiba Park, or represent a body named here, and want your account added, contact the moderators via [[how-to-submit|How to Submit]].
+If you live in Madiba Park, or represent a body named here, and want your account added, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

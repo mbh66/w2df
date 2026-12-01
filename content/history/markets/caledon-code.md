@@ -109,7 +109,7 @@ Genadendal had more than 1,000 Khoekhoe residents by 1806 [MS]. Mission stations
 
 ## Have your say
 
-If your family holds stories or papers from the years of passes and contracts, contact the moderators via [[how-to-submit|How to Submit]].
+If your family holds stories or papers from the years of passes and contracts, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

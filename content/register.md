@@ -23,4 +23,4 @@ This table lists every initiative in the valley that's given approval to be list
 | customers | Buyers, visitors, bookings, or advertisers |
 | partners | Organisations to work with |
 
-To add an initiative, see [[how-to-submit|How to Submit]]. To offer help, open the initiative's page and follow its "How to get involved" section.
+To add an initiative, see [[submit|How to Submit]]. To offer help, open the initiative's page and follow its "How to get involved" section.

@@ -30,7 +30,7 @@ Brian Rycroft was a South African botanist who led the National Botanic Gardens 
 > - **[TBV] To Be Verified.** Seems likely, but nobody has confirmed it yet.
 
 > [!note] Right of reply
-> Brian Rycroft died in 1990, within living memory. His family and people who knew him are invited to correct or add to this page through [[how-to-submit|How to Submit]].
+> Brian Rycroft died in 1990, within living memory. His family and people who knew him are invited to correct or add to this page through [[submit|How to Submit]].
 
 ## At a glance
 

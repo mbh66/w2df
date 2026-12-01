@@ -48,7 +48,7 @@ None stated yet.
 - Sunday worship and the life of the congregation [MS]
 
 ## How to get involved
-For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[moravian-church-voorstekraal|Moravian Church Voorstekraal]]

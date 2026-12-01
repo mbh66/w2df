@@ -61,7 +61,7 @@ The Greyton Nature Programme covers reserve management, trails and signs, ranger
 
 ## Have your say
 
-If you know more about Sophia Foundation's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Sophia Foundation's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

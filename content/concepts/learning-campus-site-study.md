@@ -212,7 +212,7 @@ No one has been asked whether the campus could use any of this land.
 
 ## Have your say
 
-If you know these sites, the river, the old road to Option 5, or how the land is used today, contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting.
+If you know these sites, the river, the old road to Option 5, or how the land is used today, contact the moderators via [[submit|How to Submit]], or come to the November meeting.
 
 ## Related
 

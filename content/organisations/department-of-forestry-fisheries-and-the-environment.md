@@ -120,7 +120,7 @@ The National Waste Management Strategy of 2020 aims to divert 45% of waste from 
 
 ## Relevance to W2DF
 
-- [[challenges|Challenges]], [[future-of-the-valley|Future of the Valley]], and [[history/history-of-greyton|History of Greyton]] cite the department's listing of Greyton Shale Fynbos.
+- [[challenges|Challenges]], [[future|Future of the Valley]], and [[history/history-of-greyton|History of Greyton]] cite the department's listing of Greyton Shale Fynbos.
 - [[concepts/why-alien-clearing|Why Alien Clearing?]], an idea not yet agreed, on how clearing could be paid for.
 
 ## What is still open
@@ -133,7 +133,7 @@ The National Waste Management Strategy of 2020 aims to divert 45% of waste from 
 
 ## Have your say
 
-If you know more about the Department of Forestry, Fisheries and the Environment's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the Department of Forestry, Fisheries and the Environment's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

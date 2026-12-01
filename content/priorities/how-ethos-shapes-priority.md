@@ -17,7 +17,7 @@ links:
 updated: 2026-11-18
 ---
 
-[[guiding-ethos|Our Guiding Ethos]] sets out the community economy the DevForum works from, and the eight questions every initiative answers. Each of the DevForum's [[priorities/index|priorities]] is paired with one idea from it, and has tests of its own. Each also says what a visitor could find. The champion for each priority uses these tests alongside the eight questions.
+[[ethos|Our Guiding Ethos]] sets out the community economy the DevForum works from, and the eight questions every initiative answers. Each of the DevForum's [[priorities/index|priorities]] is paired with one idea from it, and has tests of its own. Each also says what a visitor could find. The champion for each priority uses these tests alongside the eight questions.
 
 > [!info] What the letters in square brackets mean
 > Facts on this page are followed by a tag that shows where they come from.
@@ -107,7 +107,7 @@ Invasive alien trees take water that would otherwise reach the rivers, and a 201
 
 Holding water high in a catchment can leave less for people downstream [TBV]. Farmers and towns below share the same river.
 
-A visitor could walk a stretch of river with the people restoring it, and help for a morning. Under [[concepts/the-palmiet-principle|The Palmiet Principle]], a tourism business could adopt a stretch, as [[long-term-goal|Our Long-Term Goal]] suggests.
+A visitor could walk a stretch of river with the people restoring it, and help for a morning. Under [[concepts/the-palmiet-principle|The Palmiet Principle]], a tourism business could adopt a stretch, as [[goal|Our Long-Term Goal]] suggests.
 
 The tests:
 
@@ -118,11 +118,11 @@ The tests:
 
 ## Have your say
 
-To question these pairings or add to them, raise it at a DevForum meeting, or see [[how-to-submit|How to Submit]].
+To question these pairings or add to them, raise it at a DevForum meeting, or see [[submit|How to Submit]].
 
 ## Related
 
-- [[guiding-ethos|Our Guiding Ethos]]
+- [[ethos|Our Guiding Ethos]]
 - [[priorities/index|DevForum Priorities]]
 - [[concepts/valley-of-grace-agri-heritage-co-operative|Valley of Grace Agri-Heritage Co-operative]]
 - [[concepts/the-palmiet-principle|The Palmiet Principle]]

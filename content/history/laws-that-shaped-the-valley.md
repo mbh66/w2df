@@ -183,7 +183,7 @@ This section is the DevForum's reading.
 - The law under which the Greyton Nature Reserve was proclaimed in 1977.
 - How the Moravian Church, residents, and the Transformasie Komitee read these laws, in their own words.
 
-If you know of a law or order that shaped the valley and is missing here, or hold documents about any of the open questions, the moderators would like to hear from you through [[how-to-submit|How to Submit]].
+If you know of a law or order that shaped the valley and is missing here, or hold documents about any of the open questions, the moderators would like to hear from you through [[submit|How to Submit]].
 
 ## Related
 

@@ -28,7 +28,7 @@ This section holds the history of the valley and the people who shaped it. It is
 - [[history/the-valley-through-time|The Valley Through TIME]]. A reference table of the valley's history through the [[history/the-time-model|TIME model]]: when Tribes, Institutions, and Markets were each most dominant, their main developments to 2038, and the first signs of Emergent.
 - [[history/laws-that-shaped-the-valley|The Laws That Shaped the Valley]]. The laws and orders that shaped the valley, from Khoekhoe custom to TRANCRAA, including the racial laws and orders from the diaries, each read through [[history/the-time-model|TIME]].
 - [[history/who-the-land-laws-let-in|Who the Land Laws Let In]]. Where each land law in the valley drew its line, from the 1858 grant of Farm 39 to TRANCRAA, comparing Greyton and Genadendal.
-- [[future-of-the-valley|Future of the Valley]]. Why 2038 matters, and what the valley is working on now.
+- [[future|Future of the Valley]]. Why 2038 matters, and what the valley is working on now.
 - [[history/the-khoekhoe-saga|The Khoekhoe Saga]]. A documentary series on the Khoekhoe, first shown in 2023: what it says, and how this wiki uses it.
 - [[history/the-genadendal-diaries|The Genadendal Diaries]]. The missionaries' diaries from Baviaanskloof from 1792, the digital transcriptions of 2025, and how this wiki uses them.
 - [[history/georg-schmidts-diary|Georg Schmidt's Diary]]. The diary and letters Schmidt wrote at the Cape from 1737 to 1744, their printed edition of 1981, and what they could settle.
@@ -112,6 +112,6 @@ More pages can be added. If you know of someone whose story belongs here, see *H
 
 ## Help write this history
 
-Much of what is written about the valley comes from mission records and Greyton sources. If you hold family stories, photographs, or documents, or can tell part of the story from another side, contact the moderators via [[how-to-submit|How to Submit]].
+Much of what is written about the valley comes from mission records and Greyton sources. If you hold family stories, photographs, or documents, or can tell part of the story from another side, contact the moderators via [[submit|How to Submit]].
 
 Before you offer a source, check the [[research/index|Research Register]], which lists the research the site already uses.

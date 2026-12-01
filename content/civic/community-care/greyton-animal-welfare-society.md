@@ -43,7 +43,7 @@ None stated yet.
 - A 24-hour emergency service [MS]
 
 ## How to get involved
-Contact GAWS through its [Facebook page](https://www.facebook.com/GreytonAnimalWelfareSociety/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Contact GAWS through its [Facebook page](https://www.facebook.com/GreytonAnimalWelfareSociety/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[ears-donkey-sanctuary|EARS Donkey Sanctuary]]

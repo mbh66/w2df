@@ -135,7 +135,7 @@ The DevForum's members would decide whether to adopt these practices at the Nove
 
 ## How it fits the DevForum's goal
 
-[[long-term-goal|Our Long-Term Goal]] says that by 2038 every village should be able to say "We are treated as equals" [MS]. It also says: "A good result in one village doesn't count if another village is left behind" [MS]. Steps that give each affected community a say before a decision is made serve both. The DevForum works at ward level and treats the valley as one area [MS], so most items linked to its five [[priorities/index|priorities]] will affect more than one community.
+[[goal|Our Long-Term Goal]] says that by 2038 every village should be able to say "We are treated as equals" [MS]. It also says: "A good result in one village doesn't count if another village is left behind" [MS]. Steps that give each affected community a say before a decision is made serve both. The DevForum works at ward level and treats the valley as one area [MS], so most items linked to its five [[priorities/index|priorities]] will affect more than one community.
 
 ## What is still open
 
@@ -159,7 +159,7 @@ The DevForum's members would decide whether to adopt these practices at the Nove
 
 ## Have your say
 
-To comment on this idea, suggest a change, or put forward a different way of deciding, contact the moderators via [[how-to-submit|How to Submit]], or come to the November 2026 meeting.
+To comment on this idea, suggest a change, or put forward a different way of deciding, contact the moderators via [[submit|How to Submit]], or come to the November 2026 meeting.
 
 ## Related
 
@@ -169,7 +169,7 @@ To comment on this idea, suggest a change, or put forward a different way of dec
 - [[civic/governance/genadendal-transformasie-komitee|Genadendal Transformasie Komitee]]
 - [[history/the-time-model|The TIME Model]]
 - [[history/the-valley-through-time|The Valley Through TIME]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[data-policy|Data Policy]]
 - [[concepts/index|Ideas for the Valley]]
 

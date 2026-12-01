@@ -110,7 +110,7 @@ Some co-operatives set up a separate company for trading, or a non-profit for tr
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] names co-operatives as one of the tools for building a BioConomy in the valley [MS]. This idea sits in the economic sphere, where the guiding value is cooperation: growers working together to make a living.
+The DevForum's [[goal|long-term goal]] names co-operatives as one of the tools for building a BioConomy in the valley [MS]. This idea sits in the economic sphere, where the guiding value is cooperation: growers working together to make a living.
 
 It also touches the other two spheres. Any use of land on the mission settlements would go through the Transformasie Komitee first, so that the idea respects the land process (civic). Heritage walks would share the valley's history on terms the community sets (cultural).
 
@@ -139,12 +139,12 @@ It serves four of the DevForum's [[priorities/index|priorities]]: [[priorities/a
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November 2026 meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November 2026 meeting.
 
 ## Related
 
 - [[concepts/index|Ideas for the Valley]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[ward-2-development-forum|Ward 2 Development Forum (W2DF)]]
 - [[valley-food-gardens|Valley Food Gardens]]
 - [[pigs-to-plants|Pigs to Plants]]

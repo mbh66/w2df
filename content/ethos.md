@@ -69,7 +69,7 @@ We left one of Eisenstein's ideas out. His brief describes money and attention b
 
 ## How it fits with the BioConomy and Vorming
 
-[[long-term-goal|Our Long-Term Goal]] names two things beneath the DevForum's work. The [BioConomy](https://bioconomy.earth) is how we plan to get there: co-operatives, shared agreements, and pools people pay into and draw from. [[concepts/vorming|Vorming]], still a proposal, is how people grow in responsibility for the valley through shared work on its land and water.
+[[goal|Our Long-Term Goal]] names two things beneath the DevForum's work. The [BioConomy](https://bioconomy.earth) is how we plan to get there: co-operatives, shared agreements, and pools people pay into and draw from. [[concepts/vorming|Vorming]], still a proposal, is how people grow in responsibility for the valley through shared work on its land and water.
 
 Community economy holds both. The BioConomy is its toolkit. If the DevForum adopts Vorming, it becomes the ethos's inner side, because tools only work when the people using them are ready to carry the responsibility of what they build.
 
@@ -107,7 +107,7 @@ Ask whether the initiative strengthens what people already share, or crowds it o
 
 ### 6. Does it help the people who take part grow in responsibility for the valley?
 
-This is the question Vorming would ask of every initiative, as set out on [[long-term-goal|Our Long-Term Goal]].
+This is the question Vorming would ask of every initiative, as set out on [[goal|Our Long-Term Goal]].
 
 ### 7. Does every village gain?
 
@@ -136,11 +136,11 @@ Each of the five priorities is paired with one idea from the ethos, and has test
 
 ## Have your say
 
-To question this ethos or add to it, raise it at a DevForum meeting, or see [[how-to-submit|How to Submit]].
+To question this ethos or add to it, raise it at a DevForum meeting, or see [[submit|How to Submit]].
 
 ## Related
 
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[priorities/index|DevForum Priorities]]
 - [[priorities/how-ethos-shapes-priority|How the Ethos Shapes Each Priority]]
 - [[concepts/vorming|Vorming]]

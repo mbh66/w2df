@@ -83,7 +83,7 @@ links:
 
 ## Have your say
 
-If you have worked with the municipality or the province on its finances, or can correct anything here, contact the moderators through [[how-to-submit|How to Submit]].
+If you have worked with the municipality or the province on its finances, or can correct anything here, contact the moderators through [[submit|How to Submit]].
 
 ## Related
 

@@ -56,7 +56,7 @@ The society is funded by the village market, monthly contributions from resident
 - **A say for members.** Members attend the annual general meeting, set policy, and elect the committee [MS]
 
 ## How to get involved
-Join a monthly hack, become a member, or donate through the [society's website](https://greytonconservationsociety.com/support/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Join a monthly hack, become a member, or donate through the [society's website](https://greytonconservationsociety.com/support/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[wild-restoration|Wild Restoration]], a clearing partner in the Greyton Sandpit and the reserve

@@ -138,7 +138,7 @@ Nothing has been costed [MS]. Leaky dams cost little more than labour and local 
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] plans for the valley to keep more of what it has, including water in the ground. Small dams are one way to hold the valley's rain.
+The DevForum's [[goal|long-term goal]] plans for the valley to keep more of what it has, including water in the ground. Small dams are one way to hold the valley's rain.
 
 It serves two of the DevForum's [[priorities/index|priorities]]: [[priorities/conservation-environment|Conservation and Environment]], and [[priorities/agriculture-food-sovereignty|Agriculture and Food Sovereignty]].
 
@@ -163,7 +163,7 @@ It serves two of the DevForum's [[priorities/index|priorities]]: [[priorities/co
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or raise the idea at the next DevForum meeting.
+Contact the moderators via [[submit|How to Submit]], or raise the idea at the next DevForum meeting.
 
 ## Related
 

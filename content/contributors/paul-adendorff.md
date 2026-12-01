@@ -62,7 +62,7 @@ Michael Haupt, who convenes the DevForum, told the moderators that in community 
 
 ## How to reach them
 
-Contact Paul Adendorff through the moderators via [[how-to-submit|How to Submit]].
+Contact Paul Adendorff through the moderators via [[submit|How to Submit]].
 
 ## Related
 

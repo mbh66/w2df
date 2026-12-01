@@ -104,7 +104,7 @@ The DevForum's research describes this as the valley moving from being needy to 
 
 ## Towards 2038
 
-On 23 April 2038 the valley marks 300 years since the meeting at Baviaanskloof. The things that began here were made by very different people working things out together, often on unequal terms. The plans for 2038 ask whether a second meeting, on fairer terms, can start the next 300 years. See [[future-of-the-valley|Future of the Valley]] and [[long-term-goal|Our Long-Term Goal]].
+On 23 April 2038 the valley marks 300 years since the meeting at Baviaanskloof. The things that began here were made by very different people working things out together, often on unequal terms. The plans for 2038 ask whether a second meeting, on fairer terms, can start the next 300 years. See [[future|Future of the Valley]] and [[goal|Our Long-Term Goal]].
 
 ## What is still open
 
@@ -115,7 +115,7 @@ On 23 April 2038 the valley marks 300 years since the meeting at Baviaanskloof. 
 
 ## Have your say
 
-To add a first, correct a fact, or tell the story from your side, contact the moderators via [[how-to-submit|How to Submit]].
+To add a first, correct a fact, or tell the story from your side, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 
@@ -126,9 +126,9 @@ To add a first, correct a fact, or tell the story from your side, contact the mo
 - [[history/leiwater|Greyton's Leiwater]]
 - [[history/markets/money-and-land|Money and Land]]
 - [[history/music-of-the-valley|Music of the Valley]]
-- [[future-of-the-valley|Future of the Valley]]
+- [[future|Future of the Valley]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[genadendal-mission-museum|Genadendal Mission Museum]]
 - [[history/genadendal-a-long-walk|Genadendal: A Long Walk]]
 

@@ -191,7 +191,7 @@ Other money already requested or open to the valley would sit beside this:
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] plans a [BioConomy](https://wiki.bioconomy.earth/concepts/bioregional-economics) that keeps more of what the valley has in the valley: money, skills, water in the ground, and healthy soil. This idea would pay for the things the goal says nobody pays for today, such as clean rivers and healthy veld, and would measure whether more value stays.
+The DevForum's [[goal|long-term goal]] plans a [BioConomy](https://wiki.bioconomy.earth/concepts/bioregional-economics) that keeps more of what the valley has in the valley: money, skills, water in the ground, and healthy soil. This idea would pay for the things the goal says nobody pays for today, such as clean rivers and healthy veld, and would measure whether more value stays.
 
 It follows the three values of the long-term goal:
 
@@ -223,7 +223,7 @@ It serves all five of the DevForum's [[priorities/index|priorities]]: [[prioriti
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November 2026 meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November 2026 meeting.
 
 ## Related
 
@@ -241,8 +241,8 @@ Contact the moderators via [[how-to-submit|How to Submit]], or come to the Novem
 - [[civic/governance/genadendal-transformasie-komitee|Genadendal Transformasie Komitee]]
 - [[civic/residents-association/trancraa-process-farm-39|TRANCRAA and Farm 39: The Land Transfer Process]]
 - [[register|The Register]]
-- [[long-term-goal|Our Long-Term Goal]]
-- [[future-of-the-valley|Future of the Valley]]
+- [[goal|Our Long-Term Goal]]
+- [[future|Future of the Valley]]
 - [[concepts/index|Ideas for the Valley]]
 
 ## References

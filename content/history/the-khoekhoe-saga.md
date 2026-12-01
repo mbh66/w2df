@@ -133,7 +133,7 @@ The last episode looks at Khoi and San revival [MS]. The series says that over t
 
 ## Have your say
 
-If you have seen the full series, took part in it, or know the places and people it shows, contact the moderators via [[how-to-submit|How to Submit]].
+If you have seen the full series, took part in it, or know the places and people it shows, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

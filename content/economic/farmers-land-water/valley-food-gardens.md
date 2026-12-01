@@ -46,7 +46,7 @@ It set up five community hubs, in Genadendal, Heuwelkroon, Bereaville, Voorstekr
 - Vegetable boxes with surplus produce [MS]
 
 ## How to get involved
-Donate through the [GivenGain campaign](https://www.givengain.com/cc/valleyfoodgardens/) or follow the project on [Facebook](https://www.facebook.com/Valleyfoodgardens/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Donate through the [GivenGain campaign](https://www.givengain.com/cc/valleyfoodgardens/) or follow the project on [Facebook](https://www.facebook.com/Valleyfoodgardens/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[pigs-to-plants|Pigs to Plants]]

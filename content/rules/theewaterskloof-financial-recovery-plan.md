@@ -30,7 +30,7 @@ updated: 2026-11-01
 ---
 
 > [!warning] A working page, open for review
-> This page is published while it is still being checked, so that people who know this plan, and people it affects, can correct it. It explains the plan in plain language, and it does not give legal advice or speak for the DevForum, the municipality, or the province. The official text, linked under *At a glance*, is what counts. Before you act on anything here, read the official text or ask the body named under *Who to ask*. To correct or add to this page, see [[how-to-submit|How to Submit]].
+> This page is published while it is still being checked, so that people who know this plan, and people it affects, can correct it. It explains the plan in plain language, and it does not give legal advice or speak for the DevForum, the municipality, or the province. The official text, linked under *At a glance*, is what counts. Before you act on anything here, read the official text or ask the body named under *Who to ask*. To correct or add to this page, see [[submit|How to Submit]].
 >
 > Questions for reviewers:
 >
@@ -162,7 +162,7 @@ In May 2026 Greyton's municipal-supply area owed R7,981,241 (1.75%), and the Esk
 
 ## Have your say
 
-If you commented on the draft plan in 2025, or can confirm or correct anything on this page, contact the moderators through [[how-to-submit|How to Submit]].
+If you commented on the draft plan in 2025, or can confirm or correct anything on this page, contact the moderators through [[submit|How to Submit]].
 
 ## Related
 

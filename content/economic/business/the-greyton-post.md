@@ -51,7 +51,7 @@ In 2026 The Greyton Post was a national finalist in the mobile photography categ
 - **Emergency numbers.** A list of local emergency and service numbers on its website [MS]
 
 ## How to get involved
-Advertise, list your business, apply to join The Greyton Collective, or donate through [The Greyton Post website](https://greytonpost.co.za/advertise/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Advertise, list your business, apply to join The Greyton Collective, or donate through [The Greyton Post website](https://greytonpost.co.za/advertise/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[2026-09-16-inaugural-meeting|DevForum inaugural meeting]], which The Greyton Post reported on

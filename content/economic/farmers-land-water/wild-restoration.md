@@ -86,7 +86,7 @@ Its work in and around the valley [MS]
 - Biodiversity monitoring with trail cameras, sound recordings, and iNaturalist observations, which have recorded leopard, genet, bushpig, and klipspringer at its clearing sites [MS]
 
 ## How to get involved
-Sign up as a volunteer, join the Invasive Clearing Action Network, or donate through the [Wild Restoration website](https://www.wildrestoration.org/get-involved-or-donate). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Sign up as a volunteer, join the Invasive Clearing Action Network, or donate through the [Wild Restoration website](https://www.wildrestoration.org/get-involved-or-donate). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greyton-tourism-bureau|Greyton Tourism Bureau]], which lists Wild Restoration's clearing days

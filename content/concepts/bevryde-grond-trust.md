@@ -63,7 +63,7 @@ The deed's main provisions are these:
 - **Disputes go to mediation.** A dispute between trustees goes to a mediator within 15 days, and to binding arbitration if mediation fails within a further 15 days, through the Arbitration Foundation of Southern Africa [MS].
 - **Nominations from outside.** Before appointing a trustee, the trustees must ask named organisations to nominate candidates, though they need not appoint those nominated [MS]. There must be between three and seven trustees [MS].
 
-The deed's preamble says private land ownership "fosters a culture of trading land as if it is a mere commodity" and "distorts how people relate to land and natural communities" [MS]. [[long-term-goal|Our Long-Term Goal]] makes a related point: problems start "when money decides who gets land or water" [MS].
+The deed's preamble says private land ownership "fosters a culture of trading land as if it is a mere commodity" and "distorts how people relate to land and natural communities" [MS]. [[goal|Our Long-Term Goal]] makes a related point: problems start "when money decides who gets land or water" [MS].
 
 ## How it could help with Farm 39
 
@@ -124,7 +124,7 @@ The Minister decides which entity receives the land [IC]. The municipality, or f
 
 ## How it fits the DevForum's goal
 
-The idea touches the [[priorities/conservation-environment|Conservation and Environment]] priority, through conditions of care on all land use, and the [[priorities/agriculture-food-sovereignty|Agriculture and Food Sovereignty]] priority, through secure access to land for those who farm it. It also bears on the Civic sphere's value of equality in [[long-term-goal|Our Long-Term Goal]], because land that cannot be bought cannot pass to whoever has the most money.
+The idea touches the [[priorities/conservation-environment|Conservation and Environment]] priority, through conditions of care on all land use, and the [[priorities/agriculture-food-sovereignty|Agriculture and Food Sovereignty]] priority, through secure access to land for those who farm it. It also bears on the Civic sphere's value of equality in [[goal|Our Long-Term Goal]], because land that cannot be bought cannot pass to whoever has the most money.
 
 ## What is still open
 
@@ -148,7 +148,7 @@ The idea touches the [[priorities/conservation-environment|Conservation and Envi
 
 ## Have your say
 
-To comment on this idea, see [[how-to-submit|How to Submit]] or raise it at the next DevForum meeting.
+To comment on this idea, see [[submit|How to Submit]] or raise it at the next DevForum meeting.
 
 ## Related
 

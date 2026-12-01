@@ -73,7 +73,7 @@ In November 1917 he was assaulted one night on his way back to his office, and t
 
 ## Have your say
 
-If you remember Mr Schmidt, or hold photographs, letters, or maps of his, contact the moderators via [[how-to-submit|How to Submit]].
+If you remember Mr Schmidt, or hold photographs, letters, or maps of his, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

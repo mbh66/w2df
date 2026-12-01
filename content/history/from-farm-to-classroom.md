@@ -143,7 +143,7 @@ In the 1790s the diaries show three forms pulling at the same children. The Trib
 
 ## Have your say
 
-If your family has records, photographs, or stories of teachers trained at Genadendal, or of ancestors freed in 1838, contact the moderators via [[how-to-submit|How to Submit]].
+If your family has records, photographs, or stories of teachers trained at Genadendal, or of ancestors freed in 1838, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -153,7 +153,7 @@ No source records what either side has asked of the other.
 
 ## Have your say
 
-If you know more about Bonnievale 418's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Bonnievale 418's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

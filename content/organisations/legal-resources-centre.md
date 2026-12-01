@@ -65,7 +65,7 @@ The LRC's advice of 26 May 2009 is recorded on [[civic/residents-association/tra
 
 ## Have your say
 
-If you know more about Legal Resources Centre's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Legal Resources Centre's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

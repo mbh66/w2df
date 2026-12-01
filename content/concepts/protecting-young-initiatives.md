@@ -40,7 +40,7 @@ updated: 2026-11-17
 
 ## Why the valley needs it
 
-[[guiding-ethos|Our Guiding Ethos]] asks of every initiative: if it's young, is it protected while it grows, and does it know when it will stand in the open? [MS] It also lists, as an open question, when protection should end and who decides [MS].
+[[ethos|Our Guiding Ethos]] asks of every initiative: if it's young, is it protected while it grows, and does it know when it will stand in the open? [MS] It also lists, as an open question, when protection should end and who decides [MS].
 
 Several of the valley's ideas are young. Graduates of the October 2026 small business course now meet weekly to plan a co-operative and keep their own record [MS]. The [[concepts/valley-of-grace-learning-campus|Learning Campus]] would put "formation before funding" [MS]. [[concepts/the-palmiet-principle|The Palmiet Principle]] proposes a shared pool for each stretch of river [MS]. The [[political-economy-of-the-valley|Political Economy Analysis]] plans conversations across the valley in January and February 2027 [MS].
 
@@ -91,7 +91,7 @@ The DevForum, at its meetings, with the people running each initiative. Anything
 
 ## How it fits the DevForum's goal
 
-It answers the fourth question in [[guiding-ethos|Our Guiding Ethos]] and the open question on when protection should end. It works alongside [[concepts/vorming|Vorming]] and the [[long-term-goal|long-term goal]], and it serves four of the five [[priorities/index|priorities]].
+It answers the fourth question in [[ethos|Our Guiding Ethos]] and the open question on when protection should end. It works alongside [[concepts/vorming|Vorming]] and the [[goal|long-term goal]], and it serves four of the five [[priorities/index|priorities]].
 
 ## What is still open
 
@@ -109,12 +109,12 @@ It answers the fourth question in [[guiding-ethos|Our Guiding Ethos]] and the op
 
 ## Have your say
 
-To comment on this idea, see [[how-to-submit|How to Submit]] or raise it at the next DevForum meeting.
+To comment on this idea, see [[submit|How to Submit]] or raise it at the next DevForum meeting.
 
 ## Related
 
 - [[concepts/index|Ideas for the Valley]]
-- [[guiding-ethos|Our Guiding Ethos]]
+- [[ethos|Our Guiding Ethos]]
 - [[concepts/valley-of-grace-agri-heritage-co-operative|Valley of Grace Agri-Heritage Co-operative]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]
 - [[concepts/vorming|Vorming]]

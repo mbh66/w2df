@@ -63,7 +63,7 @@ The Rotary Club of Greyton runs community projects across the valley, from food 
 
 ## Have your say
 
-If you know more about Rotary International's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Rotary International's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

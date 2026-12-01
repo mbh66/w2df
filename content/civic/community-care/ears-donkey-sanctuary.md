@@ -46,7 +46,7 @@ EARS (Equine Animal Rescue Sanctuary) is a registered non-profit (NPO 147-280) t
 - A charity shop on Main Road, Greyton, selling affordable clothes, bedding, and household goods [IC]
 
 ## How to get involved
-Visit, adopt a donkey, or volunteer through the [EARS website](https://greytondonkeysanctuary.co.za/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Visit, adopt a donkey, or volunteer through the [EARS website](https://greytondonkeysanctuary.co.za/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greyton-animal-welfare-society|Greyton Animal Welfare Society]]

@@ -132,7 +132,7 @@ Local government elections are due on 4 November 2026 [TBV]. The new council wil
 
 ## Have your say
 
-If you can confirm or correct anything on this page, or hold records of what residents' groups found, contact the moderators via [[how-to-submit|How to Submit]].
+If you can confirm or correct anything on this page, or hold records of what residents' groups found, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

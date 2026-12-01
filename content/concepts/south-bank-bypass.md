@@ -116,7 +116,7 @@ Nothing has been costed [MS]. The earthwork figures above are a starting point f
 
 ## How it fits the DevForum's goal
 
-See [[long-term-goal|Our Long-Term Goal]]. Most of the road would be on Farm 39 land [MS], and its main stated purpose is traffic going round Greyton [MS]. How Genadendal and Greyton would share its costs and benefits would be for the two communities to decide, through their own bodies.
+See [[goal|Our Long-Term Goal]]. Most of the road would be on Farm 39 land [MS], and its main stated purpose is traffic going round Greyton [MS]. How Genadendal and Greyton would share its costs and benefits would be for the two communities to decide, through their own bodies.
 
 ## What is still open
 
@@ -138,7 +138,7 @@ See [[long-term-goal|Our Long-Term Goal]]. Most of the road would be on Farm 39 
 
 ## Have your say
 
-If you know the Krige Road, the old farm tracks on the south bank, or how trucks move through Greyton today, contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting.
+If you know the Krige Road, the old farm tracks on the south bank, or how trucks move through Greyton today, contact the moderators via [[submit|How to Submit]], or come to the November meeting.
 
 ## Related
 

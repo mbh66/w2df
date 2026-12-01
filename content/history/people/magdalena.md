@@ -65,7 +65,7 @@ She died on 3 January 1800 [IC], five days before the first service in the missi
 
 - Historians have written her story, including Henry Bredekamp (1987), Christina Landman (1996 and 1998), and J.A. Millard (1999) [IC].
 - She is honoured by the Moravian Church in South Africa, including during Women's Month [MS].
-- Schmidt's first mission is often told as his story. Her 48 years show that the Khoekhoe side of the meeting of 1738 carried it through its hardest time. See [[future-of-the-valley|Future of the Valley]].
+- Schmidt's first mission is often told as his story. Her 48 years show that the Khoekhoe side of the meeting of 1738 carried it through its hardest time. See [[future|Future of the Valley]].
 
 ## Links to other figures
 

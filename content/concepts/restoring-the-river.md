@@ -119,7 +119,7 @@ Nothing has been costed [MS]. Money could come from several places:
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] plans a BioConomy for the valley: keeping more of what the valley has in the valley, including water in the ground and skills in young people. It names clean rivers as something nobody pays for today. This idea is one way to change that.
+The DevForum's [[goal|long-term goal]] plans a BioConomy for the valley: keeping more of what the valley has in the valley, including water in the ground and skills in young people. It names clean rivers as something nobody pays for today. This idea is one way to change that.
 
 It follows the three values of the long-term goal:
 
@@ -148,7 +148,7 @@ It serves three of the DevForum's [[priorities/index|priorities]]: [[priorities/
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November meeting.
 
 ## Related
 
@@ -163,7 +163,7 @@ Contact the moderators via [[how-to-submit|How to Submit]], or come to the Novem
 - [[history/leiwater|Greyton's Leiwater]]
 - [[priorities/conservation-environment|Conservation and Environment]]
 - [[priorities/education-skills|Education and Skills]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[concepts/index|Ideas for the Valley]]
 
 ## References

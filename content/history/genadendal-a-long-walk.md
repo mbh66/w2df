@@ -206,7 +206,7 @@ The book sometimes gives different dates for the same event on different pages, 
 
 ## Have your say
 
-If you know this book, can correct a row, or hold records that settle one of the questions above, contact the moderators via [[how-to-submit|How to Submit]].
+If you know this book, can correct a row, or hold records that settle one of the questions above, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

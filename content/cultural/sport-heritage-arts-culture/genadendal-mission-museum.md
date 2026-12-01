@@ -59,7 +59,7 @@ The museum is one of the main archives of the Moravian Church in South Africa, a
 - Books for sale at the museum [MS]
 
 ## How to get involved
-Book a tour or a school programme, ask about research, or give to the museum through the [museum's website](https://genadendalmuseum.org/contact-us-2/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Book a tour or a school programme, ask about research, or give to the museum through the [museum's website](https://genadendalmuseum.org/contact-us-2/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[2026-09-16-inaugural-meeting|DevForum inaugural meeting]], which the museum attended

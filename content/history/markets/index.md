@@ -38,7 +38,7 @@ In the DevForum's reading, Markets has been the most dominant form in the valley
 
 ## Have your say
 
-If you hold records of trade, wages, or land in the valley, or family stories about them, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records of trade, wages, or land in the valley, or family stories about them, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

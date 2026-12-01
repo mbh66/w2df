@@ -31,14 +31,14 @@ In the DevForum's reading, Emergent is not yet the most dominant form anywhere i
 
 ## Have your say
 
-If you know of an arrangement in the valley through which people pool what they have, such as a shared water turn or a stokvel, contact the moderators via [[how-to-submit|How to Submit]].
+If you know of an arrangement in the valley through which people pool what they have, such as a shared water turn or a stokvel, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 
 - [[history/index|Valley History]]
 - [[history/the-valley-through-time|The Valley Through TIME]]
 - [[history/laws-that-shaped-the-valley|The Laws That Shaped the Valley]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[history/tribes/index|Tribes]]
 - [[history/institutions/index|Institutions]]
 - [[history/markets/index|Markets]]

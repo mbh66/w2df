@@ -174,7 +174,7 @@ Laws and records can't show what it's like to live on land that waits, or how pe
 
 ## Have your say
 
-If you hold documents about who could live on the valley's land, or know how these laws worked in your family, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold documents about who could live on the valley's land, or know how these laws worked in your family, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

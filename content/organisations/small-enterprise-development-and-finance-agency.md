@@ -79,7 +79,7 @@ The Department of Small Business Development says the merger gives small busines
 
 ## Have your say
 
-If you have worked with SEDFA, or with Seda or sefa before the merger, contact the moderators via [[how-to-submit|How to Submit]].
+If you have worked with SEDFA, or with Seda or sefa before the merger, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

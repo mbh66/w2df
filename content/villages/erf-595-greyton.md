@@ -87,7 +87,7 @@ Erf 595 is a large property around [[villages/greyton|Greyton]] and [[villages/h
 
 ## Have your say
 
-If you hold records of the commonage or of Erf 595, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records of the commonage or of Erf 595, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

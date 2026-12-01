@@ -90,7 +90,7 @@ In 2023 SABC2 showed [[history/the-khoekhoe-saga|The Khoekhoe Saga]], a seven-pa
 
 ## Have your say
 
-If you are of Khoekhoe descent, or hold knowledge of this history, contact the moderators via [[how-to-submit|How to Submit]]. Accounts are added in the words of the people who give them.
+If you are of Khoekhoe descent, or hold knowledge of this history, contact the moderators via [[submit|How to Submit]]. Accounts are added in the words of the people who give them.
 
 ## Related
 

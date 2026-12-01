@@ -158,7 +158,7 @@ Nothing has been costed [MS]. Possible sources:
 
 ## How it fits the DevForum's goal
 
-The DevForum's [[long-term-goal|long-term goal]] names clean rivers as one of the things nobody pays for today, and plans a BioConomy that keeps water in the ground and value in the valley. This idea would let the valley be paid for water it gives others, and give it a say in how that water is shared.
+The DevForum's [[goal|long-term goal]] names clean rivers as one of the things nobody pays for today, and plans a BioConomy that keeps water in the ground and value in the valley. This idea would let the valley be paid for water it gives others, and give it a say in how that water is shared.
 
 It follows the three values of the long-term goal:
 
@@ -190,7 +190,7 @@ It serves three of the DevForum's [[priorities/index|priorities]]: [[priorities/
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November meeting.
 
 ## Related
 
@@ -203,7 +203,7 @@ Contact the moderators via [[how-to-submit|How to Submit]], or come to the Novem
 - [[priorities/conservation-environment|Conservation and Environment]]
 - [[organisations/city-of-cape-town|City of Cape Town]]
 - [[organisations/index|Organisations Outside the Valley]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[concepts/index|Ideas for the Valley]]
 
 ## References

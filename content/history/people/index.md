@@ -29,7 +29,7 @@ This section holds one page for each person who has passed on and whose life sha
 
 ## Have your say
 
-If you hold family stories or documents about anyone in this section, or know of someone whose story belongs here, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold family stories or documents about anyone in this section, or know of someone whose story belongs here, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

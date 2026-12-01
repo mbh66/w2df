@@ -76,7 +76,7 @@ No page on this site yet records work by the firm in Ward 2. A copy of the 2012 
 
 ## Have your say
 
-If you know more about Cullinan & Associates Inc's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Cullinan & Associates Inc's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -67,7 +67,7 @@ The [[rules/national-veld-and-forest-fire-act|National Veld and Forest Fire Act]
 
 ## Have your say
 
-If you know more about Greater Overberg Fire Protection Association's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Greater Overberg Fire Protection Association's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

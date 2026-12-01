@@ -65,7 +65,7 @@ SANBI must manage the national botanical gardens and undertake and promote resea
 
 ## Have your say
 
-If you know more about South African National Biodiversity Institute's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about South African National Biodiversity Institute's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

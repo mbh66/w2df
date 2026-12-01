@@ -54,7 +54,7 @@ Its after-school programme began by giving children a warm meal and a safe place
 - **A charity shop** [MS]
 
 ## How to get involved
-Volunteer, donate, or shop at the charity shop. See the [Greyton Red Cross website](https://www.greytonredcross.co.za/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Volunteer, donate, or shop at the charity shop. See the [Greyton Red Cross website](https://www.greytonredcross.co.za/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[rotary-club-of-greyton|Rotary Club of Greyton]], which lists the South African Red Cross as a partner

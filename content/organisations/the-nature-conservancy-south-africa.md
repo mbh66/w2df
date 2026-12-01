@@ -78,7 +78,7 @@ TNC says it works in 86 countries and territories, in 41 of them directly and in
 
 ## Have your say
 
-If you know more about TNC South Africa's work in the valley's mountains or rivers, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about TNC South Africa's work in the valley's mountains or rivers, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

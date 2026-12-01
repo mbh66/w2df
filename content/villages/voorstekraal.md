@@ -9,7 +9,7 @@ Voorstekraal is a small village next to Bereaville, about 10 kilometres from Gre
 
 ## Initiatives in Voorstekraal
 
-This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Voorstekraal. If you know of an initiative here that is missing, see [[how-to-submit|How to Submit]].
+This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Voorstekraal. If you know of an initiative here that is missing, see [[submit|How to Submit]].
 
 ![[voorstekraal.base]]
 

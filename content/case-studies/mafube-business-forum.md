@@ -280,7 +280,7 @@ Others who would need to answer: the Mafube Farmers Association and District Agr
 
 ## Have your say
 
-If you know more about the Mafube Business Forum or its partnership, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the Mafube Business Forum or its partnership, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

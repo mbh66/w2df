@@ -64,7 +64,7 @@ The 2010 report gives the consultants' chronology of the transfer process and th
 
 ## Have your say
 
-If you know more about Urban Dynamics Western Cape's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Urban Dynamics Western Cape's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

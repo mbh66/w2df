@@ -67,7 +67,7 @@ The documentary series [[history/the-khoekhoe-saga|The Khoekhoe Saga]] (2023) gi
 
 ## Have your say
 
-If you are of Hessequa descent, or hold knowledge of this history, contact the moderators via [[how-to-submit|How to Submit]].
+If you are of Hessequa descent, or hold knowledge of this history, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

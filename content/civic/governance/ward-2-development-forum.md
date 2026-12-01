@@ -44,7 +44,7 @@ This website is the DevForum's public register of initiatives in the ward.
 - A champion for each of the five priorities, to be named at the November 2026 meeting [MS]
 - People from every settlement and sector to take part in meetings [MS]
 - The Transformasie Komitee's 8-sector plan, to be considered alongside the DevForum's priorities [MS]
-- Entries for this register: initiatives, businesses, groups, and services in the ward. See [[how-to-submit|How to Submit]].
+- Entries for this register: initiatives, businesses, groups, and services in the ward. See [[submit|How to Submit]].
 
 ## Offers
 - **Five development priorities** for the ward: tourism development, education and skills, agriculture and food sovereignty, conservation and environment, and business development and local procurement. See [[priorities/index|DevForum priorities]] [MS].

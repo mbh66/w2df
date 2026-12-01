@@ -50,7 +50,7 @@ The [[organisations/olsen-animal-trust|Olsen Animal Trust]] and [[organisations/
 - Lessons in schools on why growing vegetables is kinder to health, animals, and the environment [MS]
 
 ## How to get involved
-See the [Pigs to Plants page](https://greytonfarmsanctuary.org/pigs-to-plants/) on the sanctuary's website. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+See the [Pigs to Plants page](https://greytonfarmsanctuary.org/pigs-to-plants/) on the sanctuary's website. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[greyton-farm-animal-sanctuary|Greyton Farm Animal Sanctuary]]

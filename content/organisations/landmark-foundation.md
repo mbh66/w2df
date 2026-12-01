@@ -64,7 +64,7 @@ The Foundation's work focuses on reducing conflict between leopards and livestoc
 
 ## Have your say
 
-If you know more about Landmark Foundation's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Landmark Foundation's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

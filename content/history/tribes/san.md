@@ -64,7 +64,7 @@ Most people who live as San communities today are in Botswana and Namibia [IC]. 
 
 ## Have your say
 
-If you are of San descent, or hold knowledge of this history, contact the moderators via [[how-to-submit|How to Submit]]. Accounts are added in the words of the people who give them.
+If you are of San descent, or hold knowledge of this history, contact the moderators via [[submit|How to Submit]]. Accounts are added in the words of the people who give them.
 
 ## Related
 

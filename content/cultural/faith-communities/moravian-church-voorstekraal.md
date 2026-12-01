@@ -41,7 +41,7 @@ None stated yet.
 - Worship and the life of the congregation [MS]
 
 ## How to get involved
-Follow the congregation on [Facebook](https://www.facebook.com/churchofthepeople/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Follow the congregation on [Facebook](https://www.facebook.com/churchofthepeople/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[moravian-church-genadendal|Moravian Church Genadendal]]

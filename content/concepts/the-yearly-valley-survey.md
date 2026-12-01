@@ -25,7 +25,7 @@ links:
 updated: 2026-09-28
 ---
 
-> **This idea is not yet agreed.** [[long-term-goal|Our Long-Term Goal]] says the DevForum plans a yearly survey from 2027 [MS]. This page sets out how it could work and what it could measure. Nobody named on this page has been asked about it yet, including the Transformasie Komitee, Theewaterskloof Municipality, and the residents associations. **Please do not share this page publicly yet.** The idea will be tabled at the DevForum's November 2026 meeting.
+> **This idea is not yet agreed.** [[goal|Our Long-Term Goal]] says the DevForum plans a yearly survey from 2027 [MS]. This page sets out how it could work and what it could measure. Nobody named on this page has been asked about it yet, including the Transformasie Komitee, Theewaterskloof Municipality, and the residents associations. **Please do not share this page publicly yet.** The idea will be tabled at the DevForum's November 2026 meeting.
 
 > [!info] What the letters in square brackets mean
 > Facts on this page are followed by a tag that shows where they come from.
@@ -75,7 +75,7 @@ The survey would have five parts. The household questions would take about 15 mi
 
 ### 1. Life in the valley
 
-These are the questions already set out on [[long-term-goal|Our Long-Term Goal]]: whether people work together, whether villages are treated as equals, and whether people are free to learn, believe, and celebrate. They would form the core that is asked the same way every year.
+These are the questions already set out on [[goal|Our Long-Term Goal]]: whether people work together, whether villages are treated as equals, and whether people are free to learn, believe, and celebrate. They would form the core that is asked the same way every year.
 
 A few questions on services would be added: whether water, toilets, electricity, refuse removal, and roads worked in the past month. The municipality plans and budgets for these services, so village-by-village answers would show where the gaps are.
 
@@ -197,7 +197,7 @@ Possible sources are the municipality or the province, funders who want to use t
 
 ## How it fits the DevForum's goal
 
-[[long-term-goal|Our Long-Term Goal]] sets out a theory of change and says the survey will show whether it is true [MS]. Each part of the survey tests a step:
+[[goal|Our Long-Term Goal]] sets out a theory of change and says the survey will show whether it is true [MS]. Each part of the survey tests a step:
 
 | Step in the theory of change | Survey part that tests it |
 | --- | --- |
@@ -232,17 +232,17 @@ The survey would also give each of the five [[priorities/index|priorities]] a ye
 
 ## Have your say
 
-To comment on this idea, suggest a question for the survey, or offer to help, contact the moderators via [[how-to-submit|How to Submit]], or raise it at the November 2026 DevForum meeting.
+To comment on this idea, suggest a question for the survey, or offer to help, contact the moderators via [[submit|How to Submit]], or raise it at the November 2026 DevForum meeting.
 
 ## Related
 
 - [[concepts/index|Ideas for the Valley]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[register|The Register]]
 - [[data-policy|Data Policy]]
 - [[civic/governance/genadendal-transformasie-komitee|Genadendal Transformasie Komitee]]
 - [[civic/governance/ward-2-development-forum|Ward 2 Development Forum (W2DF)]]
-- [[future-of-the-valley|Future of the Valley]]
+- [[future|Future of the Valley]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]
 - [[concepts/restoring-the-river|Restoring the River: Water Skills at the Learning Campus]]
 - [[priorities/index|DevForum Priorities]]

@@ -12,7 +12,7 @@ Few initiatives in Boschmanskloof are listed yet.
 
 ## Initiatives in Boschmanskloof
 
-This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Boschmanskloof. If you know of an initiative here that is missing, see [[how-to-submit|How to Submit]].
+This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Boschmanskloof. If you know of an initiative here that is missing, see [[submit|How to Submit]].
 
 ![[boschmanskloof.base]]
 

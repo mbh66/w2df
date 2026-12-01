@@ -16,4 +16,4 @@ Scan this code with your phone to open a WhatsApp chat:
 
 You can write in English or Afrikaans. Voice notes are welcome on WhatsApp.
 
-See [[how-to-submit|How to Submit]] for what to include in a submission.
+See [[submit|How to Submit]] for what to include in a submission.

@@ -60,7 +60,7 @@ No public description from the Trust itself has been found yet.
 
 ## Have your say
 
-If you know more about Olsen Animal Trust's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Olsen Animal Trust's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

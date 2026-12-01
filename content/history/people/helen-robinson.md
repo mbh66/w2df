@@ -103,7 +103,7 @@ Her thesis records the voices of Greyton residents who were removed or who refus
 
 ## Have your say
 
-If you knew Dr Robinson, took part in her study, or hold letters or photographs from her time in Greyton, contact the moderators via [[how-to-submit|How to Submit]].
+If you knew Dr Robinson, took part in her study, or hold letters or photographs from her time in Greyton, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

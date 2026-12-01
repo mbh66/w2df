@@ -23,7 +23,7 @@ Use the tabs above the table to see what's coming up, what has been held, or eve
 
 ## Have your say
 
-If you were at one of these meetings and want to add to or correct the record, contact the moderators via [[how-to-submit|How to Submit]].
+If you were at one of these meetings and want to add to or correct the record, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

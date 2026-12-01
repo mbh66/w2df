@@ -74,7 +74,7 @@ Under the REIPPPP, wind farms run socio-economic and enterprise development prog
 
 ## Have your say
 
-If you have taken part in a Klipheuwel programme, contact the moderators via [[how-to-submit|How to Submit]].
+If you have taken part in a Klipheuwel programme, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

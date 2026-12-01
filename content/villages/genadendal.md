@@ -11,7 +11,7 @@ In 2038 Genadendal will mark 300 years since the mission was founded.
 
 ## Initiatives in Genadendal
 
-This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Genadendal. If you know of an initiative here that is missing, see [[how-to-submit|How to Submit]].
+This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Genadendal. If you know of an initiative here that is missing, see [[submit|How to Submit]].
 
 ![[genadendal.base]]
 

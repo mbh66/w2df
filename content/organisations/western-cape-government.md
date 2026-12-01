@@ -84,7 +84,7 @@ The Western Cape Government is the provincial government of the Western Cape, wi
 
 ## Have your say
 
-If you know more about the province's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the province's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

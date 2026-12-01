@@ -62,7 +62,7 @@ When Georg Schmidt arrived in 1737, the people he taught were living on what had
 
 ## Have your say
 
-If you are of Chainoqua descent, or hold knowledge of this history, contact the moderators via [[how-to-submit|How to Submit]].
+If you are of Chainoqua descent, or hold knowledge of this history, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

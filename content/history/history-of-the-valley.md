@@ -168,7 +168,7 @@ The Genadendal printing works closed in 2003, after more than 170 years [MS].
 
 ## Looking ahead
 
-April 2028 marks 290 years since Schmidt settled at Baviaanskloof. On 23 April 2038 Genadendal turns 300. The DevForum has set its long-term goal against that date. See [[long-term-goal|Our Long-Term Goal]].
+April 2028 marks 290 years since Schmidt settled at Baviaanskloof. On 23 April 2038 Genadendal turns 300. The DevForum has set its long-term goal against that date. See [[goal|Our Long-Term Goal]].
 
 ## Where the sources disagree
 
@@ -193,7 +193,7 @@ Much of the valley's history is written from mission records and Greyton sources
 - The removals from Greyton to Heuwelkroon: when they happened, who was moved, and what families remember.
 - Photographs, letters, and documents held by families, congregations, and schools.
 
-If you can help, contact the moderators via [[how-to-submit|How to Submit]].
+If you can help, contact the moderators via [[submit|How to Submit]].
 
 ## Reading the history through TIME
 
@@ -206,7 +206,7 @@ Some of the DevForum's research reads the valley's past with a framework called 
 | **M: Markets** | Buying and selling at a price. | From 1806, Genadendal's crafts were sold across the Cape, and makers lived from their work. From about the 1860s, the market worked more for outside owners than for the valley's makers. |
 | **E: Emergent** | Sharing, commons, and care for the land, linked to similar places around the world. | Starting in 2020, with the community response to COVID-19 |
 
-This is one way of reading the history. Residents may read the same events differently. The DevForum's research uses it to ask what each period can teach the next one. See [[long-term-goal|Our Long-Term Goal]].
+This is one way of reading the history. Residents may read the same events differently. The DevForum's research uses it to ask what each period can teach the next one. See [[goal|Our Long-Term Goal]].
 
 ## Full timeline
 
@@ -342,7 +342,7 @@ This is one way of reading the history. Residents may read the same events diffe
 - [[history/music-of-the-valley|Music of the Valley]]
 - [[history/people/jan-amos-comenius|Jan Amos Comenius]]
 - [[history/people/georg-schmidt|Georg Schmidt]]
-- [[future-of-the-valley|Future of the Valley]]
+- [[future|Future of the Valley]]
 - [[villages/index|Villages]]
 - [[villages/genadendal|Genadendal]]
 - [[villages/greyton|Greyton]]
@@ -357,7 +357,7 @@ This is one way of reading the history. Residents may read the same events diffe
 - [[greyton-conservation-society|Greyton Conservation Society]]
 - [[trancraa-process-farm-39|TRANCRAA and Farm 39: The Land Transfer Process]]
 - [[madiba-park-land-and-services|Madiba Park: Land Status and Basic Services]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 
 ## References
 

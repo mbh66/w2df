@@ -132,7 +132,7 @@ The same reading could be done for every sector of the pipeline. Two pitches loo
 
 ### 2038 inside 2050
 
-The DevForum's [[long-term-goal|long-term goal]] looks to 2038, when Genadendal turns 300. The province looks to 2050. The dam's planning years, 2025 to 2028, fall inside the valley's own planning years. That gives the valley a reason to bring its 2038 goal into the province's plans now, while the study is being set up.
+The DevForum's [[goal|long-term goal]] looks to 2038, when Genadendal turns 300. The province looks to 2050. The dam's planning years, 2025 to 2028, fall inside the valley's own planning years. That gives the valley a reason to bring its 2038 goal into the province's plans now, while the study is being set up.
 
 ## Who would benefit
 
@@ -160,7 +160,7 @@ Nothing has been costed. The dam itself would be paid for by government and inve
 
 ## How it fits the DevForum's goal
 
-This idea follows the three values of the [[long-term-goal|long-term goal]]:
+This idea follows the three values of the [[goal|long-term goal]]:
 
 - **Cooperation (economic).** The valley offers a service the province's plans depend on.
 - **Equality (civic).** Ward 2 asks for the same place in provincial planning that Grabouw and Elgin already have.
@@ -191,7 +191,7 @@ It serves three of the DevForum's [[priorities/index|priorities]]: [[priorities/
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the November meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the November meeting.
 
 ## Related
 
@@ -204,8 +204,8 @@ Contact the moderators via [[how-to-submit|How to Submit]], or come to the Novem
 - [[organisations/overberg-district-municipality|Overberg District Municipality]]
 - [[organisations/overberg-water-board|Overberg Water Board]]
 - [[rules/national-water-act|National Water Act]]
-- [[future-of-the-valley|Future of the Valley]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[future|Future of the Valley]]
+- [[goal|Our Long-Term Goal]]
 - [[concepts/index|Ideas for the Valley]]
 
 ## References

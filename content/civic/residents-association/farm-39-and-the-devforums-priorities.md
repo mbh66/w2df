@@ -123,7 +123,7 @@ None stated yet.
 
 ## How to get involved
 
-If you hold records about any of these priorities on Farm 39 land, such as a lease, a water licence, a refused application or a training project, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records about any of these priorities on Farm 39 land, such as a lease, a water licence, a refused application or a training project, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -14,7 +14,7 @@ Some entries here also appear on the [[villages/greyton|Greyton]] page.
 
 ## Initiatives in Heuwelkroon
 
-This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Heuwelkroon. If you know of an initiative here that is missing, see [[how-to-submit|How to Submit]].
+This list fills itself from the register. The second tab shows initiatives that serve the whole valley, including Heuwelkroon. If you know of an initiative here that is missing, see [[submit|How to Submit]].
 
 ![[heuwelkroon.base]]
 

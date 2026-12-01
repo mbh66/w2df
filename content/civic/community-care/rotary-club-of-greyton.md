@@ -59,7 +59,7 @@ The club's eleven projects for the 2026/27 Rotary year [MS]:
 A donation of R30,000 from the Rotary Club of Claremont is funding several of these projects [MS].
 
 ## How to get involved
-Join a project team, attend a club meeting, or offer to help at the festival through the club's website at greytonrotary.org. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Join a project team, attend a club meeting, or offer to help at the festival through the club's website at greytonrotary.org. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[2026-09-16-inaugural-meeting|DevForum inaugural meeting]]

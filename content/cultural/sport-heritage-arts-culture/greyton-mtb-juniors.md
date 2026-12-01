@@ -44,7 +44,7 @@ Most of the programme's money comes from its yearly Canola Roller event [MS].
 - A cycling top for each child [MS]
 
 ## How to get involved
-Join a ride or support the programme through the [Greyton MTB website](https://www.greytonmtb.co.za/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Join a ride or support the programme through the [Greyton MTB website](https://www.greytonmtb.co.za/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[adventure-hub-greyton|Adventure Hub Greyton]]

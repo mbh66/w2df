@@ -53,7 +53,7 @@ In April 2026 the Global Federation of Animal Sanctuaries gave the sanctuary acc
 - **Visits.** Tours of the sanctuary by appointment [MS]
 
 ## How to get involved
-Sponsor an animal, donate, volunteer, or book a visit through the [sanctuary's website](https://greytonfarmsanctuary.org/). For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Sponsor an animal, donate, volunteer, or book a visit through the [sanctuary's website](https://greytonfarmsanctuary.org/). For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[ears-donkey-sanctuary|EARS Donkey Sanctuary]]

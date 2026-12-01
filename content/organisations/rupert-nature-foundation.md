@@ -82,7 +82,7 @@ The foundation gives money to nature conservation [TBV]. No website of its own h
 
 ## Have your say
 
-If you know more about the Rupert Nature Foundation's work in the valley's mountains or rivers, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the Rupert Nature Foundation's work in the valley's mountains or rivers, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

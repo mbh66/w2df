@@ -88,7 +88,7 @@ The [[organisations/western-cape-department-of-agriculture|Western Cape Departme
 
 ## Have your say
 
-If you know more about the Minister's role on Farm 39, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about the Minister's role on Farm 39, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

@@ -67,7 +67,7 @@ Kwaxala's investors buy Living Forest Shares, which it describes as perpetual un
 
 ## Have your say
 
-If you know more about Kwaxala's work in the valley, contact the moderators via [[how-to-submit|How to Submit]].
+If you know more about Kwaxala's work in the valley, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 

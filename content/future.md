@@ -118,7 +118,7 @@ This is the second meeting in its clearest form. Families from the wider world w
 
 ### The BioConomy: keeping value in the valley
 
-The DevForum's [[long-term-goal|long-term goal]] describes the BioConomy in plain terms: running more of the local economy so that what the valley has stays in the valley [MS]. That means money spent at local shops and farms, skills in young people, water in the ground, and healthy soil. Farms, shops, and markets carry on as they do now. The BioConomy adds ways for neighbours and businesses to work together on things nobody pays for today, such as clean rivers, healthy veld, and passing on heritage.
+The DevForum's [[goal|long-term goal]] describes the BioConomy in plain terms: running more of the local economy so that what the valley has stays in the valley [MS]. That means money spent at local shops and farms, skills in young people, water in the ground, and healthy soil. Farms, shops, and markets carry on as they do now. The BioConomy adds ways for neighbours and businesses to work together on things nobody pays for today, such as clean rivers, healthy veld, and passing on heritage.
 
 The work so far falls into four areas.
 
@@ -139,7 +139,7 @@ The first meeting showed what goes wrong when the valley does not set the terms.
 - **Old knowledge is credited.** People who share what they know are named and paid where there is income, as the Heritage Trail proposes.
 - **Outside money pays in, and value stays.** Fees, visitor spending, and grants would fund bursaries, training, and care for the land. The valley would own what it builds.
 - **Every village gains.** The DevForum's long-term goal says a good result in one village does not count if another is left behind [MS].
-- **Each part of life keeps its own value.** Cooperation in the economy, equality in rights, and freedom in learning and belief, as set out in [[long-term-goal|Our Long-Term Goal]].
+- **Each part of life keeps its own value.** Cooperation in the economy, equality in rights, and freedom in learning and belief, as set out in [[goal|Our Long-Term Goal]].
 
 ## Milestones on the way to 2038
 
@@ -164,14 +164,14 @@ The first meeting showed what goes wrong when the valley does not set the terms.
 
 ## Have your say
 
-Contact the moderators via [[how-to-submit|How to Submit]], or come to the DevForum's November 2026 meeting.
+Contact the moderators via [[submit|How to Submit]], or come to the DevForum's November 2026 meeting.
 
 ## Related
 
 - [[history/history-of-the-valley|History of the Valley]]
 - [[history/people/georg-schmidt|Georg Schmidt]]
 - [[history/people/jan-amos-comenius|Jan Amos Comenius]]
-- [[long-term-goal|Our Long-Term Goal]]
+- [[goal|Our Long-Term Goal]]
 - [[concepts/index|Ideas for the Valley]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]
 - [[concepts/tourism-growth-fund-application|Valley of Grace Heritage Trail]]

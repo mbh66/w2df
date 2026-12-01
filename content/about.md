@@ -40,7 +40,7 @@ An earlier forum, the [[civic/governance/ward-2-forum-2016-2019|Ward 2 Forum (20
 
 ## This site
 
-This site is a public register of what is happening in the ward. Each entry shows what an initiative needs and what it offers. Residents can find what is nearby, people running projects can be found, and partners from outside the valley can see who is doing what. For the ward itself, its settlements, and its land and government, see [[about-ward-2|About Ward 2]].
+This site is a public register of what is happening in the ward. Each entry shows what an initiative needs and what it offers. Residents can find what is nearby, people running projects can be found, and partners from outside the valley can see who is doing what. For the ward itself, its settlements, and its land and government, see [[ward2|About Ward 2]].
 
 The moderators use AI tools to collate large amounts of material, from submissions and from published sources such as books, court records, and archives, into the format you see here. A moderator checks every page before it goes live, and each page lists its sources under *References*.
 
@@ -70,18 +70,18 @@ A small team of moderators reads every submission before it goes live. They foll
 
 ## Languages
 
-Use the language button to read the site in English, Afrikaans, isiXhosa, Sesotho, or isiZulu. The translations are made by machine, so the English page is the one to rely on when the wording matters. See [[reading-in-your-language|Reading this wiki in your language]].
+Use the language button to read the site in English, Afrikaans, isiXhosa, Sesotho, or isiZulu. The translations are made by machine, so the English page is the one to rely on when the wording matters. See [[languages|Reading this wiki in your language]].
 
-You can send a submission in English or Afrikaans. See [[how-to-submit|How to Submit]].
+You can send a submission in English or Afrikaans. See [[submit|How to Submit]].
 
 ## Looking ahead
 
-In 2038, Genadendal marks 300 years since the first Moravian mission in Southern Africa was founded there. The DevForum's work between now and then is part of preparing for that anniversary. See [[long-term-goal|Our Long-Term Goal]].
+In 2038, Genadendal marks 300 years since the first Moravian mission in Southern Africa was founded there. The DevForum's work between now and then is part of preparing for that anniversary. See [[goal|Our Long-Term Goal]].
 
 ## Related
 
-- [[about-ward-2|About Ward 2]]
+- [[ward2|About Ward 2]]
 - [[civic/governance/ward-2-development-forum|Ward 2 Development Forum (W2DF)]], the DevForum's own entry on the register
-- [[getting-started|Getting Started]]
+- [[start|Getting Started]]
 - [[contributors/index|Research Contributors]]
 - [[contact|Contact]]

@@ -45,7 +45,7 @@ None stated yet.
 - Athletics, chess, drama, music, rugby, and tennis [MS]
 
 ## How to get involved
-Contact the school directly. For anything else, contact the moderators via [[how-to-submit|How to Submit]].
+Contact the school directly. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[emil-weder-secondary|Emil Weder Secondary]]

@@ -79,7 +79,7 @@ Isaac Balie has helped the moderators with the history of Genadendal over many y
 
 ## How to reach them
 
-Contact Isaac Balie through the moderators via [[how-to-submit|How to Submit]].
+Contact Isaac Balie through the moderators via [[submit|How to Submit]].
 
 ## Related
 
@@ -88,7 +88,7 @@ Contact Isaac Balie through the moderators via [[how-to-submit|How to Submit]].
 - [[cultural/sport-heritage-arts-culture/genadendal-mission-museum|Genadendal Mission Museum]]
 - [[history/history-of-the-valley|History of the Valley]]
 - [[history/people/carl-jonas|Carl Jonas]]
-- [[contributors/samuel-baatjies|Samuel Baatjies]]
+- [[contributors/samuel-baatjes|Samuel Baatjes]]
 
 ## References
 

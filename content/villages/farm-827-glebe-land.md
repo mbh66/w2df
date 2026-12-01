@@ -77,7 +77,7 @@ The Glebe Land is the land at the heart of [[villages/genadendal|Genadendal]] th
 
 ## Have your say
 
-If you hold records of the Glebe Land, contact the moderators via [[how-to-submit|How to Submit]].
+If you hold records of the Glebe Land, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 
