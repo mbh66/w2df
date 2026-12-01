@@ -68,7 +68,7 @@ Each of these shows a community forming itself, or being denied the chance. Vorm
 
 The [[challenges|Challenges]] page shows that the valley's most difficult challenges sit in people and in their relationships, as much as in land and budgets.
 
-- **How residents scored the valley.** In the 2024 [[organisations/ranyaka-community-transformation|Ranyaka]] sessions, residents gave the valley an overall score of 48% [MS]. Social cohesion scored highest, and well-being ("healthy, educated and active") lowest [MS].
+- **How residents scored the valley.** In the 2024 [[w2df/organisations/ranyaka|Ranyaka]] sessions, residents gave the valley an overall score of 48% [MS]. Social cohesion scored highest, and well-being ("healthy, educated and active") lowest [MS].
 - **What the DevForum heard.** At its [[civic/governance/minutes/2026-09-16-inaugural-meeting|first meeting]], several sectors asked for "life skills, communication, respect and violence prevention" [MS]. Farmers asked for "mentorship between commercial and emerging farmers" [MS].
 - **Young people.** Across the municipality, only 71.6% of learners stayed from Grade 10 to Grade 12 in 2023 [IC]. In 2023/24, 15.3% of deliveries were to women aged 10 to 19 [IC].
 - **Work residents already do.** At the 2025 IDP meeting, residents asked for a record of the work they do themselves, such as fire breaks, pothole repairs and baboon monitoring [IC].

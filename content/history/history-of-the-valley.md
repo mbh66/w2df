@@ -161,7 +161,7 @@ The Genadendal printing works closed in 2003, after more than 170 years [MS].
 - In 2011 a group of Greyton residents started Greyton Transition Town, in response to rising fuel and food costs [MS].
 - In 2019 residents of [[villages/madiba-park|Madiba Park]], on Farm 39 land, protested over housing and services [IC]. See [[madiba-park-land-and-services|Madiba Park: Land Status and Basic Services]].
 - The national COVID-19 lockdown began on 27 March 2020 [IC]. Small-scale and commercial farmers in the valley set up a community feeding scheme [MS].
-- In 2024 [[organisations/ranyaka-community-transformation|Ranyaka]] held community sessions across the valley. Between 50 and 89 people came to each [MS].
+- In 2024 [[w2df/organisations/ranyaka|Ranyaka]] held community sessions across the valley. Between 50 and 89 people came to each [MS].
 - In 2025 Theewaterskloof Municipality was placed under a Financial Recovery Plan [IC].
 - In July 2026 the Valley of Grace Nature Realm, covering about 10,000 hectares of the valley, went live on the Guardians of Earth platform [MS].
 - On 16 September 2026 the [[civic/governance/ward-2-development-forum|Ward 2 Development Forum (W2DF)]] met for the first time, at Hester Dorothea in Genadendal [MS]. See the [[civic/governance/minutes/2026-09-16-inaugural-meeting|minutes of the inaugural meeting]].

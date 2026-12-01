@@ -15,7 +15,7 @@ draft: false
 right_of_reply: pending
 ---
 
-Johan Olivier of [[organisations/ranyaka-community-transformation|Ranyaka]] brought nine people together to discuss his concept note, "A Third Way of Investing in Places" [MS]. The note names Genadendal and Greyton as one of three places under consideration for a demonstration [MS].
+Johan Olivier of [[w2df/organisations/ranyaka|Ranyaka]] brought nine people together to discuss his concept note, "A Third Way of Investing in Places" [MS]. The note names Genadendal and Greyton as one of three places under consideration for a demonstration [MS].
 
 ## What came of it
 

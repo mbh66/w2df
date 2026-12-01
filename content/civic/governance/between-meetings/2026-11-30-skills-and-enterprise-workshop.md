@@ -5,8 +5,8 @@ type: meeting
 meeting_date: 2026-11-30
 with: Bonnievale 418
 place: Bonnievale
-status: Upcoming
-outcome: ""
+status: Held
+outcome: Bonnievale 418 agreed to hold a workshop in the valley; the Minister of Education asked for a concept note on the valley's education plans
 tags:
   - civic/governance
   - lang/en
@@ -27,10 +27,19 @@ Bonnievale 418 grew out of the town's no-fee technical high school, which the [[
 
 ## What came of it
 
-To be added after the workshop.
+The DevForum's convenor attended for the DevForum [MS].
+
+**The keynote.** In his keynote, the Minister of Education, Jaco Londt, drew a distinction between "vocational skills" and "schools of excellence" [MS]. No record of the speech has been published [TBV]. How the two terms are used in Western Cape policy, and how the DevForum reads them, is set out on [[concepts/school-of-specialisation-in-nature-based-learning|A School of Specialisation in Nature-based Learning]].
+
+**The Minister.** The convenor told the Minister that the DevForum is interested in a school of excellence in nature-based learning [MS]. The Minister invited the DevForum to send him a concept note on the education plans for the Valley of Grace [MS]. He put the convenor in touch with two officials in his office, who will help find which current curricula support the idea [MS].
+
+**Bonnievale 418.** Bonnievale 418 agreed to hold a workshop in the Valley of Grace before the end of January 2027, and asked the DevForum to bring together the right audience for it [MS]. One of the people who advised Bonnievale 418 from its start offered to share the master plan it developed along the way [MS].
 
 ## What comes next
 
-To be added after the workshop.
+1. Work through current curricula with the Minister's office.
+2. Write and send the concept note the Minister asked for.
+3. Agree a date, venue and audience with Bonnievale 418 for its workshop in the valley, before the end of January 2027.
+4. Read the Bonnievale 418 master plan when it arrives, and agree with Bonnievale 418 what the DevForum may cite from it.
 
 Part of [[civic/governance/between-meetings/index|Between Meetings]].

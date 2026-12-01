@@ -250,7 +250,7 @@ The IDP's ward priorities table also lists netball fields in Genadendal and spor
 
 ### The Ranyaka community sessions, 2024
 
-[[organisations/ranyaka-community-transformation|Ranyaka Community Transformation]] held sessions across the valley from March to June 2024, with between 50 and 89 people at each [MS]. Stakeholders named these challenges [MS]:
+[[w2df/organisations/ranyaka|Ranyaka Community Transformation]] held sessions across the valley from March to June 2024, with between 50 and 89 people at each [MS]. Stakeholders named these challenges [MS]:
 
 - School safety needs attention, and the existing sports fields are unsafe.
 - There are not enough counselling services for children.

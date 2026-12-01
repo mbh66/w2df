@@ -16,7 +16,7 @@ links:
 
 ## Context
 
-Nine people met in Stellenbosch on 27 October 2026, convened by Johan Olivier of [[ranyaka-community-transformation|Ranyaka]], to discuss his concept note "A Third Way of Investing in Places" (V1, 28 September 2026). The note names Stellenbosch as the first demonstration place, with Stanford and Genadendal/Greyton as the other two under consideration. Everyone present confirmed a desire to work toward place-based economies, and all have agreed to visit the Valley of Grace as a potential prototype.
+Nine people met in Stellenbosch on 27 October 2026, convened by Johan Olivier of [[w2df/organisations/ranyaka|Ranyaka]], to discuss his concept note "A Third Way of Investing in Places" (V1, 28 September 2026). The note names Stellenbosch as the first demonstration place, with Stanford and Genadendal/Greyton as the other two under consideration. Everyone present confirmed a desire to work toward place-based economies, and all have agreed to visit the Valley of Grace as a potential prototype.
 
 Read the concept note: [[a-third-way-of-investing-in-places-v1.pdf|A Third Way of Investing in Places (V1, 28 September 2026, PDF)]].
 
@@ -179,7 +179,7 @@ Vanessa wasn't present in the meeting, but was on the invite email group. The fo
 
 ## Related
 
-- [[organisations/ranyaka-community-transformation|Ranyaka Community Transformation]]
+- [[w2df/organisations/ranyaka|Ranyaka Community Transformation]]
 - [[organisations/grootbos-foundation|Grootbos Foundation]]
 - [[concepts/ridge-to-river-to-table|Ridge to River to Table: Investing in the Whole Valley]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]

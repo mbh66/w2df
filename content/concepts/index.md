@@ -53,7 +53,7 @@ A yearly household survey that would let the valley speak to government and inve
 A proposed visitor plan for the mountains above the valley, built around the Cape leopard and the work of tracking it. Sent to the Transformasie Komitee in writing, and tabled at a DevForum meeting once the Komitee responds or 21 days after it was sent, whichever comes first.
 
 ### [[concepts/ridge-to-river-to-table|Ridge to River to Table: Investing in the Whole Valley]]
-A proposal to invest in the valley as one place, joining water, the leopard corridor, agri-heritage tourism, and learning under one shared support layer, with blended finance. To be discussed with [[organisations/ranyaka-community-transformation|Ranyaka]] at the end of October and tabled at the November 2026 meeting.
+A proposal to invest in the valley as one place, joining water, the leopard corridor, agri-heritage tourism, and learning under one shared support layer, with blended finance. To be discussed with [[w2df/organisations/ranyaka|Ranyaka]] at the end of October and tabled at the November 2026 meeting.
 
 ### [[concepts/provincial-pipeline|Provincial Pipeline]]
 A way of reading the Western Cape's 2050 infrastructure plans for what the valley can supply to them, starting with the proposed Overberg Dam on the Breede River. To be tabled at the November 2026 meeting.

@@ -35,13 +35,13 @@ Ranyaka Community Transformation describes itself as a registered urban planning
 
 ## At a glance
 
-| | |
-| --- | --- |
-| Kind | Non-profit |
-| Based in | Not yet known |
-| Website | [ranyaka.co.za](https://ranyaka.co.za) |
-| Role | Author of the Third Way concept paper [MS] |
-| Link to the valley | Direct. It has held sessions in the valley and names Genadendal and Greyton in its paper |
+|                           |                                                                                                                                  |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Kind                      | Non-profit                                                                                                                       |
+| Based in                  | Sustainability Institute, Stellenbosch                                                                                           |
+| Website                   | [ranyaka.co.za](https://ranyaka.co.za)                                                                                           |
+| Role                      | Author of the Third Way concept paper [MS]                                                                                       |
+| Link to the valley        | Direct. It has held community engagement sessions in the valley and names Genadendal and Greyton in its paper                    |
 | Contact with the DevForum | In conversation. The DevForum's convenor took part in Ranyaka's Places Conversation on its concept paper on 27 October 2026 [MS] |
 
 ## What it does
