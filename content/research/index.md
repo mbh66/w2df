@@ -35,6 +35,7 @@ These works are covered in depth on their own pages, which say what each holds a
 - [[history/the-genadendal-diaries|The Genadendal Diaries]]. The missionaries' diaries from 1792, in the 1992 printed edition and the digital transcriptions of 2025.
 - [[history/georg-schmidts-diary|Georg Schmidt's Diary]]. Schmidt's diary and letters of 1737 to 1744, printed in 1981.
 - [[history/the-khoekhoe-saga|The Khoekhoe Saga]]. A documentary series on the Khoekhoe, first shown on SABC2 in 2023.
+- [[concepts/sos-nature-based-learning-evidence|The Evidence Behind a Nature-based Learning School]]. The DevForum's research brief (December 2026) on jobs, school routes and policy behind the School of Specialisation idea, with its full list of sources.
 
 ## Add research
 

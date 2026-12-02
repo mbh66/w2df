@@ -5,7 +5,7 @@ type: page
 aliases: [High-Level Concepts, Concepts]
 date: 2026-09-23
 draft: false
-updated: 2026-11-17
+updated: 2026-12-02
 ---
 
 This section holds big ideas for Ward 2. They show what the valley could build if we worked together.
@@ -75,6 +75,9 @@ An idea in which the DevForum would decide, from the record of all 23 TRANCRAA a
 
 ### [[sos-nature-based-learning|A School of Specialisation in Nature-based Learning]]
 A school in the valley whose field of excellence is restoring land and water, built on the routes Western Cape schools already use to teach skills for work. To be tabled once its curricula have been worked through with the Minister of Education's office.
+
+### [[concepts/sos-nature-based-learning-evidence|The Evidence Behind a Nature-based Learning School]]
+A research brief behind the School of Specialisation idea: the jobs and skills involved, school routes in France, England and Australia, and Western Cape and national policy up to December 2026. To be tabled with the idea it supports.
 
 ### [[concepts/the-palmiet-principle|The Palmiet Principle]]
 A way to notice and reward any act that helps the valley's rivers move from Category A to Category B, modelled on the palmiet stretch the Zonderend Water Users Association has restored upstream. To be sent to the Transformasie Komitee in writing first, and tabled once it responds or 21 days after it was sent.

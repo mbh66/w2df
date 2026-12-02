@@ -24,7 +24,7 @@ Every initiative is an entry in exactly one of nine categories. The categories a
 
 An entry's URL is its category folder plus its file name, for example `/economic/farmers-land-water/wild-restoration`.
 
-Alongside the entries, the site holds the valley's history in `/history/`. History pages have no category, are not entries, and do not appear on the Register. It also holds the rules that apply in the valley today, one page per law, by-law, policy, or plan, in `/rules/`, pages on organisations outside the valley whose work reaches it, in `/organisations/`, case studies of work done outside Ward 2 that the DevForum learns from, in `/case-studies/`, ideas for the valley that are not yet agreed, in `/concepts/`, one page per piece of research the site cites, in `/research/`, and the researchers and holders of local knowledge whose work it uses, in `/contributors/`.
+Alongside the entries, the site holds the valley's history in `/history/`. History pages have no category, are not entries, and do not appear on the Register. It also holds the rules that apply in the valley today, one page per law, by-law, policy, or plan, in `/rules/`, pages on organisations outside the valley whose work reaches it, in `/organisations/`, case studies of work done outside Ward 2 that the DevForum learns from, in `/case-studies/`, ideas for the valley that are not yet agreed, in `/concepts/`, one page per piece of research the site cites, in `/research/`, the researchers and holders of local knowledge whose work it uses, in `/contributors/`, and short explanations of the terms the site uses, in `/glossary/`.
 
 ## How an entry is structured
 
@@ -55,6 +55,7 @@ These pages record what public sources show. None has been adopted by the DevFor
 - [About Ward 2](https://df.valleyofgrace.co.za/about-ward-2): the ward's seven settlements, how its land is held, how it is governed, and what is known about its people
 - [Challenges](https://df.valleyofgrace.co.za/challenges): the challenges Ward 2 has faced from before 1652 to 2026, where each came from and where it stands now; the first of two research runs
 - [Political Economy of the Valley](https://df.valleyofgrace.co.za/political-economy-of-the-valley): the second research run, asking for each priority what has held the ward back, who decides, and in what order things would need to happen; work in progress
+- [The Evidence Behind a Nature-based Learning School](https://df.valleyofgrace.co.za/concepts/sos-nature-based-learning-evidence): the research brief behind the proposed School of Specialisation in nature-based learning; the jobs and skills involved, school routes in France, England and Australia, and Western Cape and national policy up to December 2026
 
 ## Farm 39 and TRANCRAA
 
@@ -136,6 +137,19 @@ Pages in `/concepts/` set out ideas the valley could work towards. None is agree
 - [Valley of Grace Learning Campus](https://df.valleyofgrace.co.za/concepts/valley-of-grace-learning-campus): a proposed learning campus in Ward 2
 - [Ridge to River to Table](https://df.valleyofgrace.co.za/concepts/ridge-to-river-to-table): a proposal to invest in the valley as one place
 - [What Must Happen First](https://df.valleyofgrace.co.za/concepts/what-must-happen-first): what appears necessary for each party before development can move, with space for each party's response
+
+## Glossary of terms
+
+Pages in `/glossary/` explain, in a few sentences each, the acronyms, legal and land terms, programme names and local words used on this site. Each page has `type: term`. A pointer entry gives the meaning and links to the site's full page on the subject, named in its `home` field; a stand-alone entry carries the explanation itself. Facts carry the same [IC], [MS] and [TBV] tags as the rest of the site. Glossary pages are not entries and do not appear on the Register.
+
+- [Glossary of Terms](https://df.valleyofgrace.co.za/glossary/): the section's index, listing every term from A to Z and by kind
+- Land and tenure: [Commonage](https://df.valleyofgrace.co.za/glossary/commonage), [The Remainder](https://df.valleyofgrace.co.za/glossary/the-remainder), [Trust land](https://df.valleyofgrace.co.za/glossary/trust-land), [Erf](https://df.valleyofgrace.co.za/glossary/erf), [Title deed](https://df.valleyofgrace.co.za/glossary/title-deed), [Freehold](https://df.valleyofgrace.co.za/glossary/freehold), [Mission station](https://df.valleyofgrace.co.za/glossary/mission-station), [Servitude](https://df.valleyofgrace.co.za/glossary/servitude), [Land reform and restitution](https://df.valleyofgrace.co.za/glossary/land-reform)
+- TRANCRAA terms: [TRANCRAA](https://df.valleyofgrace.co.za/glossary/trancraa-glossary) and [Transitional period](https://df.valleyofgrace.co.za/glossary/transitional-period), both pointing to the rules page
+- Government: [Ward committee](https://df.valleyofgrace.co.za/glossary/ward-committee), [MEC](https://df.valleyofgrace.co.za/glossary/mec), [Section 139](https://df.valleyofgrace.co.za/glossary/section-139), [IDP](https://df.valleyofgrace.co.za/glossary/idp), [Zoning](https://df.valleyofgrace.co.za/glossary/zoning), [Urban edge](https://df.valleyofgrace.co.za/glossary/urban-edge), [HIA](https://df.valleyofgrace.co.za/glossary/hia)
+- Education and organisations: [Quintile](https://df.valleyofgrace.co.za/glossary/quintile), [STEAMAC](https://df.valleyofgrace.co.za/glossary/steamac), [NPO, NPC and PBO](https://df.valleyofgrace.co.za/glossary/npo-npc-pbo), [NQF](https://df.valleyofgrace.co.za/glossary/nqf), [SETA](https://df.valleyofgrace.co.za/glossary/seta)
+- Land, water and nature: [Catchment](https://df.valleyofgrace.co.za/glossary/catchment), [Invasive alien plants](https://df.valleyofgrace.co.za/glossary/invasive-aliens), [Fynbos](https://df.valleyofgrace.co.za/glossary/fynbos)
+- Historical terms: [Group Areas](https://df.valleyofgrace.co.za/glossary/group-areas), [Management board](https://df.valleyofgrace.co.za/glossary/management-board), [Coloured rural areas](https://df.valleyofgrace.co.za/glossary/coloured-rural-areas), and [Hottentot](https://df.valleyofgrace.co.za/glossary/hottentot), a colonial name for the Khoekhoe that is now offensive and that the site explains but does not use
+- The DevForum's own words: [Convenor](https://df.valleyofgrace.co.za/glossary/convenor), [Champion](https://df.valleyofgrace.co.za/glossary/champion), [Moderator](https://df.valleyofgrace.co.za/glossary/moderator)
 
 ## About the DevForum and the site
 

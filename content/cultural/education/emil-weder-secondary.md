@@ -20,6 +20,7 @@ aliases: [Emil Weder Sekondêr, Hoërskool Emil Weder]
 needs: []
 links:
   - https://www.facebook.com/emilwederHS/
+updated: 2026-12-02
 quintile: 3
 ---
 
@@ -29,9 +30,10 @@ quintile: 3
 > 1. Is this description of the school correct? What would you like to change?
 > 2. Which sport and cultural activities does the school offer, and how many learners can the hostel take?
 > 3. The page lists no needs yet. What would help the school most?
-> 4. Which contact should the page give for parents and partners?
+> 4. The page lists the school's contact details from public listings. Are they correct, and which should parents and partners use?
+> 5. The page names Anthea Adonis as principal. Is that correct, and is the principal happy to be named here?
 
-Emil Weder Secondary School is a public secondary school in Hartzenberg Avenue, Genadendal, in the Overberg education district [IC]. It had 556 learners in 2026 [IC]. It is a quintile 3 school, so learners pay no school fees [IC]. The school runs a hostel, and offers sport and cultural activities [MS].
+Emil Weder Secondary School is a public secondary school in Hartzenberg Avenue, Genadendal, in the Overberg education district [IC]. It had 556 learners in 2026 [IC]. It is a quintile 3 school, so learners pay no school fees [IC]. The school runs a hostel, and offers sport and cultural activities [MS]. Its principal is Anthea Adonis [MS].
 
 A 1995 University of Cape Town study examined how the school's matric pass rate rose from 48% in 1990 to 100% in 1992 [IC].
 
@@ -44,7 +46,13 @@ None stated yet.
 - Sport and cultural activities [MS]
 
 ## How to get involved
-Contact the school directly. For anything else, contact the moderators via [[submit|How to Submit]].
+Contact the school:
+- Phone: 028 251 8120 or 028 251 8119
+- Email: admin@emilweder.wcape.school
+- Address: Hartzenberg Avenue, Genadendal
+- EMIS number: 114333328
+
+These details come from public school listings. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[lr-schmidt-primary|L.R. Schmidt Primary]]

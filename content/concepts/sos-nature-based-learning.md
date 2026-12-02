@@ -21,7 +21,7 @@ links:
   - https://www.westerncape.gov.za/education/article/technical-schools-programme-geared-towards-creating-workplace-ready-learners
   - https://pmg.org.za/committee-meeting/35352/
   - https://www.ilo.org/publications/decent-work-nature-based-solutions-2024-unlocking-jobs-through-investment
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 > **This idea is not yet agreed.** Nobody named on this page has been asked about it, including the [[organisations/western-cape-education-department|Western Cape Education Department]], [[cultural/education/emil-weder-secondary|Emil Weder Secondary]] and the organisations already restoring land in the valley. Two officials in the Minister of Education's office have offered to help work out which curricula support it. It will be tabled at a DevForum meeting once that work is done.
@@ -75,7 +75,11 @@ This is the category this idea aims for. The department is developing a framewor
 
 ## Why nature-based learning, and why here
 
-**Demand is growing faster than training.** An ILO, UNEP and IUCN report counts more than 60 million people already working in nature-based solutions worldwide, and estimates 20 to 32 million more jobs by 2030, most of them in farming and forestry [IC]. It names skills gaps among the main barriers [IC]. Where restoration has a target and a budget, the shortage of trained people shows quickly: Scotland's peatland programme has about 400 full-time workers and would need about 1,250 to meet its highest target [IC]. The wider evidence is gathered on the BioConomy wiki at [Demand for Regeneration Skills](https://wiki.bioconomy.earth/concepts/demand-for-regeneration-skills).
+**Demand is growing faster than training.** An ILO, UNEP and IUCN report counts more than 60 million people already working in nature-based solutions worldwide, and estimates 20 to 32 million more jobs by 2030, most of them in farming and forestry [IC]. It names skills gaps among the main barriers [IC]. Where restoration has a target and a budget, the shortage of trained people shows quickly: Scotland's peatland programme has about 400 full-time workers and would need about 1,250 to meet its highest target [IC]. The wider evidence is gathered on the BioConomy wiki at [Demand for Regeneration Skills](https://wiki.bioconomy.earth/concepts/demand-for-regeneration-skills), and in the DevForum's brief [[concepts/sos-nature-based-learning-evidence|The Evidence Behind a Nature-based Learning School]].
+
+**The hardest jobs to fill are skilled field jobs.** A 2020 study for NatureScot, Scotland's nature agency, found that employers filled graduate posts easily but struggled to find people for skilled operational posts in the field [IC]. It expected about 62% of new nature-based jobs in Scotland to arise in mainly rural areas, and said skills plans should help local people take them [IC]. It found that young people know little about the range of these jobs, and that more needs to be done to reach into schools [IC]. It also found that clearing invasive species needs few skills beyond what short courses already teach [IC]. A school in the valley would add most by going beyond the basics of clearing, toward the skilled field work employers find hard to fill.
+
+**Steady work matters as much as training.** A study of 359 projects in New Zealand's Jobs for Nature programme found that every NZ$100,000 spent created about 0.7 full-time jobs [IC]. Remote and poorer regions gained more jobs for each dollar, because more of the money went into work on the ground [IC]. Projects lasting two to three years created jobs most efficiently, and the study warned against strings of very short contracts that make work stop and start [IC]. It pointed to a case where workers moved between tourism and conservation through the year, which helped keep local jobs and skills [IC]. Learners leaving a school in the valley would need work like this to go to.
 
 **The money has reached the valley's catchment.** In April 2026 FirstRand Bank raised R2.5 billion through the Cape Water bond to pay for clearing invasive trees in the catchments that feed Cape Town's dams [IC]. One of its investors says the work will create about 1,500 jobs [MS]. The valley lies below Theewaterskloof Dam, the primary water source for Cape Town [IC]. See [[concepts/why-alien-clearing|Why Alien Clearing?]] and [[concepts/restoring-the-river|Restoring the River]].
 
@@ -118,6 +122,8 @@ It serves two of the DevForum's priorities, [[priorities/education-skills|Educat
 - Whether a school designated for a specialised focus would have to select learners.
 - What the restoration teams in the valley would need from learners, and whether they could host practical work.
 - Whether nature-based learning would count as a field under the framework, or would need to be framed as agriculture or the green economy.
+- Whether the small restoration and tourism businesses in the valley could share apprentices and their training costs, as the NatureScot study suggests for small employers in Scotland.
+- Whether restoration work in the valley can be kept going from year to year, so that school leavers have steady work to go to.
 
 ## What happens next
 
@@ -133,6 +139,7 @@ See [[submit|How to Submit]], or raise it at the next DevForum meeting.
 ## Related
 
 - [[concepts/index|Ideas for the Valley]]
+- [[concepts/sos-nature-based-learning-evidence|The Evidence Behind a Nature-based Learning School]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]
 - [[concepts/restoring-the-river|Restoring the River]]
 - [[case-studies/bonnievale-418|Bonnievale 418]]
@@ -149,5 +156,7 @@ See [[submit|How to Submit]], or raise it at the next DevForum meeting.
 - Western Cape Education Department. [The Three Stream Model](https://wcedeportal.co.za/the-three-stream-model). Occupational subjects, including Agricultural Studies.
 - Western Cape Government. [Technical schools programme geared towards creating workplace-ready learners](https://www.westerncape.gov.za/education/article/technical-schools-programme-geared-towards-creating-workplace-ready-learners) (22 October 2026). The R127 million programme and the Minister's words.
 - Department of Basic Education. [South African Schools Act as amended by BELA 2024](https://www.education.gov.za/Portals/0/Documents/Legislation/Acts/SASA%20as%20amended%20by%20BELA2024.pdf). Section 12 designation of specialized schools.
-- ILO, UNEP and IUCN. [Decent Work in Nature-based Solutions 2024](https://www.ilo.org/publications/decent-work-nature-based-solutions-2024-unlocking-jobs-through-investment). Jobs and skills gaps worldwide.
+- ILO, UNEP and IUCN. [Decent Work in Nature-based Solutions 2024](https://www.ilo.org/publications/decent-work-nature-based-solutions-2024-unlocking-jobs-through-investment). Jobs and skills gaps worldwide. Register entry: [[research/ilo-decent-work-in-nature-based-solutions|Decent Work in Nature-based Solutions 2024]].
+- A. Hirst and H. Lazarus, for NatureScot. [Supporting a Green Recovery: an initial assessment of nature-based jobs and skills](https://www.nature.scot/sites/default/files/2020-12/Publication%202020%20-%20NatureScot%20Research%20Report%201257%20-%20Supporting%20a%20green%20recovery_%20an%20initial%20assessment%20of%20nature-%20based%20jobs%20and%20skills.pdf) (2020). Research Report 1257. What employers find hard to fill, rural jobs, young people and schools, invasive species skills. Register entry: [[research/naturescot-research-report-1257|Supporting a Green Recovery: Nature-based Jobs and Skills]].
+- M. Salimifar, T. Sutherland and J. Curtin, *Sustainability* 18(2):611. [Jobs for Nature: Direct Employment Effects of Ecosystem Restoration in Aotearoa New Zealand](https://www.mdpi.com/2071-1050/18/2/611) (7 January 2026). Jobs per dollar, remote regions, project length. Register entry: [[research/curtin-jobs-for-nature-in-sustainability|Jobs for Nature: Direct Employment Effects]].
 - NatureScot. [Mapping current and future workforce and skills requirements in peatland restoration](https://www.nature.scot/doc/peatland-action-mapping-current-and-future-workforce-and-skills-requirements-peatland-restoration) (2025). Scotland's peatland workforce.

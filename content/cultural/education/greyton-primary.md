@@ -21,6 +21,7 @@ aliases:
 needs: []
 links:
   - https://www.facebook.com/people/Greyton-Primer/100035604921835/
+updated: 2026-12-02
 quintile: 1
 ---
 
@@ -30,9 +31,10 @@ quintile: 1
 > 1. Is this description of the school correct? What would you like to change?
 > 2. Which sports and music does the school offer, and what does its environmental education include?
 > 3. The page lists no needs yet. What would help the school most?
-> 4. Which contact should the page give for parents and partners?
+> 4. The page lists the school's contact details from public listings. Are they correct, and which should parents and partners use?
+> 5. The page names Derick Meyer as principal. Is that correct, and is the principal happy to be named here?
 
-Greyton Primary School is a public primary school at 17 Plantasie Road, in Heuwelkroon, Greyton [IC]. It teaches Grade R to Grade 7 [MS]. It had 257 learners in 2026 [IC]. It is a quintile 1 school, so learners pay no school fees [IC].
+Greyton Primary School is a public primary school at 17 Plantasie Road, in Heuwelkroon, Greyton [IC]. It teaches Grade R to Grade 7 [MS]. It had 257 learners in 2026 [IC]. It is a quintile 1 school, so learners pay no school fees [IC]. Its principal is Derick Meyer [MS].
 
 ## Needs
 None stated yet.
@@ -43,7 +45,14 @@ None stated yet.
 - Sport, music, and environmental education [MS]
 
 ## How to get involved
-Contact the school directly. For anything else, contact the moderators via [[submit|How to Submit]].
+Contact the school:
+- Phone: 028 050 0724
+- Email: greytonprimer@twk.co.za
+- Address: 17 Plantasie Road, Heuwelkroon, Greyton, 7233
+- Post: Posbus 46, Greyton, 7233
+- EMIS number: 114330612
+
+These details come from public school listings. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[emil-weder-secondary|Emil Weder Secondary]]

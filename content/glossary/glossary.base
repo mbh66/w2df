@@ -1,0 +1,40 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "term"
+    - draft != true
+    - '!file.path.contains("templates/")'
+    - '!file.path.contains("private/")'
+formulas:
+  term: file.asLink(title)
+properties:
+  formula.term:
+    displayName: Term
+  full_name:
+    displayName: Full name
+  description:
+    displayName: Meaning
+  term_kind:
+    displayName: Kind
+views:
+  - type: table
+    name: A to Z
+    order:
+      - formula.term
+      - full_name
+      - description
+    sort:
+      - property: title
+        direction: ASC
+  - type: table
+    name: By kind
+    groupBy:
+      property: term_kind
+      direction: ASC
+    order:
+      - formula.term
+      - full_name
+      - description
+    sort:
+      - property: title
+        direction: ASC

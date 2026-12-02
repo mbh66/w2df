@@ -21,6 +21,7 @@ aliases: [L.R. Schmidt Mor Primary School, LR Schmidt Laerskool]
 needs: []
 links:
   - https://xplorio.com/greyton/lr-schmidt-mor-primary-school/
+updated: 2026-12-02
 medium_of_instruction: Afrikaans
 quintile: 3
 ---
@@ -31,9 +32,10 @@ quintile: 3
 > 1. Is this description of the school correct? What would you like to change?
 > 2. Is there anything you would like to add about the school's history since 1738?
 > 3. The page lists no needs yet. What would help the school most?
-> 4. Which contact should the page give for parents and partners?
+> 4. The page lists the school's contact details from public listings. Are they correct, and which should parents and partners use?
+> 5. The page names Ruben Taljaard as principal. Is that correct, and is the principal happy to be named here?
 
-L.R. Schmidt (Mor) Primary School is a public primary school in George Schmidt Avenue, Genadendal [IC]. It teaches Grade R to Grade 7 in Afrikaans [MS]. It had 391 learners in 2026 [IC]. It is a quintile 3 school, so learners pay no school fees [IC].
+L.R. Schmidt (Mor) Primary School is a public primary school in George Schmidt Avenue, Genadendal [IC]. It teaches Grade R to Grade 7 in Afrikaans [MS]. It had 391 learners in 2026 [IC]. It is a quintile 3 school, so learners pay no school fees [IC]. Its principal is Ruben Taljaard [MS].
 
 The school traces its history to 1738, when Georg Schmidt began teaching at the mission. The missionaries reopened the school in 1792, and it has been open since then [MS]. An article on The Heritage Portal describes it as the oldest school in South Africa [IC].
 
@@ -48,7 +50,13 @@ None stated yet.
 - Breakfast and a cooked lunch every day through the National School Nutrition Programme [MS]
 
 ## How to get involved
-Contact the school directly. For anything else, contact the moderators via [[submit|How to Submit]].
+Contact the school:
+- Phone: 028 251 8207
+- Email: lrschmidtps@gmail.com
+- Address: George Schmidt Avenue, Genadendal
+- EMIS number: 114336602
+
+These details come from public school listings. For anything else, contact the moderators via [[submit|How to Submit]].
 
 ## Related
 - [[emil-weder-secondary|Emil Weder Secondary]]
