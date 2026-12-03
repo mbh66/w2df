@@ -14,6 +14,8 @@ aliases:
   - Already in Law register
   - Legal basis register
   - Legislation register
+cssclasses:
+  - hide-folder-listing
 ---
 
 > [!warning] A register under review
