@@ -24,7 +24,7 @@ updated: 2026-12-02
 
 ## As cited on this site
 
-- M. Salimifar, T. Sutherland and J. Curtin, *Sustainability* 18(2):611. [Jobs for Nature: Direct Employment Effects of Ecosystem Restoration in Aotearoa New Zealand](https://www.mdpi.com/2071-1050/18/2/611) (7 January 2026). Jobs per NZ$100,000.
+- M. Salimifar, T. Sutherland and J. Curtin, *Sustainability* 18(2):611. [Jobs for Nature: Direct Employment Effects of Ecosystem Restoration in Aotearoa New Zealand](https://www.mdpi.com/2071-1050/18/2/611) (7 January 2026). Jobs per NZ\$100,000.
 - M. Salimifar, T. Sutherland and J. Curtin, *Sustainability* 18(2):611. [Jobs for Nature: Direct Employment Effects of Ecosystem Restoration in Aotearoa New Zealand](https://www.mdpi.com/2071-1050/18/2/611) (7 January 2026). Jobs per dollar, remote regions, project length.
 
 ## Pages that cite it

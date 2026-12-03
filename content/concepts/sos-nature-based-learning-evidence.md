@@ -1,6 +1,6 @@
 ---
 title: The Evidence Behind a Nature-based Learning School
-description: "A research brief behind the proposed School of Specialisation in nature-based learning. It covers jobs and skills in restoration work, school routes in France, England and Australia, and Western Cape and national policy up to December 2026. Not adopted by the DevForum."
+description: A research brief behind the proposed School of Specialisation in nature-based learning. It covers jobs and skills in restoration work, school pathways in France, England and Australia, and Western Cape and national policy up to December 2026. Not adopted by the DevForum.
 type: concept
 tags:
   - theme/youth
@@ -19,9 +19,10 @@ aliases:
 links:
   - https://static.pmg.org.za/1/241112_WCED_CAM_Steamac_feedback.pdf
   - https://westerncape.gov.za/apprenticeship-for-employers/node/19
+  - https://wcedeportal.westerncape.gov.za/eresource/build-your-future-apprenticeship-game-changer-careers-career-choices-toolkit
   - https://static.pmg.org.za/260805NBSAP_.pdf
   - https://www.ilo.org/sites/default/files/2024-12/Decent%20work%20NbS%202024_ANNEXES.pdf
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 > **This brief has not been adopted by the DevForum.** It gathers public evidence for the idea on [[concepts/sos-nature-based-learning|A School of Specialisation in Nature-based Learning]]. Nobody it names has been asked about it, including the [[organisations/western-cape-education-department|Western Cape Education Department]], the [[organisations/department-of-forestry-fisheries-and-the-environment|Department of Forestry, Fisheries and the Environment]] and the [[organisations/greater-cape-town-water-fund|Greater Cape Town Water Fund]]. It will go to a DevForum meeting with the idea it supports. Questions for the department:
@@ -42,7 +43,7 @@ updated: 2026-12-02
 
 ## In short
 
-The brief tested four claims behind the idea.
+The brief tested four claims behind the idea of skills required for Nature-based Solutions.
 
 | Claim | How strong | Why |
 |---|---|---|
@@ -70,7 +71,9 @@ The DevForum set four claims and two questions in a research brief on 2 December
 
 Farming jobs and general tourism jobs were left out of both counts. The shorter pages for learners, which the slide copies, keep only six of these jobs [IC]. A newer, ranked list of 250 occupations was prepared for the Department of Higher Education and Training in 2023 and 2024, and it also names restoration jobs [IC]. The slide does not use it [IC].
 
-*Inference:* The province's own list already places restoration and water jobs inside its priority sectors. What is missing is a school route that leads to them.
+**The same list reached classrooms.** The learners' version is printed in *Build Your Future*, a careers toolkit for Life Orientation teachers made by the Department of Economic Development and Tourism with the Western Cape Education Department and TVET colleges [IC]. The toolkit was meant for technical high schools and Mathematics, Science and Technology schools, for lessons in Grades 9 and 11 [IC]. For each sector it suggests school subjects. Learners interested in tourism jobs, which include Conservationist, Ranger and Water Quality Analyst, are pointed to English, Mathematics, Tourism and Geography [IC]. Learners interested in renewable energy jobs, which include the same three, are pointed to English, Mathematics and Physical Science [IC]. Biology or Agriculture is suggested only for agri-processing, whose list has no nature jobs [IC]. The toolkit's resource page names sustainable water management and the move to a green economy as career areas [IC].
+
+*Inference:* The province's own list already places restoration and water jobs inside its priority sectors, and its own toolkit already shows them to learners. What is missing is a school route that leads to them: the subjects the toolkit suggests for these jobs leave out Life Sciences and the agricultural subjects, and it names no school or course built around them.
 
 **South Africa's draft biodiversity plan.** The draft National Biodiversity Strategy and Action Plan, gazetted on 5 August 2026, says vacancy rates stay high and the sector lacks qualified practitioners [IC]. It reports that biodiversity tourism supported 91,836 jobs [IC].
 
@@ -80,7 +83,7 @@ Farming jobs and general tourism jobs were left out of both counts. The shorter 
 
 **Scotland.** Nature-based jobs grew more than five times as fast as all jobs between 2015 and 2019 [IC]. NatureScot says the workforce for its targets is too small in numbers and skills [IC]. Its 2020 study found that employers filled graduate posts easily but struggled to fill skilled operational posts [IC]. Yet only 67 learners registered for a rural skills apprenticeship between 2016 and 2024, because employers had few reasons to take apprentices on [IC].
 
-**New Zealand.** The NZ$1.19 billion Jobs for Nature programme employed 14,770 people over four years [IC]. A study of 359 of its projects estimates about 0.7 full-time jobs for every NZ$100,000 spent [IC]. The government's evaluation reports that many workers moved into permanent jobs or contracts, but gives no rate [MS]. Its evaluators warned that conservation jobs after the programme would depend on new funding [IC].
+**New Zealand.** The NZ\$1.19 billion Jobs for Nature programme employed 14,770 people over four years [IC]. A study of 359 of its projects estimates about 0.7 full-time jobs for every NZ\$100,000 spent [IC]. The government's evaluation reports that many workers moved into permanent jobs or contracts, but gives no rate [MS]. Its evaluators warned that conservation jobs after the programme would depend on new funding [IC].
 
 **South Africa.** The department's environmental programmes created 55,060 work opportunities and 19,853 full-time jobs in 2024/25; 54% of its public works opportunities went to young people [IC]. Over the five years to 2024, it cleared invasive plants from 225,562 hectares for the first time, against a target of 727,226 hectares (31%) [IC]. It blames budget cuts and slow tenders, and does not name a shortage of trained workers [IC]. A study of a Working for Water project in the Northern Cape found irregular training, stipends of R2,900 to R5,000 a month, and workers who returned again and again without moving into lasting jobs [TBV]. In 2010, the national Environmental Sector Skills Plan found a shortage of more than 1,500 environmental technicians in government, and that only 2.4% of learnerships were environmental [IC].
 
@@ -171,7 +174,8 @@ South Africa is one of 99 members of UNESCO's Greening Education Partnership [IC
 - Western Cape Government. [Tourism: high-demand careers](https://westerncape.gov.za/apprenticeship-career-awareness/node/24). The learners' list for tourism.
 - Western Cape Government. [High In-Demand Occupations in the Western Cape](https://www.westerncape.gov.za/apprenticeship-career-awareness/node/14). The five priority sectors.
 - Western Cape Government. [High in Demand: Renewable Energy (and Water)](https://www.westerncape.gov.za/apprenticeship-career-awareness/high-demand/renewable-energy-and-water). The learners' list for energy and water.
-- Western Cape Government. [Premier Zille launches Apprenticeship Game Changer](https://www.westerncape.gov.za/gc-news/97/42448) (6 October 2016). The date of the list.
+- Department of Economic Development and Tourism, with the Western Cape Education Department. [Build Your Future: Apprenticeship Game Changer Careers and Career Choices Toolkit](https://wcedeportal.westerncape.gov.za/eresource/build-your-future-apprenticeship-game-changer-careers-career-choices-toolkit) (version 4, 17 January 2018). The learners' list in classrooms and the subjects it suggests.
+- Western Cape Government. [Premier Zille launches Apprenticeship Game Changer](https://mybroadband.co.za/news/business/181862-ict-apprenticeship-game-changer-in-the-western-cape.html) (6 October 2016). The date of the list.
 - Department of Economic Development and Tourism. [Western Cape List of Occupations in High Demand, draft](https://www.westerncape.gov.za/edat/files/wcg-blob-files?file=2024-07%2Fwestern_cape_list_of_occupations_in_high_demand_10.11.2023.pdf&type=file) (10 November 2023). Restoration jobs on the ranked list.
 - Department of Environmental Affairs and Development Planning. [Western Cape Climate Change Response Strategy: Vision 2050](https://www.westerncape.gov.za/eadp/files/atoms/files/WCCCRS%20Vision%202050%201st%20Revision%202023.pdf) (March 2023). Skills and education aims.
 - Department of Environmental Affairs and Development Planning. [Climate Change Response Strategy: Implementation Plan](https://www.westerncape.gov.za/eadp/files/atoms/files/WCCCRS%20Implementation%20Plan%20March%202023.pdf) (March 2023). The curriculum task and the skills baseline.
@@ -197,7 +201,7 @@ South Africa is one of 99 members of UNESCO's Greening Education Partnership [IC
 - LinkedIn. Global Green Skills Report 2024 (19 September 2024), as reported by [NYU Stern Center for Sustainable Business](https://www.stern.nyu.edu/bridging-green-skills-gap-insights-linkedins-2024-report-and-how-nyu-stern-csb-preparing-next), [EarthDay.org](https://www.earthday.org/how-many-jobs-are-being-created-in-the-green-economy-linkedins-new-report-has-the-answers/) and [ESG News](https://esgnews.com/global-demand-for-green-talent-outpaces-supply-linkedin-report/). Demand and supply of green skills. Register entry: [[research/linkedin-global-green-skills-report-2024|Global Green Skills Report 2024]].
 - Ministry for the Environment, New Zealand. [Jobs for Nature evaluation: overall summary](https://environment.govt.nz/assets/publications/J4N-evaluation-overall-SUMMARY.pdf) (2025). Moves into permanent work. Register entry: [[research/jobs-for-nature-evaluation-summary|Jobs for Nature Evaluation Summary]].
 - GoodMeasure, for the Ministry for the Environment. [Jobs for Nature Portfolio Analysis](https://environment.govt.nz/assets/publications/Jobs-for-Nature-FINAL-Portfolio-Analysis-revised-report-31-Jan-2025-v2.pdf) (November 2024, revised 31 January 2025). Jobs after the programme ends. Register entry: [[research/goodmeasure-jobs-for-nature-portfolio-analysis|Jobs for Nature Portfolio Analysis]].
-- M. Salimifar, T. Sutherland and J. Curtin, *Sustainability* 18(2):611. [Jobs for Nature: Direct Employment Effects of Ecosystem Restoration in Aotearoa New Zealand](https://www.mdpi.com/2071-1050/18/2/611) (7 January 2026). Jobs per NZ$100,000. Register entry: [[research/curtin-jobs-for-nature-in-sustainability|Jobs for Nature: Direct Employment Effects]].
+- M. Salimifar, T. Sutherland and J. Curtin, *Sustainability* 18(2):611. [Jobs for Nature: Direct Employment Effects of Ecosystem Restoration in Aotearoa New Zealand](https://www.mdpi.com/2071-1050/18/2/611) (7 January 2026). Jobs per NZ\$100,000. Register entry: [[research/curtin-jobs-for-nature-in-sustainability|Jobs for Nature: Direct Employment Effects]].
 - EngineeringUK. [T Level results analysis](https://www.engineeringuk.com/media/uofdhkvr/t-level-results-engineeringuk-aug-25.pdf) (August 2025). T Level completion. Register entry: [[research/engineeringuk-t-level-results-2025|T Level Results Analysis 2025]].
 - EngineeringUK. [T Level and VTQ results analysis](https://www.engineeringuk.com/media/eoqo2rtf/t-level-vtq-results-engineeringuk-aug-26.pdf) (August 2026). T Level completion. Register entry: [[research/engineeringuk-t-level-results-2026|T Level and VTQ Results Analysis 2026]].
 

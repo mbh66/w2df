@@ -1,0 +1,126 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "provision"
+    - file.path.contains("already-in-law/")
+    - '!file.path.contains("templates/")'
+    - '!file.path.contains("private/")'
+formulas:
+  provision_page: file.asLink(title)
+properties:
+  formula.provision_page:
+    displayName: Provision
+  register_id:
+    displayName: ID
+  level:
+    displayName: Level
+  instrument:
+    displayName: Kind
+  subject:
+    displayName: Subject
+  status:
+    displayName: Status
+  citation:
+    displayName: Citation
+  sos_support:
+    displayName: School of Specialisation
+  principles:
+    displayName: BioConomy principles
+  implementation:
+    displayName: Implemented?
+  evidence:
+    displayName: Evidence
+  last_checked:
+    displayName: Last checked
+views:
+  - type: table
+    name: By level
+    filters:
+      and:
+        - draft != true
+    groupBy:
+      property: level
+      direction: ASC
+    order:
+      - formula.provision_page
+      - instrument
+      - subject
+      - status
+      - sos_support
+      - implementation
+    sort:
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: School of Specialisation
+    filters:
+      and:
+        - draft != true
+        - sos_support != "None"
+    groupBy:
+      property: sos_support
+      direction: ASC
+    order:
+      - formula.provision_page
+      - level
+      - status
+      - implementation
+    sort:
+      - property: level
+        direction: ASC
+  - type: table
+    name: BioConomy principles
+    filters:
+      and:
+        - draft != true
+    order:
+      - formula.provision_page
+      - principles
+      - level
+      - implementation
+    sort:
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: Is it used?
+    filters:
+      and:
+        - draft != true
+    groupBy:
+      property: implementation
+      direction: ASC
+    order:
+      - formula.provision_page
+      - level
+      - status
+      - evidence
+    sort:
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: Still to verify
+    filters:
+      and:
+        - draft != true
+        - evidence != "IC"
+    order:
+      - formula.provision_page
+      - evidence
+      - last_checked
+    sort:
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: Moderation
+    filters:
+      and:
+        - draft == true
+    order:
+      - formula.provision_page
+      - register_id
+      - level
+      - evidence
+      - last_checked
+    sort:
+      - property: register_id
+        direction: ASC
