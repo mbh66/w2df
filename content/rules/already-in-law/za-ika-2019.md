@@ -102,6 +102,7 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/index|Already in Law]]
 - [[rules/already-in-law/int-cbd-a8j|Biodiversity Convention, article 8(j)]]
 - [[rules/already-in-law/int-nagoya-a5|Nagoya Protocol, articles 5 and 7]]
+- [[rules/already-in-law/int-undrip|UN Declaration on the Rights of Indigenous Peoples]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

@@ -1,6 +1,6 @@
 ---
 title: Already in Law
-description: A register of 38 provisions in South African and international law that already support a School of Specialisation in nature-based learning and the BioConomy in the valley, with what each provides and whether it is used.
+description: A register of 39 provisions in South African and international law that already support a School of Specialisation in nature-based learning and the BioConomy in the valley, with what each provides and whether it is used.
 type: page
 tags:
   - theme/environment
@@ -66,7 +66,7 @@ These working principles are drawn from concept pages on the BioConomy wiki, whi
 
 **The BioConomy principles rest on binding law.** The Constitution, the National Water Act and NEMA hold the environment and water in trust [IC]. The Reserve for the Riviersonderend, the water that must stay in the river for people and the ecosystem, was set in August 2022 [IC]. The Riviersonderend Nature Reserve above the valley has been part of a World Heritage Site since 2015 [IC]. Outcome finance and cooperative enterprise have the thinnest legal support: one tax incentive, and a procurement law not yet in force.
 
-**Much of this law is only partly used.** Of the 38 provisions, 23 are partly implemented, 11 have no evidence either way, 3 are not implemented and 1 is fully implemented. Three Acts that matter here have been passed and are still not in force: the Indigenous Knowledge Act of 2019, the Public Procurement Act of 2024 and the Preservation and Development of Agricultural Land Act of 2024 [IC]. The parts of the Climate Change Act that would require municipal climate assessments are also deferred [IC].
+**Much of this law is only partly used.** Of the 39 provisions, 24 are partly implemented, 11 have no evidence either way, 3 are not implemented and 1 is fully implemented. Three Acts that matter here have been passed and are still not in force: the Indigenous Knowledge Act of 2019, the Public Procurement Act of 2024 and the Preservation and Development of Agricultural Land Act of 2024 [IC]. The parts of the Climate Change Act that would require municipal climate assessments are also deferred [IC].
 
 ## What must still be settled
 
