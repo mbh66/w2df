@@ -92,7 +92,7 @@ The 2023 IDP says the SDF approved in 2020 remains in place; the Financial Recov
 
 ## What is still open
 
-The 2020 approval date and resolution; whether the updated SDF named in the 2026 IDP Amendment was adopted, and whether a LUPA s18(1) notice followed.
+The 2020 approval date and resolution; whether the updated SDF named in the 2026 IDP Amendment was adopted, and whether a LUPA s18(1) notice followed. This matters in law: SPLUMA section 20(1) requires a Municipal Council to adopt its spatial development framework by notice in the Provincial Gazette, and section 22(1) bars a land development decision that is inconsistent with it. [IC]
 
 ## Have your say
 

@@ -71,7 +71,7 @@ The agricultural subjects sit in the same family. In 2024, 46 Western Cape schoo
 
 ### Beyond the three: Schools of Specialisation
 
-This is the category this idea aims for. The department is developing a framework for Schools of Specialisation, aligned to the province's main industries and future skills demand [IC]. It says such schools should be exemplary institutions giving high-quality education in specific fields [IC]. Earlier plans for focus schools named agriculture as one of their fields [IC]. No framework had been published by December 2026 [TBV]. A school can also apply to the provincial minister to be recognized as having a specialised focus, but the law frames this around talent, such as sport and the arts [IC], and such schools may select learners. A school meant for every child in the valley would need to weigh that, and to ask whether the new framework offers another way in.
+This is the category this idea aims for. The department is developing a framework for Schools of Specialisation, aligned to the province's main industries and future skills demand [IC]. It says such schools should be exemplary institutions giving high-quality education in specific fields [IC]. Earlier plans for focus schools named agriculture as one of their fields [IC]. No framework had been published by December 2026 [TBV]. A school can also apply to the provincial minister to be recognized as having a specialised focus, but the law frames this around talent, such as sport and the arts [IC], and such schools may select learners. The list in the Act is open: it reads talent "including sport, performing arts or creative arts" [IC], so a nature-based focus can be argued for, if the minister accepts it. The law that supports this idea, and how much of it is used, is gathered in [[rules/already-in-law/index|Already in Law]]. A school meant for every child in the valley would need to weigh that, and to ask whether the new framework offers another way in.
 
 ## Why nature-based learning, and why here
 
@@ -140,6 +140,8 @@ See [[submit|How to Submit]], or raise it at the next DevForum meeting.
 
 - [[concepts/index|Ideas for the Valley]]
 - [[concepts/sos-nature-based-learning-evidence|The Evidence Behind a Nature-based Learning School]]
+- [[rules/already-in-law/index|Already in Law]]: the law that supports the school, provision by provision
+- [[rules/already-in-law/za-sasa-s12-3a-3d|Schools Act, section 12: specialised schools]]
 - [[concepts/valley-of-grace-learning-campus|Valley of Grace Learning Campus]]
 - [[concepts/restoring-the-river|Restoring the River]]
 - [[case-studies/bonnievale-418|Bonnievale 418]]

@@ -45,7 +45,7 @@ Every provision was checked in four research passes, the last on 3 December 2026
 
 ## The BioConomy principles
 
-These working principles are drawn from concept pages on the BioConomy wiki, which is the principles are developed. They will be revised as the register shows where they are too broad or too narrow.
+These working principles are drawn from concept pages on the BioConomy wiki, where the principles are developed: see [The BioConomy Principles](https://wiki.bioconomy.earth/frameworks/bioconomy-principles). They will be revised as the register shows where they are too broad or too narrow.
 
 | Principle | What it means here |
 | --- | --- |
@@ -70,12 +70,11 @@ These working principles are drawn from concept pages on the BioConomy wiki, whi
 
 ## What must still be settled
 
-Four provisions are still marked [TBV]:
+Three provisions are still marked [TBV]:
 
 - [[rules/already-in-law/za-mcaa-s2-s4|The Mountain Catchment Areas Act]]: the Gazette notice declaring the Riviersonderend Mountain Catchment Area was not found. CapeNature can answer this.
 - [[rules/already-in-law/wc-pamp-rse|The Riviersonderend Complex management plan]]: the published plan shows no approval date. CapeNature and the Western Cape DEA&DP can answer this.
 - [[rules/already-in-law/twk-sdf-2020|The Theewaterskloof SDF]]: the municipality's 2026 IDP refers to an updated SDF, but no adoption notice was found. Theewaterskloof Town Planning can answer this.
-- [[rules/already-in-law/za-spluma-s7|SPLUMA section 7]]: the principles are confirmed in secondary sources, and the official text is still to be quoted.
 
 The register is a first pass and is not complete. Provisions still to be added include sections 24 and 28 of NEMA, the Conservation of Agricultural Resources Act, the Co-operatives Act, PAJA and PAIA, the Ramsar Convention and the Convention to Combat Desertification. If you know of a provision that belongs here, see [[submit|How to Submit]].
 

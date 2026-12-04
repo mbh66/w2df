@@ -19,6 +19,8 @@ This section gathers the rules that apply in the valley today: national Acts, We
 
 A rule is included when it governs something an initiative, idea, or village on this site actually does: a permission, licence, registration, duty, or right that people in the valley run into. The laws that shaped the valley in the past are on [[history/laws-that-shaped-the-valley|The Laws That Shaped the Valley]].
 
+Law that supports what the DevForum wants to build, from the Constitution to international treaties South Africa has signed, is gathered in [[rules/already-in-law/index|Already in Law]]. It has one page per provision, with what each provision offers the proposed School of Specialisation in nature-based learning and the BioConomy, and whether anyone is using it.
+
 ## The rules
 
 ![[rules-register.base]]
@@ -64,6 +66,7 @@ Each page records the date it was last checked. Every page is checked again each
 
 ## Related
 
+- [[rules/already-in-law/index|Already in Law]]
 - [[history/laws-that-shaped-the-valley|The Laws That Shaped the Valley]]
 - [[villages/next-door-different-rules|Next Door, Different Rules]]
 - [[history/institutions/municipality|The Municipality]]

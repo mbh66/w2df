@@ -119,7 +119,7 @@ South Africa is one of 99 members of UNESCO's Greening Education Partnership [IC
 
 | Policy | What it offers a nature-based school |
 |---|---|
-| Basic Education Laws Amendment Act 32 of 2024 | Lets a province name a school with a specialised focus, framed around talent such as sport and the arts [IC]. Such schools may select learners [TBV] |
+| Basic Education Laws Amendment Act 32 of 2024 | Lets a province name a school with a specialised focus, framed around talent such as sport and the arts [IC]. The list is open, reading talent "including sport, performing arts or creative arts" in section 12(3)(a)(iii) of the Schools Act [IC]. Such schools may select learners [TBV] |
 | Three-stream model | Academic, vocational and occupational streams [IC]. No nature-based subject exists [IC] |
 | Draft National Biodiversity Strategy and Action Plan 2026 to 2035 | Aims to clear and manage 1.1 million hectares of invasive plants by 2030, and asks the department to move workers from short-term jobs into careers [IC]. It gives the Department of Basic Education no role [IC] |
 | Draft National Biodiversity Economy Strategy (2024) | Calls for biodiversity curricula "at all levels" [IC]. All its targets are for small businesses and higher education [IC] |
@@ -149,6 +149,7 @@ South Africa is one of 99 members of UNESCO's Greening Education Partnership [IC
 ## Related
 
 - [[concepts/sos-nature-based-learning|A School of Specialisation in Nature-based Learning]]
+- [[rules/already-in-law/index|Already in Law]]: a later register of the law behind the school, which keeps the rating of weak for a designated school and rates a programme built on registered qualifications as moderate
 - [[concepts/index|Ideas for the Valley]]
 - [[concepts/why-alien-clearing|Why Alien Clearing?]]
 - [[case-studies/bonnievale-418|Bonnievale 418]]

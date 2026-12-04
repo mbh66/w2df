@@ -19,7 +19,7 @@ principles:
   - bioregional-planning
   - participation
 implementation: Unknown
-evidence: TBV
+evidence: IC
 tags:
   - theme/environment
   - lang/en
@@ -33,7 +33,7 @@ rules_page: rules/spatial-planning-and-land-use-management-act
 official_text: https://lawlibrary.org.za/akn/za/act/2013/16
 links:
   - https://www.sacities.net/wp-content/uploads/2020/03/SPLUMA-as-a-tool-for-spatial-transformation_final.pdf
-last_checked: 2026-12-03
+last_checked: 2026-12-04
 ---
 
 > [!warning] A register page, open for review
@@ -56,14 +56,20 @@ last_checked: 2026-12-03
 | Citation | Act 16 of 2013 |
 | Kind | Act, national level |
 | Status | In force |
-| Detail | Passed and published 2013-08-05 |
+| Detail | Assented 2013-08-02; published in Government Gazette 36730 on 2013-08-05; commenced 2015-07-01 |
 | In force since | 2015-07-01 |
 | Administered by | Theewaterskloof Municipality |
 | Official text | [Official text](https://lawlibrary.org.za/akn/za/act/2013/16) |
 
 ## What it provides
 
-Sets five development principles for all spatial planning and land use management: spatial justice, spatial sustainability, efficiency, spatial resilience and good administration. [TBV]
+Sets five development principles for all spatial planning and land use management: spatial justice, spatial sustainability, efficiency, spatial resilience and good administration. [IC]
+
+The words of the law (s7(b)):
+
+> "the principle of spatial sustainability, whereby spatial planning and land use management systems must— (i) promote land development that is within the fiscal, institutional and administrative means of the Republic; (ii) ensure that special consideration is given to the protection of prime and unique agricultural land; (iii) uphold consistency of land use measures in accordance with environmental management instruments;"
+
+Section 6(1) makes these principles apply to all organs of state and other authorities that implement land-use law, and section 42(1)(a) requires a Municipal Planning Tribunal to be guided by them when it decides an application. [IC]
 
 What it gives people to work with: a planning requirement and a duty on the state. Who can use it: a resident, the DevForum.
 
@@ -75,11 +81,11 @@ Support: None found.
 
 Principles it serves: Bioregional planning, Participation. See the principles on [[rules/already-in-law/index#The BioConomy principles|Already in Law]].
 
-Section 7(b) requires special consideration for prime and unique agricultural land and consistency with environmental management instruments; section 7(e) requires transparent public participation.
+Section 7(b) requires special consideration for prime and unique agricultural land and consistency with environmental management instruments; section 7(e)(iv) requires transparent public participation in preparing spatial plans, land use schemes and application procedures.
 
 ## In the valley
 
-Theewaterskloof's SDF and land use decisions must apply these principles. [TBV]
+Theewaterskloof's SDF and land use decisions must apply these principles. [IC]
 
 ## Is it used?
 
@@ -89,7 +95,7 @@ No review of Theewaterskloof decisions against section 7 was found. [TBV]
 
 ## What is still open
 
-The official text was not opened, so no quote is given; the principles are confirmed in two secondary sources. The commencement proclamation has not been confirmed.
+The quote is from the Act as published on 5 August 2013 (LawLibrary). Any later amendment to section 7 has not been checked, and the number of the commencement proclamation was not recorded in the copy read.
 
 ## Have your say
 
