@@ -31,7 +31,7 @@ The Glebe Land is the land at the heart of [[villages/genadendal|Genadendal]] th
 
 **Map:** see this property on the DevForum's [Google Earth map of the valley's land](https://earth.google.com/earth/d/1PejJJkRHA_WrwYwdKrSeea92u3q3vp9y?usp=sharing), which shows the Surveyor-General boundaries of all eight properties.
 
-![[farm827.jpg]]
+![[farm827 1.jpg]]
 
 
 > [!info] What the letters in square brackets mean

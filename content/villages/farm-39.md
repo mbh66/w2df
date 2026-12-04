@@ -31,7 +31,7 @@ Census 2011 counts Boschmanskloof (spelt Bosmanskloof, 909 people) inside the Gr
 
 **Map:** see this property on the DevForum's [Google Earth map of the valley's land](https://earth.google.com/earth/d/1PejJJkRHA_WrwYwdKrSeea92u3q3vp9y?usp=sharing), which shows the Surveyor-General boundaries of all eight properties.
 
-![[farm39.jpg]]
+![[farm39 1.jpg]]
 
 | | |
 | --- | --- |

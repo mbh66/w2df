@@ -206,7 +206,7 @@ No one has been asked whether the campus could use any of this land.
 
 ## What the site might look like from the R406
 
-![[learning-campus.jpg]]
+![[learning-campus 1.jpg]]
 
 *AI-generated image seen from the R406. Not to scale and merely a depiction — a more realistic image will be prepared in due course.*
 

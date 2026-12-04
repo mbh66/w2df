@@ -32,7 +32,7 @@ Langgezocht is Farm 32 in the Caledon registration division: the mountain land b
 
 **Map:** see this property on the DevForum's [Google Earth map of the valley's land](https://earth.google.com/earth/d/1PejJJkRHA_WrwYwdKrSeea92u3q3vp9y?usp=sharing), which shows the Surveyor-General boundaries of all eight properties.
 
-![[farm32.jpg]]
+![[farm32 1.jpg]]
 
 
 > [!info] What the letters in square brackets mean

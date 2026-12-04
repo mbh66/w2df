@@ -48,7 +48,7 @@ Tourism was the first priority the DevForum agreed at its first meeting [MS]. Un
 
 Picture the valley's economy as an iceberg:
 
-![[Gibson-Graham-Iceberg.png]]
+![[Gibson-Graham-Iceberg 1.png]]
 A diverse economy, as depicted by J.K. Gibson-Graham
 
 Above the water is the part that typically gets counted: wages, shop sales, rent, the price of a bag of potatoes. Below the water is the bigger part. An ouma looks after the neighbour's children. Someone passes seedlings over a fence. A congregation cooks for a funeral. In Greyton, gardens take their turn at the [[history/leiwater|leiwater]], as they have since 1854 [MS].

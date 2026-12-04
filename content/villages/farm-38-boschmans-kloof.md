@@ -28,7 +28,7 @@ Farm 38, Boschmans Kloof, is one of the mountain farms above Greyton in the Cale
 
 **Map:** see this property on the DevForum's [Google Earth map of the valley's land](https://earth.google.com/earth/d/1PejJJkRHA_WrwYwdKrSeea92u3q3vp9y?usp=sharing), which shows the Surveyor-General boundaries of all eight properties.
 
-![[farm38.jpg]]
+![[farm38 1.jpg]]
 
 
 > [!info] What the letters in square brackets mean

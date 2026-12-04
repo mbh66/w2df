@@ -1,15 +1,15 @@
 ---
-title: "Theewaterskloof Water and Sanitation By-law"
-description: "Regulates water and sanitation services in Theewaterskloof, including water restrictions, borehole notifications, wastage, use of water from non-municipal sources, a chapter on water conservation and demand management, a ban on using potable water for non-essential activities and"
+title: Theewaterskloof Water and Sanitation By-law
+description: Regulates water and sanitation services in Theewaterskloof, including water restrictions, borehole notifications, wastage, use of water from non-municipal sources, a chapter on water conservation and demand management, a ban on using potable water for non-essential activities and
 type: provision
 register_id: TWK-WSSBL-2018
 level: Municipal
 instrument: By-law
 subject: Water
-citation: "Provincial Gazette Extraordinary 7950, 29 June 2018"
-provision: "Preamble; ss 10, 25, 68, 73, 81 to 85"
+citation: Provincial Gazette Extraordinary 7950, 29 June 2018
+provision: Preamble; ss 10, 25, 68, 73, 81 to 85
 status: In force
-administered_by: "Theewaterskloof Municipality"
+administered_by: Theewaterskloof Municipality
 hook:
   - Duty on landowners
   - Enforcement
@@ -23,11 +23,11 @@ tags:
   - theme/water
   - lang/en
 date: 2026-12-04
-draft: true
+draft: false
 right_of_reply: pending
 aliases:
   - TWK-WSSBL-2018
-  - "Theewaterskloof Municipality Water and Sanitation Services By-law"
+  - Theewaterskloof Municipality Water and Sanitation Services By-law
 rules_page: candidate
 official_text: https://www.westerncape.gov.za/department-premier/files/wcg-blob-files?file=documents%2Fgazette-2018-06-7950-7950-theewatrsklf-d267abfd.pdf&type=file
 links: []

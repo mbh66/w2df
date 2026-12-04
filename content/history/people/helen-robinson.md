@@ -66,7 +66,7 @@ The tribute gives the degree as a master's of 1985 [MS]. The thesis's title page
 
 ## Her publications
 
-- *[[research/robinson-invisible-villagers|Invisible Villagers: Changing Residential Patterns and Relationships in a Rural Village]]* (1986). Thesis, Department of Social Anthropology, University of Cape Town. A study of Greyton from its founding to 1986, centred on the Group Areas Act and its effects on residents classified coloured. ![[thesis_hum_1986_robinson_helen.pdf]]
+- *[[research/robinson-invisible-villagers|Invisible Villagers: Changing Residential Patterns and Relationships in a Rural Village]]* (1986). Thesis, Department of Social Anthropology, University of Cape Town. A study of Greyton from its founding to 1986, centred on the Group Areas Act and its effects on residents classified coloured. ![[thesis_hum_1986_robinson_helen 1.pdf]]
 - *Beyond the City Limits: People and Property at Wynberg, 1795 to 1927* (1998). Her PhD thesis, published in Cape Town. The history of land and its owners in Wynberg.
 - *Wynberg: A Special Place* (2001). A history of Wynberg.
 - *Shakespeare at Maynardville* (2005). A history of the Shakespeare season at the Maynardville Open Air Theatre, for its fiftieth year.

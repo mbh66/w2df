@@ -59,7 +59,7 @@ Government documents describe the valley through poverty, teenage pregnancy, sub
 
 Every figure below is for the whole of [[organisations/theewaterskloof-municipality|Theewaterskloof Municipality]], which has fourteen wards [IC]. Wards can be explored using [this link](https://arcg.is/jOKyf0). No official source reached gives these figures for Ward 2 or for any single settlement.
 
-![[x_____xXp4L_hzZ-GadK1RgE-QpDQ..x_____x_ags_eac4fe0e-d432-11f1-a4bf-0affdf986f91.jpg]]
+![[x_____xXp4L_hzZ-GadK1RgE-QpDQ..x_____x_ags_eac4fe0e-d432-11f1-a4bf-0affdf986f91 1.jpg]]
 
 - **Population.** The Provincial Treasury's 2024 Socio-economic Profile gives 128,320 people in 33,088 households in 2024, from Stats SA's mid-year estimates [IC]. The 2026 IDP amendment gives 124,050 people in 35,990 households in 2021 [IC]. Sources citing Census 2022 give 139,563 people in 36,239 households [TBV]. The latest settlement counts found are from Census 2011: Genadendal 5,663 people and Greyton 2,780 [TBV]. From our own informal counts, we believe these numbers are significantly lower than the actual number of people in the valley, so we generally refer to 30,000 residents.
 - **Poverty.** In 2023, 69.0% of the municipality's people lived below the upper-bound poverty line of R1,684 per person per month (2024 value) [IC]. The IDP gives 53.33% for 2021, measured against a line of R1,227 in 2019 prices [IC]. The two figures use different line values and should not be read as a trend. The number of indigent households receiving free basic services rose to 6,396 in 2023 [IC]. Earnings for farm labour stayed between R3,200 and R6,400 a month in 2022 and 2023 [IC].
