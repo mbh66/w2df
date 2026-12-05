@@ -22,8 +22,6 @@ properties:
     displayName: Status
   citation:
     displayName: Citation
-  sos_support:
-    displayName: School of Specialisation
   principles:
     displayName: BioConomy principles
   implementation:
@@ -46,27 +44,9 @@ views:
       - instrument
       - subject
       - status
-      - sos_support
       - implementation
     sort:
       - property: register_id
-        direction: ASC
-  - type: table
-    name: School of Specialisation
-    filters:
-      and:
-        - draft != true
-        - sos_support != "None"
-    groupBy:
-      property: sos_support
-      direction: ASC
-    order:
-      - formula.provision_page
-      - level
-      - status
-      - implementation
-    sort:
-      - property: level
         direction: ASC
   - type: table
     name: BioConomy principles
