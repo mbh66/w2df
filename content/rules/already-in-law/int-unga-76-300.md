@@ -1,6 +1,6 @@
 ---
 title: UN resolution on the right to a healthy environment
-description: Recognizes a clean, healthy and sustainable environment as a human right, links it to other rights, ties its promotion to full implementation of environmental treaties, and calls for policies and cooperation to secure it.
+description: Recognises a clean, healthy and sustainable environment as a human right, links it to other rights, ties its promotion to full implementation of environmental treaties, and calls for policies and cooperation to secure it.
 type: provision
 register_id: INT-UNGA-76-300
 level: International
@@ -61,7 +61,7 @@ last_checked: 2026-12-03
 
 ## What it provides
 
-Recognizes a clean, healthy and sustainable environment as a human right, links it to other rights, ties its promotion to full implementation of environmental treaties, and calls for policies and cooperation to secure it. [IC]
+Recognises a clean, healthy and sustainable environment as a human right, links it to other rights, ties its promotion to full implementation of environmental treaties, and calls for policies and cooperation to secure it. [IC]
 
 The words of the law (op1 to op4):
 

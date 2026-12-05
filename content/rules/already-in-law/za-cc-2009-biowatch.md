@@ -68,7 +68,7 @@ The words of the court (Paragraphs 19 to 23 and 43):
 
 > "the general rule for an award of costs in constitutional litigation between a private party and the state is that if the private party is successful, it should have its costs paid by the state, and if unsuccessful, each party should pay its own costs."
 
-What it gives people to work with: standing to go to court and a right. Who can use it: DevForum, residents, community organizations.
+What it gives people to work with: standing to go to court and a right. Who can use it: DevForum, residents, community organisations.
 
 ## For the School of Specialisation
 

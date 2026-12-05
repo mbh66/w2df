@@ -1,6 +1,6 @@
 ---
 title: "General Comment 26: children and the environment"
-description: Reads the CRC as requiring education that reflects environmental values, fits local context and favors outdoor, practical learning, plus child-friendly environmental information and a voice for children in environmental decisions.
+description: Reads the CRC as requiring education that reflects environmental values, fits local context and favours outdoor, practical learning, plus child-friendly environmental information and a voice for children in environmental decisions.
 type: provision
 register_id: INT-CRC-GC26
 level: International
@@ -64,7 +64,7 @@ last_checked: 2026-12-03
 
 ## What it provides
 
-Reads the CRC as requiring education that reflects environmental values, fits local context and favors outdoor, practical learning, plus child-friendly environmental information and a voice for children in environmental decisions. [IC]
+Reads the CRC as requiring education that reflects environmental values, fits local context and favours outdoor, practical learning, plus child-friendly environmental information and a voice for children in environmental decisions. [IC]
 
 The words of the law (paras 26-28; 32-34; 51-57):
 

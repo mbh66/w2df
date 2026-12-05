@@ -83,7 +83,7 @@ Section 2(4)(h) requires community wellbeing and empowerment to be promoted thro
 
 Principles it serves: Held in trust, Participation, Indigenous knowledge. See the principles on [[rules/already-in-law/index#The BioConomy principles|Already in Law]].
 
-Section 2(4)(o) holds the environment in public trust, 2(4)(f) requires participation, and 2(4)(g) requires decisions to recognize all forms of knowledge, including traditional knowledge.
+Section 2(4)(o) holds the environment in public trust, 2(4)(f) requires participation, and 2(4)(g) requires decisions to recognise all forms of knowledge, including traditional knowledge.
 
 ## In the valley
 

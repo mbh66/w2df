@@ -67,7 +67,7 @@ last_checked: 2026-12-04
 
 ## What it provides
 
-Commits parties to combat desertification and land degradation. Article 19 binds parties to build local capacity with the full participation of local people, to use local knowledge and practice, and to assess educational needs in affected areas and develop school curricula on managing natural resources. Under the LDN program South Africa set national targets for 2030, naming renosterveld and thicket as degradation hot spots. [IC]
+Commits parties to combat desertification and land degradation. Article 19 binds parties to build local capacity with the full participation of local people, to use local knowledge and practice, and to assess educational needs in affected areas and develop school curricula on managing natural resources. Under the LDN programme South Africa set national targets for 2030, naming renosterveld and thicket as degradation hot spots. [IC]
 
 The words of the law (Articles 2 and 19; voluntary land degradation neutrality targets):
 
@@ -79,7 +79,7 @@ What it gives people to work with: a duty on the state, a target and a say in de
 
 Support: Direct.
 
-Article 19(3)(e) is a treaty duty to assess educational needs and develop school curricula on conserving and managing natural resources in affected areas. Article 19(1)(b) and (c) add training of field agents and members of rural organizations. These provide for schooling and training of the kind the school proposes, where the valley counts as an affected area.
+Article 19(3)(e) is a treaty duty to assess educational needs and develop school curricula on conserving and managing natural resources in affected areas. Article 19(1)(b) and (c) add training of field agents and members of rural organisations. These provide for schooling and training of the kind the school proposes, where the valley counts as an affected area.
 
 ## For BioConomy
 

@@ -1,6 +1,6 @@
 ---
 title: SADC Protocol on Wildlife Conservation
-description: Commits states to conserve and sustainably use wildlife, harmonize and enforce wildlife law, set up community-based wildlife management, and integrate indigenous knowledge into wildlife policy.
+description: Commits states to conserve and sustainably use wildlife, harmonise and enforce wildlife law, set up community-based wildlife management, and integrate indigenous knowledge into wildlife policy.
 type: provision
 register_id: SADC-WCLE-1999
 level: Regional
@@ -65,7 +65,7 @@ last_checked: 2026-12-04
 
 ## What it provides
 
-Commits states to conserve and sustainably use wildlife, harmonize and enforce wildlife law, set up community-based wildlife management, and integrate indigenous knowledge into wildlife policy. Article 10 requires co-operation on capacity building and the creation of training programs where none exist in the region. [IC]
+Commits states to conserve and sustainably use wildlife, harmonise and enforce wildlife law, set up community-based wildlife management, and integrate indigenous knowledge into wildlife policy. Article 10 requires co-operation on capacity building and the creation of training programmes where none exist in the region. [IC]
 
 The words of the law (Articles 4(g), 7(4), 7(8) and 10):
 
@@ -77,7 +77,7 @@ What it gives people to work with: a duty on the state, a way to enforce the law
 
 Support: Direct.
 
-Article 10(2) asks states to build community-based natural resource management and indigenous knowledge into training programs, and article 10(3) requires them to establish training programs where regional gaps exist.
+Article 10(2) asks states to build community-based natural resource management and indigenous knowledge into training programmes, and article 10(3) requires them to establish training programmes where regional gaps exist.
 
 ## For BioConomy
 

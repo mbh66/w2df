@@ -1,6 +1,6 @@
 ---
 title: Constitution, section 27(1)(b)
-description: Gives everyone a right of access to sufficient food and water, realized progressively within available resources.
+description: Gives everyone a right of access to sufficient food and water, realised progressively within available resources.
 type: provision
 register_id: ZA-CON-s27-1-b
 level: National
@@ -59,7 +59,7 @@ last_checked: 2026-12-03
 
 ## What it provides
 
-Gives everyone a right of access to sufficient food and water, realized progressively within available resources. [IC]
+Gives everyone a right of access to sufficient food and water, realised progressively within available resources. [IC]
 
 The words of the law (s27(1)(b)):
 
@@ -75,7 +75,7 @@ Support: None found.
 
 Principles it serves: Held in trust. See the principles on [[rules/already-in-law/index#The BioConomy principles|Already in Law]].
 
-It anchors a right of access to water that the state must progressively realize.
+It anchors a right of access to water that the state must progressively realise.
 
 ## Is it used?
 

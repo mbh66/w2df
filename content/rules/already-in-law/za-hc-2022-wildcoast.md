@@ -94,7 +94,7 @@ The Constitutional Court set aside the Supreme Court of Appeal's suspension orde
 
 ## What is still open
 
-The Constitutional Court's minority judgment (Rogers J) is not summarized here.
+The Constitutional Court's minority judgment (Rogers J) is not summarised here.
 
 ## Have your say
 

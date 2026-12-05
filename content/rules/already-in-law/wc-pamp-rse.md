@@ -80,7 +80,7 @@ Its research, access and community-use sections give a school a partner and fiel
 
 Principles it serves: Bioregional planning, Participation, Water retention. See the principles on [[rules/already-in-law/index#The BioConomy principles|Already in Law]].
 
-It manages the mountain catchment feeding the valley's towns as one unit with its neighbors.
+It manages the mountain catchment feeding the valley's towns as one unit with its neighbours.
 
 ## In the valley
 

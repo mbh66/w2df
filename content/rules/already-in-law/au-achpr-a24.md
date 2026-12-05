@@ -1,6 +1,6 @@
 ---
 title: African Charter, article 24
-description: Gives all peoples a collective right to a general satisfactory environment favorable to their development.
+description: Gives all peoples a collective right to a general satisfactory environment favourable to their development.
 type: provision
 register_id: AU-ACHPR-a24
 level: Continental
@@ -61,7 +61,7 @@ last_checked: 2026-12-03
 
 ## What it provides
 
-Gives all peoples a collective right to a general satisfactory environment favorable to their development. [IC]
+Gives all peoples a collective right to a general satisfactory environment favourable to their development. [IC]
 
 The words of the law (a24):
 

@@ -74,7 +74,7 @@ A school can align senior and post-school learning to these registered qualifica
 
 Principles it serves: Regeneration skills. See the principles on [[rules/already-in-law/index#The BioConomy principles|Already in Law]].
 
-They turn conservation field work into recognized occupations.
+They turn conservation field work into recognised occupations.
 
 ## Is it used?
 

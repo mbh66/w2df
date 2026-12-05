@@ -1,6 +1,6 @@
 ---
 title: UN Declaration on the Rights of Indigenous Peoples
-description: Recognizes indigenous peoples' rights to run their own education in their own languages and ways of teaching, to their lands and resources, to protect their environment and knowledge, and to give free, prior and informed consent to projects.
+description: Recognises indigenous peoples' rights to run their own education in their own languages and ways of teaching, to their lands and resources, to protect their environment and knowledge, and to give free, prior and informed consent to projects.
 type: provision
 register_id: INT-UNDRIP
 level: International
@@ -71,7 +71,7 @@ last_checked: 2026-12-03
 
 ## What it provides
 
-Recognizes indigenous peoples' rights to run their own education in their own languages and ways of teaching, to their lands and resources, to protect their environment and knowledge, and to give free, prior and informed consent to projects. [IC]
+Recognises indigenous peoples' rights to run their own education in their own languages and ways of teaching, to their lands and resources, to protect their environment and knowledge, and to give free, prior and informed consent to projects. [IC]
 
 The words of the law (a14; a26; a29; a31; a32):
 
@@ -83,13 +83,13 @@ What it gives people to work with: a right, a duty on the state and a say in dec
 
 Support: Direct. It provides for, or requires, schooling or training of the kind the school would offer.
 
-Article 14 recognizes a right to education provided in a community's own language and in a manner suited to its cultural methods of teaching and learning, which supports teaching the valley's ecology through its own knowledge and history.
+Article 14 recognises a right to education provided in a community's own language and in a manner suited to its cultural methods of teaching and learning, which supports teaching the valley's ecology through its own knowledge and history.
 
 ## For BioConomy
 
 Principles it serves: Indigenous knowledge, Commons, Participation. See the principles on [[rules/already-in-law/index#The BioConomy principles|Already in Law]].
 
-Article 31 protects traditional knowledge, article 26 recognizes rights to traditionally held land and resources, and article 32 requires consent before projects that affect them.
+Article 31 protects traditional knowledge, article 26 recognises rights to traditionally held land and resources, and article 32 requires consent before projects that affect them.
 
 ## In the valley
 

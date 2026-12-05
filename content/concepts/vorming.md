@@ -21,10 +21,10 @@ links:
   - https://wiki.bioconomy.earth/concepts/bildung
   - https://cusp.ac.uk/themes/m/essay-m1-9/
   - https://www.nordicsecret.org/the-secret/
-updated: 2026-11-04
+updated: 2026-12-05
 ---
 
-> **This idea is not yet agreed.** Nobody named on this page has been asked about it yet. That includes [[organisations/the-shift|The Shift]], [[organisations/meritus-international|Meritus International]], the [[history/institutions/moravian-church|Moravian Church]], the valley's schools, and the [[economic/farmers-land-water/zonderend-water-users-association|Zonderend Water Users Association]]. **Please do not share this page publicly yet.** No date has been set for tabling it at a DevForum meeting.
+> **This idea is not yet agreed.** [[organisations/the-shift|The Shift]] and [[organisations/meritus-international|Meritus International]] agreed by telephone on 4 December 2026 to this page being shared [MS]. The [[history/institutions/moravian-church|Moravian Church]], the valley's schools and the [[economic/farmers-land-water/zonderend-water-users-association|Zonderend Water Users Association]] have not yet been asked about it. No date has been set for tabling it at a DevForum meeting.
 
 > [!info] What the letters in square brackets mean
 > Facts on this page are followed by a tag that shows where they come from.
@@ -150,14 +150,14 @@ The idea serves the [[priorities/education-skills|Education and Skills]] priorit
 
 - **Other languages.** How Vorming is explained in isiXhosa and English, so that every resident can take it up.
 - **The tradition's past.** How Vorming takes up Bildung while leaving behind its old ties to nationalism, which Rowson warns about [MS].
-- **The Shift and Meritus International.** Whether they see their work in this way, and whether they would take part. Neither has been asked directly, although the similarities came through strongly during a site visit in October 2026.
+- **The Shift and Meritus International.** Both agreed by telephone on 4 December 2026 to this page being shared [MS]. How they would take part is still to be agreed.
 - **The Moravian Church and the schools.** Whether they see the valley's history of education as this page describes it, and how they would want to be involved.
 - **Measuring without scoring people.** Which outward signs the DevForum would track, and how often.
 - **The settlements.** How each settlement would shape its own part of the work, and how residents of every village would be invited in.
 
 ## What happens next
 
-1. The Shift and Meritus International are asked for their views on this page.
+1. The Shift and Meritus International are asked how they would take part.
 2. The Moravian Church and the valley's schools are asked how the history is told here.
 3. The idea is tabled at a DevForum meeting together with [[concepts/the-palmiet-principle|The Palmiet Principle]], its first practice.
 4. If the DevForum agrees, it asks each new initiative on the register the question in *A principle, not a course*.

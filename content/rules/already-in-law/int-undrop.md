@@ -1,6 +1,6 @@
 ---
 title: UN Declaration on the Rights of Peasants
-description: Recognizes rural people's rights to access, sustainably use and help manage local natural resources, to land held individually or collectively, and to training suited to their agroecological and cultural setting.
+description: Recognises rural people's rights to access, sustainably use and help manage local natural resources, to land held individually or collectively, and to training suited to their agroecological and cultural setting.
 type: provision
 register_id: INT-UNDROP
 level: International
@@ -65,7 +65,7 @@ last_checked: 2026-12-03
 
 ## What it provides
 
-Recognizes rural people's rights to access, sustainably use and help manage local natural resources, to land held individually or collectively, and to training suited to their agroecological and cultural setting. [IC]
+Recognises rural people's rights to access, sustainably use and help manage local natural resources, to land held individually or collectively, and to training suited to their agroecological and cultural setting. [IC]
 
 The words of the law (a5; a17; a25):
 

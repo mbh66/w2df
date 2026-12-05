@@ -77,13 +77,13 @@ What it gives people to work with: a duty on the state and a say in decisions. W
 
 Support: Direct.
 
-Article 19(1) binds South Africa to promote education and training in forestry, and article 19(2)(d) calls for a regional capacity program focused on rural and local levels. Fire suppression duties under article 15(2)(c) add demand for trained fire workers.
+Article 19(1) binds South Africa to promote education and training in forestry, and article 19(2)(d) calls for a regional capacity programme focused on rural and local levels. Fire suppression duties under article 15(2)(c) add demand for trained fire workers.
 
 ## For BioConomy
 
 Principles it serves: Commons, Participation, Indigenous knowledge, Regeneration skills. See the principles on [[rules/already-in-law/index#The BioConomy principles|Already in Law]].
 
-Article 12(a) supports collective community benefit and participation in forest management. Article 16(1) requires states to recognize and protect community rights over traditional forest-related knowledge and the right to benefit from it.
+Article 12(a) supports collective community benefit and participation in forest management. Article 16(1) requires states to recognise and protect community rights over traditional forest-related knowledge and the right to benefit from it.
 
 ## In the valley
 

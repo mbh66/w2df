@@ -27,10 +27,10 @@ links:
   - https://www.gvbconservancy.co.za/conservancyblog/palmiet-the-natural-engineer-of-riverbanks
   - https://crimejusticelab.org/publication/disorder-policing-to-reduce-crime-an-updated-systematic-review-and-meta-analysis/
   - https://wiki.bioconomy.earth/concepts/commitment-pooling
-updated: 2026-11-04
+updated: 2026-12-05
 ---
 
-> **This idea is not yet agreed.** Nobody named on this page has been asked about it yet. That includes the [[economic/farmers-land-water/zonderend-water-users-association|Zonderend Water Users Association]], whose work and photographs it describes, the [[civic/governance/genadendal-transformasie-komitee|Genadendal Transformasie Komitee]], the [[economic/farmers-land-water/greyton-conservation-society|Greyton Conservation Society]], [[organisations/theewaterskloof-municipality|Theewaterskloof Municipality]], Greyton's tourism businesses, including the [[economic/tourism/greyton-tourism-bureau|Greyton Tourism Bureau]] and [[economic/tourism/adventure-hub-greyton|Adventure Hub Greyton]], and the people who hold land along the rivers. Some of the rivers around Genadendal run through Farm 39 land, so the idea goes to the Transformasie Komitee in writing first. It can be tabled at a DevForum meeting once the Komitee responds, or 21 days after it was sent, whichever comes first. **Please do not share this page publicly yet.**
+> **This idea is not yet agreed.** Nobody named on this page has been asked about it yet. That includes the [[economic/farmers-land-water/zonderend-water-users-association|Zonderend Water Users Association]], whose work and photographs it describes, the [[civic/governance/genadendal-transformasie-komitee|Genadendal Transformasie Komitee]], the [[economic/farmers-land-water/greyton-conservation-society|Greyton Conservation Society]], [[organisations/theewaterskloof-municipality|Theewaterskloof Municipality]], Greyton's tourism businesses, including the [[economic/tourism/greyton-tourism-bureau|Greyton Tourism Bureau]] and [[economic/tourism/adventure-hub-greyton|Adventure Hub Greyton]], and the people who hold land along the rivers. Some of the rivers around Genadendal run through Farm 39 land, so the idea goes to the Transformasie Komitee in writing first. It can be tabled at a DevForum meeting once the Komitee responds, or 21 days after it was sent, whichever comes first.
 
 > [!info] What the letters in square brackets mean
 > Facts on this page are followed by a tag that shows where they come from.

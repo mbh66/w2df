@@ -89,7 +89,7 @@ CapeNature prepared the Riviersonderend Complex plan for approval under s41(4). 
 
 Implementation: Partly implemented.
 
-The World Bank's review of 20 years of South Africa's Biodiversity Stewardship Program reports about 2.76 million hectares secured across 469 sites, around 90 percent of terrestrial protected area expansion since the Act (World Bank 2026). [IC]
+The World Bank's review of 20 years of South Africa's Biodiversity Stewardship Programme reports about 2.76 million hectares secured across 469 sites, around 90 percent of terrestrial protected area expansion since the Act (World Bank 2026). [IC]
 
 ## Have your say
 

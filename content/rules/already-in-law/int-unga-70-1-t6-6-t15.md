@@ -73,7 +73,7 @@ What it gives people to work with: a target. Who can use it: DevForum, CapeNatur
 
 Support: Indirect.
 
-Restoration targets create demand for trained restoration workers that a school or registered program could supply.
+Restoration targets create demand for trained restoration workers that a school or registered programme could supply.
 
 ## For BioConomy
 

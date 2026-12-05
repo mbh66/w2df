@@ -88,11 +88,11 @@ The Greyton Nature Park is in Ward 2.
 
 Implementation: Unknown.
 
-This run found no record of permits, fees or authorized officials for the Greyton Nature Park (search, 2026). [TBV]
+This run found no record of permits, fees or authorised officials for the Greyton Nature Park (search, 2026). [TBV]
 
 ## What is still open
 
-Whether Theewaterskloof issues permits or employs authorized officials for the Greyton Nature Park.
+Whether Theewaterskloof issues permits or employs authorised officials for the Greyton Nature Park.
 
 ## Have your say
 

@@ -1,6 +1,6 @@
 ---
 title: SADC Protocol on Education and Training
-description: Commits member states to co-operate on education and training, pool resources to train professional and technical staff, and harmonize qualifications. Article 6 covers intermediate education and training at certificate and diploma level, including curriculum development.
+description: Commits member states to co-operate on education and training, pool resources to train professional and technical staff, and harmonise qualifications. Article 6 covers intermediate education and training at certificate and diploma level, including curriculum development.
 type: provision
 register_id: SADC-EDU-1997
 level: Regional
@@ -60,7 +60,7 @@ last_checked: 2026-12-04
 
 ## What it provides
 
-Commits member states to co-operate on education and training, pool resources to train professional and technical staff, and harmonize qualifications. Article 6 covers intermediate education and training at certificate and diploma level, including curriculum development. Article 15 provides for a SADC Training Fund to which states contribute jointly. [IC]
+Commits member states to co-operate on education and training, pool resources to train professional and technical staff, and harmonise qualifications. Article 6 covers intermediate education and training at certificate and diploma level, including curriculum development. Article 15 provides for a SADC Training Fund to which states contribute jointly. [IC]
 
 The words of the law (Articles 3(b), 6 and 15):
 
@@ -82,13 +82,13 @@ Supports technical training for environmental management roles.
 
 ## In the valley
 
-Supports a program in the valley that admits SADC learners or links to SADC qualifications.
+Supports a programme in the valley that admits SADC learners or links to SADC qualifications.
 
 ## Is it used?
 
 Implementation: Partly implemented.
 
-DHET subsidizes students from SADC member states on the same basis as local students under the Protocol (DHET internationalisation policy, 2019). [IC]
+DHET subsidises students from SADC member states on the same basis as local students under the Protocol (DHET internationalisation policy, 2019). [IC]
 
 ## What is still open
 

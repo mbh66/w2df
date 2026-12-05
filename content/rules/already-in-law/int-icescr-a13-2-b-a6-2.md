@@ -61,7 +61,7 @@ last_checked: 2026-12-04
 
 ## What it provides
 
-Article 13(2)(b) requires that secondary education in its different forms, including technical and vocational secondary education, be made generally available and accessible to all, with free education introduced progressively. Article 6(2) requires states to include technical and vocational guidance and training programs among the steps to realize the right to work. [IC]
+Article 13(2)(b) requires that secondary education in its different forms, including technical and vocational secondary education, be made generally available and accessible to all, with free education introduced progressively. Article 6(2) requires states to include technical and vocational guidance and training programmes among the steps to realise the right to work. [IC]
 
 The words of the law (Articles 13(2)(b) and 6(2)):
 
@@ -73,7 +73,7 @@ What it gives people to work with: a right and a duty on the state. Who can use 
 
 Support: Direct.
 
-Article 13(2)(b) is a binding, unqualified duty to make different forms of secondary education available, which supports a specialised secondary school in the valley. Article 6(2) supports vocational training programs tied to registered qualifications.
+Article 13(2)(b) is a binding, unqualified duty to make different forms of secondary education available, which supports a specialised secondary school in the valley. Article 6(2) supports vocational training programmes tied to registered qualifications.
 
 ## For BioConomy
 

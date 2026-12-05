@@ -1,6 +1,6 @@
 ---
 title: "Mazibuko: the right to sufficient water"
-description: Holds that section 27 requires reasonable measures for progressive realization of the right to water, that state water policy must be kept under review, and that Johannesburg's free basic water allowance of 6 kilolitres per household per month was reasonable.
+description: Holds that section 27 requires reasonable measures for progressive realisation of the right to water, that state water policy must be kept under review, and that Johannesburg's free basic water allowance of 6 kilolitres per household per month was reasonable.
 type: provision
 register_id: ZA-CC-2009-Mazibuko
 level: National
@@ -49,7 +49,7 @@ last_checked: 2026-12-04
 | --- | --- |
 | Register ID | `ZA-CC-2009-Mazibuko` |
 | Full name | Mazibuko v City of Johannesburg |
-| Provision | Paragraphs 40 to 41: Scope of the right of access to sufficient water; progressive realization |
+| Provision | Paragraphs 40 to 41: Scope of the right of access to sufficient water; progressive realisation |
 | Citation | [2009] ZACC 28; 2010 (4) SA 1 (CC); CCT 39/09 |
 | Kind | Judgment, national level |
 | Status | In force |
@@ -60,7 +60,7 @@ last_checked: 2026-12-04
 
 ## What it provides
 
-Holds that section 27 requires reasonable measures for progressive realization of the right to water, that state water policy must be kept under review, and that Johannesburg's free basic water allowance of 6 kilolitres per household per month was reasonable. [IC]
+Holds that section 27 requires reasonable measures for progressive realisation of the right to water, that state water policy must be kept under review, and that Johannesburg's free basic water allowance of 6 kilolitres per household per month was reasonable. [IC]
 
 The words of the court (Paragraphs 40 to 41):
 
