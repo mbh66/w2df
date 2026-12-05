@@ -35,7 +35,7 @@ last_checked: 2026-12-03
 ---
 
 > [!warning] A register page, open for review
-> This page is part of [[rules/already-in-law/index|Already in Law]], a register of the law that already supports nature-based learning and the BioConomy in the valley. It explains one provision in plain language. It does not give legal advice or speak for the DevForum or any other body. The official text, linked under *At a glance*, is what counts. To correct or add to this page, see [[submit|How to Submit]].
+> 	This page is part of [[rules/already-in-law/index|Already in Law]], a register of the law that already supports nature-based learning and the BioConomy in the valley. It explains one provision in plain language. It does not give legal advice or speak for the DevForum or any other body. The official text, linked under *At a glance*, is what counts. To correct or add to this page, see [[submit|How to Submit]].
 
 > [!info] What the letters in square brackets mean
 > - **[IC] Independently Corroborated.** Confirmed in the official text, or by two sources that do not depend on each other.

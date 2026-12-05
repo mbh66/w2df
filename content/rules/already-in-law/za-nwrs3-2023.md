@@ -31,6 +31,7 @@ official_text: https://faolex.fao.org/docs/pdf/saf233220.pdf
 links:
   - https://www.gov.za/sites/default/files/gcis_document/202208/47133gon2327.pdf
 last_checked: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -102,6 +103,8 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/index|Already in Law]]
 - [[rules/already-in-law/za-nwa-s3|National Water Act, section 3]]
 - [[rules/already-in-law/za-nwa-s16-s18|National Water Act, the Reserve]]
+- [[rules/already-in-law/za-nsdf-2022-subframe5|NSDF 2022: national ecological infrastructure]]
+- [[rules/already-in-law/za-nsdf-2022-nsaa3|NSDF 2022: the Berg and Breede risk area]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

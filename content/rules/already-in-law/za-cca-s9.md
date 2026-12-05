@@ -31,6 +31,7 @@ official_text: https://lawlibrary.org.za/akn/za/act/2024/22/eng@2024-07-23
 links:
   - https://www.dffe.gov.za/sites/default/files/legislations/cca_commencement_g52319pn251.pdf
 last_checked: 2026-12-03
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -92,6 +93,8 @@ Section 9 is in force, but sections 17 to 22 on municipal needs-and-response ass
 
 Whether the Overberg district forum has met as a Municipal Forum on Climate Change. The forum is intergovernmental and gives residents no seat.
 
+The Intergovernmental Relations Framework Act s27(5) requires the district forum to meet at least once a year with service providers and other role players concerned with development in the district, which gives civil society a recognised way in [IC].
+
 ## Have your say
 
 If you know this provision, or how it is applied in the valley, and something here is wrong or missing, see [[submit|How to Submit]].
@@ -100,6 +103,8 @@ If you know this provision, or how it is applied in the valley, and something he
 
 - [[rules/already-in-law/index|Already in Law]]
 - [[rules/already-in-law/int-paris-a12|Paris Agreement, article 12]]
+- [[rules/already-in-law/za-irfa-s24-s35|Intergovernmental Relations Framework Act: district forums]]
+- [[rules/already-in-law/za-mtdp-2024-p3-climate|MTDP 2024-2029: district climate response plans]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

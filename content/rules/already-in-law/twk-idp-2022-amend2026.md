@@ -33,6 +33,7 @@ links:
   - https://twk.gov.za/approved-amendment-idp/
   - https://twk.gov.za/wp-content/uploads/2026/06/WC031_Final%20Budget_Final%20Budget%20Report_2027_28%20May%202026.pdf
 last_checked: 2026-12-05
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -74,6 +75,8 @@ What it gives people to work with: a planning requirement and a say in decisions
 
 An adopted IDP binds the municipality that adopted it under MSA s35 (not re-read in this run). Under the Financial Recovery Plan, new initiatives are brought in only where funding is secured or where they add no pressure on the operating budget (s1.3.2.2).
 
+Theewaterskloof's IDP Process Plan 2022-2027 says the IDP should reflect on the District Development Model One Plan and contribute to its implementation, and that once One Plans are approved, IDPs are to be directed by their priorities and commitments (pp 7-8, citing the DCoG Revised IDP Guidelines 2020) [IC]. The Overberg One Plan has not yet been approved under the DDM Regulations of 2024 [IC].
+
 ## For the School of Specialisation
 
 Support: None found.
@@ -111,6 +114,8 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/twk-sdf-2020|Theewaterskloof SDF: catchment and settlements]]
 - [[rules/already-in-law/odm-idpf-2022|Overberg District IDP Framework: shared rules for IDPs]]
 - [[rules/already-in-law/twk-nrbl|Theewaterskloof Nature Reserves By-law]]
+- [[rules/already-in-law/odm-oneplan-2021|Overberg One Plan (JDMA Implementation Strategy)]]
+- [[rules/already-in-law/za-ddm-reg-2024-r10-r11|DDM Regulations 2024: One Plans for every district]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

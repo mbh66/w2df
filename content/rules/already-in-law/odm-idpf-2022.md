@@ -31,6 +31,7 @@ official_text: https://odm.org.za/download_document/2188
 links:
   - https://lg.treasury.gov.za/supportingdocs/DC3/DC3_IDP%20Final_2025_Y_20240531T094803Z_rgertze.pdf
 last_checked: 2026-12-05
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -98,6 +99,8 @@ Theewaterskloof's 2026 IDP amendment schedules consultation with the district on
 
 Its life runs with the council term, so a new framework is due in the council term that began after the 2026 local elections. The plan lists the Bio-regional Planning Policy and Guide, the PSDF and One Plan outcomes among the policies IDPs must consider, without saying how.
 
+The DDM Regulations of 2024 now settle one part of how IDPs must treat One Plans: catalytic projects that organs of state implement must be carried into their IDPs (reg 10(9)) [IC]. The Framework lists a National Spatial Development Plan (NSDP) and applies NSDP principles in its Annexure A; it does not name the National Spatial Development Framework of 2022, and this NSDP is a different instrument from the National Skills Development Plan [IC]. Annexure A also names the Intergovernmental Relations Framework Act as the law that provides for intergovernmental forums and protocols [IC].
+
 ## Have your say
 
 If you know this provision, or how it is applied in the valley, and something here is wrong or missing, see [[submit|How to Submit]].
@@ -109,6 +112,9 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/za-spluma-s7|SPLUMA, section 7]]
 - [[rules/already-in-law/twk-idp-2022-amend2026|Theewaterskloof IDP 2026: status and consultation]]
 - [[rules/already-in-law/odm-idp-2022-s1-1-3|Overberg District IDP: fire services and landowners]]
+- [[rules/already-in-law/odm-oneplan-2021|Overberg One Plan (JDMA Implementation Strategy)]]
+- [[rules/already-in-law/za-ddm-reg-2024-r10-r11|DDM Regulations 2024: One Plans for every district]]
+- [[rules/already-in-law/za-irfa-s24-s35|Intergovernmental Relations Framework Act: district forums]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

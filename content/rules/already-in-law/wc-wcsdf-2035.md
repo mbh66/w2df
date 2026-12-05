@@ -33,6 +33,7 @@ links:
   - https://westerncape.gov.za/assets/departments/premier/8935-extra-spatial-development-2024.pdf
   - https://www.westerncape.gov.za/eadp/spatial-planning
 last_checked: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -85,6 +86,8 @@ Asks for stewardship at the scale of catchments and across property and municipa
 
 The draft names the Theewaterskloof Dam and the Riviersonderend-Berg River scheme among the province's strategic water supply systems.
 
+Once adopted, it must be consistent with the National Spatial Development Framework under SPLUMA s15(2) [IC]. The national framework lists Theewaterskloof in two National Spatial Action Areas, names Genadendal and Riviersonderend as rural service centres, and treats the Boland water source area as national ecological infrastructure [IC]. Whether the draft carries these designations was not checked.
+
 ## Is it used?
 
 Implementation: Not implemented.
@@ -106,6 +109,10 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/wc-ccrs-2022|Western Cape Climate Change Response Strategy]]
 - [[rules/already-in-law/za-spluma-s7|SPLUMA, section 7]]
 - [[rules/already-in-law/twk-sdf-2020|Theewaterskloof SDF: catchment and settlements]]
+- [[rules/already-in-law/za-nsdf-2022-role|National Spatial Development Framework 2022]]
+- [[rules/already-in-law/za-nsdf-2022-subframe5|NSDF 2022: national ecological infrastructure]]
+- [[rules/already-in-law/za-nsdf-2022-nsaa1|NSDF 2022: the Coastal transition region]]
+- [[rules/already-in-law/za-nsdf-2022-nsaa3|NSDF 2022: the Berg and Breede risk area]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

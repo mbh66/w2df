@@ -32,6 +32,7 @@ official_text: https://odm.org.za/download_document/2443
 links:
   - https://odm.org.za/municipal-noticeadopted-idpmtref-budgetsdf
 last_checked: 2026-12-05
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -73,6 +74,8 @@ What it gives people to work with: a planning requirement. Who can use it: Resid
 
 The SDF is a core component of the district IDP under MSA s26(e) and binds the district under MSA s35 (neither re-read in this run). Whether SPLUMA s22 reaches a district SDF was not confirmed. The document calls itself a strategic policy document with broad guidelines and leaves the detail to local SDFs.
 
+SPLUMA does not in terms require a municipal SDF to be consistent with the National Spatial Development Framework: s12(5) requires SDFs to integrate and align the policies of all spheres, and s14(c) makes the national framework the coordinating frame [IC]. The national framework asks that Critical Biodiversity Areas be integrated into municipal SDFs and land use schemes (s5.6.2) and lists Theewaterskloof and Swellendam in the Berg and Breede River Catchments resource risk area [IC]. The district SDF names the national framework as one of its policy informants (s2.2.3) and states no alignment beyond that [IC].
+
 ## For the School of Specialisation
 
 Support: Indirect.
@@ -112,6 +115,8 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/wc-pamp-rse|Riviersonderend Complex management plan]]
 - [[rules/already-in-law/twk-sdf-2020|Theewaterskloof SDF: catchment and settlements]]
 - [[rules/already-in-law/odm-idpf-2022|Overberg District IDP Framework: shared rules for IDPs]]
+- [[rules/already-in-law/za-nsdf-2022-subframe5|NSDF 2022: national ecological infrastructure]]
+- [[rules/already-in-law/za-nsdf-2022-nsaa3|NSDF 2022: the Berg and Breede risk area]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

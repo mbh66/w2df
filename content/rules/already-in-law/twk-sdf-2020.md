@@ -35,6 +35,7 @@ links:
   - https://lg.treasury.gov.za/supportingdocs/WC031/WC031_IDP%20Final_2024_Y_20230531T161458Z_agathaho.pdf
   - https://twk.gov.za/wp-content/uploads/2026/06/28May26%20Final%20IDP%20-%202026%20Amendment.pdf
 last_checked: 2026-12-03
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -84,6 +85,8 @@ It ties municipal planning to the mountain catchment that supplies water.
 
 Chapter 11 covers Greyton and chapter 12 Genadendal; the Greyton chapter treats the Gobos and Sonderend rivers and the Sonderend Mountains as structuring edges. [TBV]
 
+The National Spatial Development Framework of 2022 lists Theewaterskloof as an affected municipality in two of its National Spatial Action Areas, the Coastal transition region and the Berg and Breede River Catchments resource risk area, and names Genadendal and Riviersonderend as rural service centres in both [IC]. The 2020 SDF predates the national framework.
+
 ## Is it used?
 
 Implementation: Partly implemented.
@@ -104,6 +107,8 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/theewaterskloof-spatial-development-framework|Theewaterskloof Spatial Development Framework]]: the full rules page for this instrument
 - [[rules/already-in-law/za-spluma-s7|SPLUMA, section 7]]
 - [[rules/already-in-law/za-mcaa-s2-s4|Mountain Catchment Areas Act, sections 2 to 4]]
+- [[rules/already-in-law/za-nsdf-2022-nsaa1|NSDF 2022: the Coastal transition region]]
+- [[rules/already-in-law/za-nsdf-2022-nsaa3|NSDF 2022: the Berg and Breede risk area]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

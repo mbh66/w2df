@@ -34,6 +34,7 @@ official_text: https://lawlibrary.org.za/akn/za/act/2013/16
 links:
   - https://www.sacities.net/wp-content/uploads/2020/03/SPLUMA-as-a-tool-for-spatial-transformation_final.pdf
 last_checked: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -106,6 +107,7 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/index|Already in Law]]
 - [[rules/spatial-planning-and-land-use-management-act|Spatial Planning and Land Use Management Act]]: the full rules page for this instrument
 - [[rules/already-in-law/twk-sdf-2020|Theewaterskloof SDF: catchment and settlements]]
+- [[rules/already-in-law/za-nsdf-2022-role|National Spatial Development Framework 2022]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

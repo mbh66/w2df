@@ -32,6 +32,7 @@ links:
   - https://pmg.org.za/files/Ten_Year_Review_of_the_National_Development_Plan_26_September_2023.pdf
   - https://www.gov.za/node/823433
 last_checked: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -96,6 +97,8 @@ DPME's ten-year review found that the vision set out in the NDP had not material
 
 No assessment specific to chapter 5 was found.
 
+The Medium-Term Development Plan 2024-2029 says its first strategic priority complements chapter 5 on environmental sustainability (p 65), and sets emissions targets in line with South Africa's Nationally Determined Contribution, without citing chapter 5's targets by name [IC].
+
 ## Have your say
 
 If you know this provision, or how it is applied in the valley, and something here is wrong or missing, see [[submit|How to Submit]].
@@ -106,6 +109,8 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/za-ita-s37c-s37d|Income Tax Act, sections 37C and 37D]]
 - [[rules/already-in-law/za-nsdp-2030|National Skills Development Plan 2030]]
 - [[rules/already-in-law/za-wpbio-2023|White Paper on Biodiversity (2023)]]
+- [[rules/already-in-law/za-mtdp-2024-o341|MTDP 2024-2029: public employment and the EPWP]]
+- [[rules/already-in-law/za-mtdp-2024-p3-climate|MTDP 2024-2029: district climate response plans]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References

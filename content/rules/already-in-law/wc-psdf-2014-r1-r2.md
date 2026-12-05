@@ -36,6 +36,7 @@ links:
   - https://www.westerncape.gov.za/eadp/spatial-planning
   - https://westerncape.gov.za/assets/departments/premier/8935-extra-spatial-development-2024.pdf
 last_checked: 2026-12-05
+updated: 2026-12-05
 ---
 
 > [!warning] A register page, open for review
@@ -77,6 +78,8 @@ What it gives people to work with: a planning requirement and a duty on the stat
 
 Approved by the Provincial Minister and endorsed by Cabinet in 2014. The provision that requires municipal SDFs to be consistent with the PSDF was not checked in this run, so its binding effect is still to be confirmed.
 
+SPLUMA s15(2) requires a provincial SDF to be consistent with the National Spatial Development Framework, and s14(c) makes the national framework the one that coordinates provincial SDFs [IC]. The PSDF 2014 predates the national framework, approved in 2022, and states no alignment with it; the Western Cape SDF 2035 will be the first provincial SDF tested against it.
+
 ## For the School of Specialisation
 
 Support: Indirect.
@@ -115,6 +118,8 @@ If you know this provision, or how it is applied in the valley, and something he
 - [[rules/already-in-law/wc-bsp-2023|Western Cape Biodiversity Spatial Plan 2023]]
 - [[rules/already-in-law/za-spluma-s7|SPLUMA, section 7]]
 - [[rules/already-in-law/odm-sdf-2022-e1|Overberg District SDF: the valley's landscapes]]
+- [[rules/already-in-law/za-nsdf-2022-role|National Spatial Development Framework 2022]]
+- [[rules/already-in-law/za-nsdf-2022-subframe5|NSDF 2022: national ecological infrastructure]]
 - [[rules/index|The Rules the Valley Lives By]]
 
 ## References
