@@ -1,6 +1,6 @@
 ---
-title: Food Systems in the Curriculum
-description: Where learners in Grades 8 to 12 already learn about farming that cares for land, grazing, food security and local food, where in the valley it could be taught, what is missing, and which jobs it leads to. Part of Already in the Curriculum.
+title: Food Systems
+description: Where learners in Grades 8 to 12 already learn about farming that cares for land, grazing, food security and local food, where in the valley it could be taught, what is missing, and which jobs it leads to. Part of Nature-based Curriculum.
 type: concept
 tags:
   - theme/youth

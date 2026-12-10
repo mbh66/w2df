@@ -1,6 +1,6 @@
 ---
-title: From School to a Job in Nature
-description: The road from school subjects in Grades 8 to 12, through study after school, to jobs that restore and look after land and water, with every place the road breaks. Part of Already in the Curriculum. Not yet checked by WCED officials.
+title: From School to Employment in Nature
+description: The road from school subjects in Grades 8 to 12, through study after school, to meaningful employment that restores and looks after land and water, with every place the road breaks. Part of Nature-based Curriculum. Not yet checked by WCED officials.
 type: concept
 tags:
   - theme/youth

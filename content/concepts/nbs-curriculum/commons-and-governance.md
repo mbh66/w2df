@@ -1,6 +1,6 @@
 ---
-title: Commons and Governance in the Curriculum
-description: Where learners in Grades 8 to 12 already learn about community action, public participation, land history, indigenous knowledge and co-operatives, what is missing, and where in the valley it could be taught. Part of Already in the Curriculum.
+title: Commons and Governance
+description: Where learners in Grades 8 to 12 already learn about community action, public participation, land history, indigenous knowledge and co-operatives, what is missing, and where in the valley it could be taught. Part of Nature-based Curriculum.
 type: concept
 tags:
   - theme/youth

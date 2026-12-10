@@ -1,6 +1,6 @@
 ---
-title: Fire in the Curriculum
-description: Where learners in Grades 8 to 12 meet fire at school, which is almost nowhere, what is missing about fynbos fire and fire breaks, and which jobs it could lead to. Part of Already in the Curriculum. Not yet checked by WCED officials.
+title: Fire Protection
+description: Where learners in Grades 8 to 12 meet fire at school, which is almost nowhere, what is missing about fynbos fire and fire breaks, and which employment it could lead to. Part of Nature-based Curriculum. Not yet checked by WCED officials.
 type: concept
 tags:
   - theme/youth

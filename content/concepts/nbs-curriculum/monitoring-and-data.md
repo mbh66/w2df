@@ -1,6 +1,6 @@
 ---
-title: Monitoring and Data in the Curriculum
-description: Where learners in Grades 8 to 12 already learn to record weather, count organisms, read maps and keep farm records, what is missing for measuring restoration, and which jobs it leads to. Part of Already in the Curriculum.
+title: Monitoring and Data
+description: Where learners in Grades 8 to 12 already learn to record weather, count organisms, read maps and keep farm records, what is missing for measuring restoration, and which jobs it leads to. Part of Nature-based Curriculum.
 type: concept
 tags:
   - theme/youth

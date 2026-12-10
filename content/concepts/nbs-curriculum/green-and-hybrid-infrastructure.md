@@ -1,6 +1,6 @@
 ---
-title: Green and Hybrid Infrastructure in the Curriculum
-description: Where learners in Grades 8 to 12 already learn about dams, drains and storm water, what is missing about wetlands, river banks and leaky dams, and which jobs it leads to. Part of Already in the Curriculum. Not yet checked by WCED officials.
+title: Green and Hybrid Infrastructure
+description: Where learners in Grades 8 to 12 already learn about dams, drains and storm water, what is missing about wetlands, river banks and leaky dams, and which jobs it leads to. Part of Nature-based Curriculum. Not yet checked by WCED officials.
 type: concept
 tags:
   - theme/youth

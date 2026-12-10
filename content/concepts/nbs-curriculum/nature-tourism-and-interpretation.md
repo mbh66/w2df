@@ -1,6 +1,6 @@
 ---
-title: Nature Tourism and Interpretation in the Curriculum
-description: Where learners in Grades 8 to 12 already learn about nature and heritage attractions, outdoor recreation and local tourism products, what is missing about guiding, and which jobs it leads to. Part of Already in the Curriculum.
+title: Nature Tourism and Interpretation
+description: Where learners in Grades 8 to 12 already learn about nature and heritage attractions, outdoor recreation and local tourism products, what is missing about guiding, and which jobs it leads to. Part of Nature-based Curriculum.
 type: concept
 tags:
   - theme/youth

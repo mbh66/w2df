@@ -1,5 +1,5 @@
 ---
-title: Already in the Curriculum
+title: Nature-based Curriculum
 description: What learners in Grades 8 to 12 already learn at school that a nature-based learning school in the valley could build on, theme by theme, with the gaps. Research for the School of Specialisation idea. Not yet checked by WCED officials.
 type: concept
 tags:
@@ -124,6 +124,7 @@ Teachers and anyone who knows these subjects can correct this map. See [[submit|
 - [[concepts/sos-nature-based-learning|A School of Specialisation in Nature-based Learning]]
 - [[concepts/sos-nature-based-learning-evidence|The Evidence Behind a Nature-based Learning School]]
 - [[concepts/nbs-curriculum/careers|From School to a Job in Nature]]
+- [[concepts/nbs-curriculum/choosing-a-stream|Choosing a High School Stream]]
 - [[concepts/nbs-curriculum/water-and-catchments|Water and Catchments in the Curriculum]]
 - [[concepts/nbs-curriculum/invasive-species|Invasive Species in the Curriculum]]
 - [[concepts/nbs-curriculum/fynbos-and-biodiversity|Fynbos and Biodiversity in the Curriculum]]

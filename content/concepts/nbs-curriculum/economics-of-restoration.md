@@ -1,6 +1,6 @@
 ---
-title: The Economics of Restoration in the Curriculum
-description: Where learners in Grades 8 to 12 already learn budgets, business plans, costing and sustainable markets, what is missing about pricing nature's work, and which jobs it leads to. Part of Already in the Curriculum. Not yet checked by WCED officials.
+title: Economics
+description: Where learners in Grades 8 to 12 already learn budgets, business plans, costing and sustainable markets, what is missing about pricing nature's work, and which jobs it leads to. Part of Nature-based Curriculum. Not yet checked by WCED officials.
 type: concept
 tags:
   - theme/youth

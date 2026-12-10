@@ -1,6 +1,6 @@
 ---
-title: Invasive Species in the Curriculum
-description: Where learners in Grades 8 to 12 already meet invasive plants, mostly as farm weeds and as tools and chemicals, what is missing, and which jobs it leads to. Part of Already in the Curriculum. Not yet checked by WCED officials.
+title: Invasive Species
+description: Where learners in Grades 8 to 12 already meet invasive plants, mostly as farm weeds and as tools and chemicals, what is missing, and which jobs it leads to. Part of Nature-based Curriculum. Not yet checked by WCED officials.
 type: concept
 tags:
   - theme/youth
