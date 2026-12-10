@@ -9,7 +9,7 @@ tags:
   - priority/conservation-environment
   - lang/en
 date: 2026-12-10
-draft: true
+draft: false
 right_of_reply: pending
 aliases:
   - Five high school streams
