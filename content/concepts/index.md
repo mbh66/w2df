@@ -79,6 +79,9 @@ A school in the valley whose field of excellence is restoring land and water, bu
 ### [[concepts/sos-nature-based-learning-evidence|The Evidence Behind a Nature-based Learning School]]
 A research brief behind the School of Specialisation idea: the jobs and skills involved, school routes in France, England and Australia, and Western Cape and national policy up to December 2026. To be tabled with the idea it supports.
 
+### [[concepts/nbs-curriculum/index|Already in the Curriculum]]
+A map of what learners in Grades 8 to 12 already learn at school that the School of Specialisation idea could build on, theme by theme, with the gaps. Being prepared for officials in the Minister of Education's office; to be tabled with the idea it supports.
+
 ### [[concepts/the-palmiet-principle|The Palmiet Principle]]
 A way to notice and reward any act that helps the valley's rivers move from Category A to Category B, modelled on the palmiet stretch the Zonderend Water Users Association has restored upstream. To be sent to the Transformasie Komitee in writing first, and tabled once it responds or 21 days after it was sent.
 

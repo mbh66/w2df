@@ -1,0 +1,177 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type == "curriculum-topic"
+    - file.path.contains("concepts/nbs-curriculum/")
+    - '!file.path.contains("templates/")'
+    - '!file.path.contains("private/")'
+formulas:
+  topic_page: file.asLink(title)
+properties:
+  formula.topic_page:
+    displayName: Topic
+  register_id:
+    displayName: ID
+  subject:
+    displayName: Subject
+  grade:
+    displayName: Grade
+  term:
+    displayName: Term
+  theme:
+    displayName: Theme
+  themes:
+    displayName: All themes
+  depth:
+    displayName: How much
+  nbs_kind:
+    displayName: Kind of NbS
+  nbs_tests:
+    displayName: NbS tests
+  route:
+    displayName: Suggested route
+  caps_ref:
+    displayName: CAPS reference
+  atp_2026:
+    displayName: Teaching plan 2026
+  evidence:
+    displayName: Evidence
+views:
+  - type: table
+    name: By theme
+    filters:
+      and:
+        - draft != true
+    groupBy:
+      property: theme
+      direction: ASC
+    order:
+      - formula.topic_page
+      - subject
+      - grade
+      - depth
+      - route
+    sort:
+      - property: grade_from
+        direction: ASC
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: By subject
+    filters:
+      and:
+        - draft != true
+    groupBy:
+      property: subject
+      direction: ASC
+    order:
+      - formula.topic_page
+      - grade
+      - term
+      - themes
+      - depth
+    sort:
+      - property: grade_from
+        direction: ASC
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: By grade
+    filters:
+      and:
+        - draft != true
+    groupBy:
+      property: grade_from
+      direction: ASC
+    order:
+      - formula.topic_page
+      - subject
+      - term
+      - theme
+      - depth
+    sort:
+      - property: subject
+        direction: ASC
+  - type: table
+    name: Anchor topics
+    filters:
+      and:
+        - draft != true
+        - anchor == true
+    order:
+      - formula.topic_page
+      - grade
+      - theme
+      - route
+      - caps_ref
+    sort:
+      - property: grade_from
+        direction: ASC
+  - type: table
+    name: Gaps
+    filters:
+      and:
+        - draft != true
+        - depth == "Absent"
+    order:
+      - formula.topic_page
+      - theme
+      - route
+  - type: table
+    name: Teaching plan changes
+    filters:
+      and:
+        - draft != true
+        - or:
+            - atp_status == "moved"
+            - atp_status == "trimmed"
+    order:
+      - formula.topic_page
+      - subject
+      - grade
+      - atp_2026
+    sort:
+      - property: grade_from
+        direction: ASC
+  - type: table
+    name: For officials
+    filters:
+      and:
+        - draft != true
+    order:
+      - register_id
+      - formula.topic_page
+      - caps_ref
+      - atp_2026
+      - nbs_kind
+      - nbs_tests
+      - evidence
+    sort:
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: Still to verify
+    filters:
+      and:
+        - draft != true
+        - evidence != "IC"
+    order:
+      - formula.topic_page
+      - caps_ref
+      - evidence
+    sort:
+      - property: register_id
+        direction: ASC
+  - type: table
+    name: Moderation
+    filters:
+      and:
+        - draft == true
+    order:
+      - formula.topic_page
+      - register_id
+      - theme
+      - evidence
+    sort:
+      - property: register_id
+        direction: ASC
