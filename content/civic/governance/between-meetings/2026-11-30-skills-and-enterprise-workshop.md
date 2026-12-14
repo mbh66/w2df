@@ -39,7 +39,7 @@ The DevForum's convenor attended for the DevForum [MS].
 
 1. Work through current curricula with the Minister's office.
 2. Write and send the concept note the Minister asked for.
-3. Agree a date, venue and audience with Bonnievale 418 for its workshop in the valley, before the end of January 2027.
+3. Agree a date, venue and audience with Bonnievale 418 for its workshop in the valley, before the end of January 2027. Done: a public talk, [[civic/governance/between-meetings/2027-01-26-what-comes-after-school-public-talk|What Comes After School?]], on 26 January 2027, and an invitation-only working session, [[civic/governance/between-meetings/2027-01-27-nature-based-education-workshop|Nature-based Education: Learning from Bonnievale 418]], on 27 January 2027.
 4. Read the Bonnievale 418 master plan when it arrives, and agree with Bonnievale 418 what the DevForum may cite from it.
 
 Part of [[civic/governance/between-meetings/index|Between Meetings]].

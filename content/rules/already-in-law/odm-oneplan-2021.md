@@ -33,7 +33,7 @@ links:
   - https://sdgs.un.org/sites/default/files/2026-08/VLR_Theewaterskloof_Municipality_2026.pdf
   - https://www.gov.za/news/cabinet-statements/media-briefings/statement-cabinet-meeting-wednesday-25-november-2026-27-nov
   - https://www.westerncape.gov.za/local-government/article/jdma-workshop-strengthens-collaboration-towards-one-plan-one-budget-one-implementation
-last_checked: 2026-12-05
+last_checked: 2026-12-14
 ---
 
 > [!warning] A register page, open for review
@@ -56,7 +56,7 @@ last_checked: 2026-12-05
 | Citation | ODM Draft 2023/24 Review and Amended IDP 2022/23-2026/27, s4.4 (pp.107-108), s5.1.1 (pp.115-116) and s12.1 (pp.234-237); Annexure C |
 | Kind | Plan, district level |
 | Status | Adopted |
-| Detail | The JDMA Principles and Implementation Strategy with catalytic projects were unanimously supported, adopted and endorsed by DCF Tech and the DCF on 30 June 2021. An Overberg JDMA Interface Team session on 24 May 2022 reviewed the Strategy and drew up a long list of projects per municipality for scoring and presentation to DCF Tech and the DCF. Carried as Annexure C of the District IDP. No publication for comment, ministerial approval or Cabinet adoption under the 2024 Regulations was found; Cabinet's adoption of reviewed One Plans on 25 November 2026 did not include the Western Cape. |
+| Detail | The JDMA Principles and Implementation Strategy with catalytic projects were unanimously supported, adopted and endorsed by DCF Tech and the DCF on 30 June 2021. An Overberg JDMA Interface Team session on 24 May 2022 reviewed the Strategy and drew up a long list of projects per municipality for scoring and presentation to DCF Tech and the DCF. Carried as Annexure C of the District IDP. No publication for comment, ministerial approval or Cabinet adoption under the 2024 Regulations was found; Cabinet's adoption of reviewed One Plans on 25 November 2026 did not include the Western Cape. The ODM Draft IDP Review 2026/27 (March 2026) still carries the 2021 Strategy, and records that a JDMA interface meeting at the start of 2024 proposed a shift in focus to regional catalytic priorities, to be put to DCF Tech and the DCF for approval. |
 | Adopted | 2021-06-30 |
 | Administered by | Overberg District Municipality, with the Western Cape Department of Local Government (JDMA) |
 | Official text | [Official text](https://odm.org.za/sites/default/files/documents/DRAFT%202023_2024%20REVIEW%20&%20AMENDED%20IDP%2027.03.2023.pdf) |
@@ -79,7 +79,7 @@ An intergovernmental strategy endorsed by the DCF, an IRFA s24 forum, which IRFA
 
 Support: Indirect.
 
-Training of 100 fire officials is listed as a project requiring funding. The IDP does not say whether it covers veld fire, and it names no training in catchment or clearing work.
+Training of 100 fire officials is listed as a project requiring funding. The Grabouw land swop shows the JDMA being used to find land for a new school, with the Western Cape Education Department at the table (ODM Draft IDP Review 2026/27, s12.1). [MS] The IDP does not say whether it covers veld fire, and it names no training in catchment or clearing work.
 
 ## For BioConomy
 
@@ -89,7 +89,7 @@ Water resilience is a flagship, framed as storage and availability (the Buffelja
 
 ## In the valley
 
-The IDP names Genadendal: funding was allocated to the district to upgrade outside toilets in Railton and Genadendal, with R1 000 000 for Theewaterskloof; Theewaterskloof was doing more work on the project and the Department of Human Settlements was to send engineers to assess the need. Greyton and the Riviersonderend are not named in the JDMA pages. [MS]
+The IDP names Genadendal: funding was allocated to the district to upgrade outside toilets in Railton and Genadendal, with R1 000 000 for Theewaterskloof; Theewaterskloof was doing more work on the project and the Department of Human Settlements was to send engineers to assess the need. Greyton and the Riviersonderend are not named in the JDMA pages. The ODM Draft IDP Review 2026/27 repeats the Rectification Project entry in the same words, so no progress on the Genadendal toilets is recorded since 2023/24. [MS]
 
 ## Is it used?
 
@@ -97,9 +97,11 @@ Implementation: Partly implemented.
 
 The IDP records Theewaterskloof JDMA projects as completed (borehole study, rail upgrade, Grabouw lighting and feasibility study) and the Genadendal toilets as in progress (ODM Draft IDP Review 2023/24, its own account). On 14 September 2026 the Western Cape Department of Local Government held a workshop, with an Overberg breakaway group, to review existing district and metro JDMA One Plans toward a JDMA Implementation Plan (WCG DLG 2026, its own account). Theewaterskloof reports that its Safe House Network was developed in 2022 under the Overberg JDMA (Theewaterskloof VLR 2026, its own account). [MS]
 
+The ODM Draft IDP Review 2026/27 adds new DBSA-funded projects in Cape Agulhas (asset care, R800 000) and Swellendam (asset care, R1 000 000, and revenue enhancement, R4 000 000), and lists repairs to the Grabouw Traffic Centre as a new project requiring funding. It records that the JDMA negotiated a land swop of the Pineview municipal sport field in Grabouw for a new primary school, with the Western Cape Education Department committed to fund a new playground for Grabouw High School, and the item ready to go to Council (ODM Draft IDP Review 2026/27, s12.1, its own account). [MS]
+
 ## What is still open
 
-Annexure C of the District IDP, which holds the 2021 strategy and its catalytic project list, is not online (Overberg District Municipality, IDP and Communications). Which municipality the fire station and training of 100 officials belong to. Where the Overberg plan stands after the Western Cape's September 2026 review.
+Annexure C of the District IDP, which holds the 2021 strategy and its catalytic project list, is not online (Overberg District Municipality, IDP and Communications). Which municipality the fire station and training of 100 officials belong to. Where the Overberg plan stands after the Western Cape's September 2026 review. Whether DCF Tech and the DCF approved the shift to regional catalytic priorities proposed in early 2024. What the DCF Tech status update of 26 March 2026 says.
 
 ## Have your say
 
@@ -120,6 +122,8 @@ If you know this provision, or how it is applied in the valley, and something he
 
 ## References
 
+- Overberg District Municipality. Draft Integrated Development Plan (IDP) Review for 2026/2027, March 2026, ss 4.4, 5.1.1 and 12.1: [[odm-draft-idp-review-2026-27.pdf|attached copy (PDF)]]. The latest district IDP read for this page; its annexures, including Annexure C, are said to be on [odm.org.za](https://odm.org.za).
+- Overberg District Municipality. [Final IDP Review for 2026/2027](https://odm.org.za/download_document/3133). The adopted version of the draft above. Its text on the JDMA (ss 5.1.1 and 12.1) matches the draft where it could be read online; the pages of projects underway are images. It also refers to a DCF Tech status update of 26 March 2026, not yet read.
 - Overberg District Municipality. [Draft 2023/24 Review and Amended IDP 2022/23-2026/27](https://odm.org.za/sites/default/files/documents/DRAFT%202023_2024%20REVIEW%20&%20AMENDED%20IDP%2027.03.2023.pdf). Official text.
 - National Treasury. [Overberg District IDP 2023/24](https://lg.treasury.gov.za/supportingdocs/DC3/DC3_IDP%20Final_2024_Y_20230602T083206Z_rgertze.pdf).
 - National Treasury. [Overberg District IDP 2024/25](https://lg.treasury.gov.za/supportingdocs/DC3/DC3_IDP%20Final_2025_Y_20240531T094803Z_rgertze.pdf).
